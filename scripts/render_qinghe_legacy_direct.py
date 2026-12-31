@@ -385,7 +385,9 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
             fit_text_center(cap, (470, 56), caption, 34, 890, "#fffdf6", min_size=18)
             im.alpha_composite(cap, (70, 1540))
             if index in hosts and frame_i < len(hosts[index]):
-                pos = (780, 420) if index == 1 else (760, 490)
+                # Keep the host in a high corner on later beats so the central
+                # diagram and its labels remain readable.
+                pos = (840, 380) if index == 1 else (850, 330)
                 draw_host(im, hosts[index][frame_i], pos, border=shot_spec["accent"])
             im.alpha_composite(brand)
             im.convert("RGB").save(folder / f"frame-{frame_i:06d}.png", quality=95)
