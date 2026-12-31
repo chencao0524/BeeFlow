@@ -365,12 +365,12 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
         if p.is_file():
             hosts[shot] = host_frames(p)
     durations = [float(s["seconds"]) + float(s.get("pause_after", 0)) for s in segments]
+    frame_counts = [max(1, round(duration * 24)) for duration in durations]
     shot_files = []
     global_t = 0.0
-    for index, (seg, shot_spec, duration) in enumerate(zip(segments, spec["shots"], durations), 1):
+    for index, (seg, shot_spec, duration, n) in enumerate(zip(segments, spec["shots"], durations, frame_counts), 1):
         folder = frames_root / f"shot-{index:02d}"
         folder.mkdir(exist_ok=True)
-        n = max(1, round(duration * 24))
         for frame_i in range(n):
             local_t = frame_i / 24.0
             p = min(1.0, local_t / max(0.01, float(seg["seconds"])))
@@ -390,7 +390,7 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
             im.alpha_composite(brand)
             im.convert("RGB").save(folder / f"frame-{frame_i:06d}.png", quality=95)
         shot_file = shots_root / f"shot-{index:02d}.mp4"
-        run(["ffmpeg", "-v", "error", "-y", "-framerate", "24", "-i", str(folder / "frame-%06d.png"), "-t", f"{duration:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", str(shot_file)])
+        run(["ffmpeg", "-v", "error", "-y", "-framerate", "24", "-i", str(folder / "frame-%06d.png"), "-frames:v", str(n), "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", str(shot_file)])
         shot_files.append(shot_file)
         global_t += duration
     concat = out_root / "concat.txt"
@@ -401,12 +401,14 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
     if not music.is_file():
         music = batch / "artifacts/runs/qinghe-rerun-01" / ("templates/" + spec["music"].split("templates/", 1)[-1])
     output = out_root / "正式成片-青禾旧法直出.mp4"
-    total = sum(durations)
+    # Use the actual rendered frame count as the master duration, matching the
+    # archived Qinghe master contract instead of the unrounded TTS estimate.
+    total = sum(frame_counts) / 24.0
     if music.is_file():
-        graph = f"[1:a]aloop=loop=-1:size=200000000,volume=0.09,atrim=0:{total:.3f}[m];[0:a]volume=1.0[v];[v][m]amix=inputs=2:duration=first:dropout_transition=2,loudnorm=I=-16:TP=-1.5:LRA=10[a]"
-        run(["ffmpeg", "-v", "error", "-y", "-i", str(audio), "-i", str(music), "-i", str(silent), "-filter_complex", graph, "-map", "2:v:0", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", str(output)])
+        graph = f"[1:a]aloop=loop=-1:size=200000000,volume=0.09,aresample=48000,atrim=duration={total:.3f}[m];[0:a]aresample=48000,apad,atrim=duration={total:.3f},volume=1.0[v];[v][m]amix=inputs=2:duration=first:dropout_transition=2,loudnorm=I=-16:TP=-1.5:LRA=10,aresample=48000,atrim=duration={total:.3f}[a]"
+        run(["ffmpeg", "-v", "error", "-y", "-i", str(audio), "-i", str(music), "-i", str(silent), "-filter_complex", graph, "-map", "2:v:0", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "copy", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "256k", "-movflags", "+faststart", str(output)])
     else:
-        run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(audio), "-map", "0:v:0", "-map", "1:a:0", "-t", f"{total:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", str(output)])
+        run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(audio), "-map", "0:v:0", "-map", "1:a:0", "-t", f"{total:.3f}", "-c:v", "copy", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "256k", "-movflags", "+faststart", str(output)])
     (out_root / "legacy_render_manifest.json").write_text(json.dumps({
         "schema": "qinghe.legacy-direct-render/1",
         "status": "rendered_pending_review",
