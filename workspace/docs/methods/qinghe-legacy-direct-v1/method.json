@@ -1,0 +1,21 @@
+{
+  "id": "qinghe-legacy-direct-v1",
+  "name": "青禾旧法独立直出",
+  "version": "1.0.0",
+  "purpose": "在不调用当前通用流水线渲染器的情况下，复用历史青禾的叙事优先、逐句画面、品牌层、数字人节点和母版规范。",
+  "entrypoint": "scripts/render_qinghe_legacy_direct.py",
+  "source_method": [
+    "workspace/batches/20261227-qinghe-shorts-09/artifacts/runs/category-02/source/studio.py",
+    "workspace/batches/20261227-qinghe-shorts-09/artifacts/runs/category-02/source/live.py",
+    "workspace/batches/20261227-qinghe-shorts-09/artifacts/runs/category-02/source/master.py"
+  ],
+  "runtime_boundary": {
+    "agent": ["逐句画面设计", "模板与配色判断", "数字人出镜理由", "实际声画审片"],
+    "beeflow": ["确定性逐帧绘制", "品牌层合成", "音视频封装", "哈希与复核证据"]
+  },
+  "acceptance": {
+    "video": "1080x1920, 24fps, H.264, yuv420p",
+    "audio": "AAC, 48000 Hz, stereo",
+    "review": ["静音看构图", "独听旁白", "原速合看", "逐段核数字人出镜"]
+  }
+}
