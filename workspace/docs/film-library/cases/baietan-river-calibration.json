@@ -1,0 +1,130 @@
+{
+  "id": "baietan-river-calibration",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "让光留在江面上",
+  "status": "制作复核",
+  "basis": "12 月 24 日。1280×720，24 帧每秒，192 格试剪及第 271 格实拍对照，作为制作过程的证据。",
+  "sample": "artifacts/runs/kapok-01/tests/shamian-river-02.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/river-reading-01.png",
+  "intro": "岸上亮起的紫光落到水里，花旦抬起手，隔断水光。把日景和影片拉到同一画幅，再检查每一处遮挡。",
+  "refs": {
+    "实拍对齐试剪": "artifacts/runs/kapok-01/tests/river-reading-01.html",
+    "窗灯与水光试段": "artifacts/runs/kapok-01/tests/shamian-river-02.mp4",
+    "逐帧复核": "artifacts/runs/kapok-01/tests/silk-night-eyes.mp4",
+    "衣袖漏光": "artifacts/runs/kapok-01/tests/river-chroma-02.jpg",
+    "遮挡后": "artifacts/runs/kapok-01/tests/river-wrist-clear.jpg",
+    "袖身单独追踪": "artifacts/runs/kapok-01/tests/hold-wrist-cross.jpg",
+    "取景测量": "artifacts/runs/kapok-01/tests/river-reading-01.json",
+    "修正后位移": "artifacts/runs/kapok-01/qa/vessel-lights-02.json"
+  },
+  "uses": {
+    "river-sightline": {
+      "outcome": "调整",
+      "note": "直接对正已解码的第 271 格，用真实地平线和 7 段屋顶对照影片。",
+      "proof": "artifacts/runs/kapok-01/tests/river-reading-01.html"
+    },
+    "shoreline-heading": {
+      "outcome": "沿用",
+      "note": "第 264 至 341 格，归一化为 672 宽，船头相对实景岸线左行 142.34 像素，逐 6 格检查没有反转。",
+      "proof": "artifacts/runs/kapok-01/qa/vessel-lights-02.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "sleeve-reflection",
+      "title": "水上倒影遇到行人和衣袖，先查遮挡",
+      "stage": "动作",
+      "styles": [
+        "城市风光",
+        "国风叙事",
+        "舞台实景"
+      ],
+      "tags": [
+        "反射",
+        "倒影",
+        "江面",
+        "水袖",
+        "投影",
+        "灯光",
+        "帘幕",
+        "遮罩",
+        "手臂",
+        "漏色"
+      ],
+      "media": [
+        "vista",
+        "live"
+      ],
+      "cues": [
+        "倒影穿帮",
+        "白袖染色",
+        "船过桥",
+        "灯光漏到人身上",
+        "人物经过水面",
+        "夜景有点假"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/river-wrist-clear.jpg",
+      "seen": "第一遍按倒影亮度给波浪上色，手腕进入亮带后，白绸和蓝衣都被染成紫色，第二遍让袖子和衣身分别挡光。",
+      "use": "先在岸线上量出发光体横坐标。让它在水中的投影跟着原有波浪走。把会从灯前经过的手和白袖分开跟踪，向外留少许羽化。烫金、半透纱和皮肤分开看。",
+      "test": "检查移入、正好遮住、移出亮带三段，尤其是布料缝隙。再固定楼角看船头，避免把水纹漂移看成船在走。",
+      "limit": "这是给水面增加反射的做法。场景中确实照到人体的光仍应随人物转身。银色首饰和湿润眼睛可有对应高光。",
+      "refs": {
+        "实拍对齐试剪": "artifacts/runs/kapok-01/tests/river-reading-01.html",
+        "窗灯与水光试段": "artifacts/runs/kapok-01/tests/shamian-river-02.mp4",
+        "逐帧复核": "artifacts/runs/kapok-01/tests/silk-night-eyes.mp4",
+        "衣袖漏光": "artifacts/runs/kapok-01/tests/river-chroma-02.jpg",
+        "遮挡后": "artifacts/runs/kapok-01/tests/river-wrist-clear.jpg",
+        "袖身单独追踪": "artifacts/runs/kapok-01/tests/hold-wrist-cross.jpg",
+        "取景测量": "artifacts/runs/kapok-01/tests/river-reading-01.json",
+        "修正后位移": "artifacts/runs/kapok-01/qa/vessel-lights-02.json"
+      }
+    },
+    {
+      "id": "survey-shot-line",
+      "title": "把实拍对齐到成片，检查同一组屋顶",
+      "stage": "造型",
+      "styles": [
+        "城市风光",
+        "实景合成"
+      ],
+      "tags": [
+        "实景还原",
+        "城市摄影",
+        "岸线",
+        "透视",
+        "底图",
+        "核对",
+        "远景",
+        "校准"
+      ],
+      "media": [
+        "vista"
+      ],
+      "cues": [
+        "现在的样子",
+        "建筑形状变了",
+        "实景对比",
+        "真的是这个地方吗",
+        "楼错位"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/onfilm-test-01.jpg",
+      "seen": "试光图和原照整张高度不同。按最终摄影机实际视野和水位映射，再和视频第 271 格对正，174 条有效采样线的屋顶高度绝对误差中位数为 0.63 像素，按 672 像素宽画幅计算。",
+      "use": "保存底片视野、横移、水线和横滚。拿有代表性的成片解码帧做拖动分界，核对远处固定参照，注明底片时间、改动、作者和许可。",
+      "test": "分界线依次拖过挑檐、塔顶、外墙转折。边缘自动检测只用于发现疑点，同时检查原图，特别是棚顶、树和绒球挡住的位置。",
+      "limit": "屋顶的高度差不代表地理定位精度。施工会改变细节，近岸视差、观察方向和其他日期的开灯状态需要另作说明。",
+      "refs": {
+        "实拍对齐试剪": "artifacts/runs/kapok-01/tests/river-reading-01.html",
+        "窗灯与水光试段": "artifacts/runs/kapok-01/tests/shamian-river-02.mp4",
+        "逐帧复核": "artifacts/runs/kapok-01/tests/silk-night-eyes.mp4",
+        "衣袖漏光": "artifacts/runs/kapok-01/tests/river-chroma-02.jpg",
+        "遮挡后": "artifacts/runs/kapok-01/tests/river-wrist-clear.jpg",
+        "袖身单独追踪": "artifacts/runs/kapok-01/tests/hold-wrist-cross.jpg",
+        "取景测量": "artifacts/runs/kapok-01/tests/river-reading-01.json",
+        "修正后位移": "artifacts/runs/kapok-01/qa/vessel-lights-02.json"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "16d0b6e2d2665cd021be7093113fd9bdae27c07f8d4a34e5672b1438b4d964e8"
+}

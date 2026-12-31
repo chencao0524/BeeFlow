@@ -1,0 +1,296 @@
+[
+  {
+    "id": "hfgh-path-traced-3d",
+    "title": "Path-traced 3D 材质球 · HyperFrames",
+    "group": "视频模板",
+    "state": "浏览器检查通过 · 待试导出",
+    "ready": false,
+    "stock": "已下载",
+    "version": "HyperFrames de70130 · registry example",
+    "tags": [
+      "HyperFrames",
+      "三维",
+      "材质",
+      "反射",
+      "折射",
+      "产品演示",
+      "WebGL"
+    ],
+    "desc": "适合需要真实反射、折射和材质变化的产品演示。第三方 path tracer 已随本地快照保留许可证文件。",
+    "use": "先用 raster 预览，再只对关键镜头切到 path tracing，记录采样数、耗时和噪点。",
+    "test": "系统终端 HyperFrames check 已通过，静态与运行错误均为 0。运行阶段有 1 条 WebGL 扩展警告，模板本身无音频。实际视频导出和成片解码仍待验证。",
+    "license": "Apache-2.0，允许商业使用和再分发。模板说明中另有署名或第三方素材要求时，以模板说明为准。",
+    "poster": "third_party/hyperframes-templates/20261230/full-repos/hyperframes/docs/public/images/films/vs-remotion-v1.jpg",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "work": "third_party/hyperframes-templates/20261230/full-repos/hyperframes/registry/examples/path-traced-3d",
+    "links": {
+      "本地预览": "third_party/hyperframes-templates/20261230/localized/templates/path-traced-3d/index.html",
+      "本地说明": "third_party/hyperframes-templates/20261230/localized/templates/path-traced-3d/README.md",
+      "浏览器检查": "docs/film-library/validation/20261230/raw/hfgh-path-traced-3d-check-terminal.json"
+    },
+    "tools": [
+      "tool-hyperframes"
+    ],
+    "style": "三维 / 材质 / 光影",
+    "external": {
+      "许可证": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE"
+    }
+  },
+  {
+    "id": "hfs-dark-graph-paper",
+    "title": "Dark Graph Paper 科技网格 · HyperFrames",
+    "group": "视觉风格",
+    "state": "本地已安装 · 待离线验证",
+    "ready": false,
+    "stock": "已下载",
+    "version": "本地快照 2026-12-30",
+    "tags": [
+      "HyperFrames",
+      "深色网格",
+      "科技",
+      "数据图表",
+      "系统界面",
+      "视觉风格"
+    ],
+    "desc": "这是视觉风格参考，不是一个独立模板。适合数据图表、系统界面和深色科技说明。",
+    "use": "先确定网格密度、青色强调和信息层级，再从视频模板中选实际镜头。",
+    "test": "样式入口已保存，本地字体与实际输出待验证。",
+    "license": "Apache-2.0，允许商业使用和再分发。模板说明中另有署名或第三方素材要求时，以模板说明为准。",
+    "poster": "third_party/hyperframes-templates/20261230/full-repos/hyperframes/docs/public/images/studio-app/first-video.jpg",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "work": "third_party/hyperframes-templates/20261230/localized/styles/dark-graph-paper-template",
+    "links": {
+      "本地预览": "third_party/hyperframes-templates/20261230/localized/styles/dark-graph-paper-template/index.html",
+      "设计说明": "third_party/hyperframes-templates/20261230/localized/styles/dark-graph-paper-template/DESIGN.md",
+      "本地说明": "third_party/hyperframes-templates/20261230/localized/styles/dark-graph-paper-template/README.md"
+    },
+    "tools": [
+      "tool-hyperframes"
+    ],
+    "style": "深色网格 / 数据 / 科技",
+    "external": {
+      "许可证": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE"
+    }
+  },
+  {
+    "id": "hfgh-nyt-chart",
+    "title": "NYT 数据图表 · HyperFrames",
+    "group": "视频模板",
+    "state": "HyperFrames check失败 · 根元数据缺失",
+    "ready": false,
+    "stock": "已下载",
+    "version": "html-video 016f888 · template 0.1.0",
+    "tags": [
+      "HyperFrames",
+      "数据图表",
+      "编辑叙事",
+      "柱状图",
+      "信息图",
+      "HTML"
+    ],
+    "desc": "适合年度数据、产品指标和前后对比。当前保留本地 HTML、模板说明和完整仓库目录，字体与 Tailwind CDN 仍需离线补齐。",
+    "use": "先替换标题、数据和来源，再在本机补齐字体与依赖后做逐帧试片。",
+    "test": "本地系统终端复验失败。lint 有 3 个错误：缺 data-composition-id、尺寸和 window.__timelines 注册。运行阶段未继续形成有效门禁。",
+    "license": "Apache-2.0，允许商业使用和再分发。模板说明中另有署名或第三方素材要求时，以模板说明为准。",
+    "poster": "third_party/hyperframes-templates/20261230/full-repos/html-video/docs/assets/templates/frame-data-chart-nyt.png",
+    "source": "https://github.com/nexu-io/html-video",
+    "work": "third_party/hyperframes-templates/20261230/full-repos/html-video/templates/frame-data-chart-nyt",
+    "links": {
+      "本地预览": "third_party/hyperframes-templates/20261230/localized/templates/frame-data-chart-nyt/index.html",
+      "本地说明": "third_party/hyperframes-templates/20261230/localized/templates/frame-data-chart-nyt/README.md",
+      "系统终端复验": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-nyt-chart.json"
+    },
+    "tools": [
+      "tool-hyperframes"
+    ],
+    "style": "图表 / 编辑叙事 / 数据对比",
+    "external": {
+      "许可证": "https://github.com/nexu-io/html-video/blob/main/LICENSE"
+    }
+  },
+  {
+    "id": "hfgh-decision-tree",
+    "title": "决策树流程图 · HyperFrames",
+    "group": "视频模板",
+    "state": "HyperFrames check失败 · 动画和遮挡问题",
+    "ready": false,
+    "stock": "已下载",
+    "version": "html-video 016f888 · template 0.1.0",
+    "tags": [
+      "HyperFrames",
+      "流程图",
+      "决策树",
+      "教程",
+      "分支",
+      "信息图",
+      "HTML"
+    ],
+    "desc": "适合把一个判断过程拆成分支路径。当前本地页面和 Apache-2.0 来源已保存，完整离线导出仍待验证。",
+    "use": "先改节点文字和分支数量，再核对箭头、阅读顺序与手机竖屏裁切。",
+    "test": "本地系统终端复验失败。lint 有 left/top 位移动画错误，布局有 11 处文字被遮挡，另有缺失选择框的运行警告。",
+    "license": "Apache-2.0，允许商业使用和再分发。模板说明中另有署名或第三方素材要求时，以模板说明为准。",
+    "poster": "third_party/hyperframes-templates/20261230/full-repos/hyperframes/docs/public/images/workflows/data-video.jpg",
+    "source": "https://github.com/nexu-io/html-video",
+    "work": "third_party/hyperframes-templates/20261230/full-repos/html-video/templates/frame-decision-tree",
+    "links": {
+      "本地预览": "third_party/hyperframes-templates/20261230/localized/templates/frame-decision-tree/index.html",
+      "本地说明": "third_party/hyperframes-templates/20261230/localized/templates/frame-decision-tree/README.md",
+      "系统终端复验": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-decision-tree.json"
+    },
+    "tools": [
+      "tool-hyperframes"
+    ],
+    "style": "流程图 / 教程 / 分支解释",
+    "external": {
+      "许可证": "https://github.com/nexu-io/html-video/blob/main/LICENSE"
+    }
+  },
+  {
+    "id": "hfgh-glitch-title",
+    "title": "Glitch 科技标题 · HyperFrames",
+    "group": "视频模板",
+    "state": "HyperFrames check失败 · 根元数据缺失",
+    "ready": false,
+    "stock": "已下载",
+    "version": "html-video 016f888 · template 0.1.0",
+    "tags": [
+      "HyperFrames",
+      "科技动效",
+      "故障艺术",
+      "标题",
+      "扫描线",
+      "产品开场",
+      "HTML"
+    ],
+    "desc": "适合科技产品、系统状态和强节奏标题。当前已保存本地入口，Google Fonts 与 Tailwind CDN 仍需本地化。",
+    "use": "先替换主标题和副标题，控制故障频率，避免闪烁盖住首句信息。",
+    "test": "本地系统终端复验失败。lint 有 3 个错误：缺 data-composition-id、尺寸和 window.__timelines 注册。",
+    "license": "Apache-2.0，允许商业使用和再分发。模板说明中另有署名或第三方素材要求时，以模板说明为准。",
+    "poster": "third_party/hyperframes-templates/20261230/full-repos/html-video/docs/assets/templates/frame-glitch-title.png",
+    "source": "https://github.com/nexu-io/html-video",
+    "work": "third_party/hyperframes-templates/20261230/full-repos/html-video/templates/frame-glitch-title",
+    "links": {
+      "本地预览": "third_party/hyperframes-templates/20261230/localized/templates/frame-glitch-title/index.html",
+      "本地说明": "third_party/hyperframes-templates/20261230/localized/templates/frame-glitch-title/README.md",
+      "系统终端复验": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-glitch-title.json"
+    },
+    "tools": [
+      "tool-hyperframes"
+    ],
+    "style": "科技 / 故障艺术 / 产品开场",
+    "external": {
+      "许可证": "https://github.com/nexu-io/html-video/blob/main/LICENSE"
+    }
+  },
+  {
+    "id": "hfgh-vignelli",
+    "title": "Vignelli 竖屏标题 · HyperFrames",
+    "group": "视频模板",
+    "state": "HyperFrames check失败 · 参数、素材和布局问题",
+    "ready": false,
+    "stock": "已下载",
+    "version": "html-video 016f888 · template 0.1.0",
+    "tags": [
+      "HyperFrames",
+      "竖屏",
+      "强排版",
+      "红色强调",
+      "观点卡",
+      "9:16",
+      "HTML"
+    ],
+    "desc": "适合 9:16 竖屏的观点卡、产品卖点和一句话结论。来源模板标注 Apache-2.0 与署名要求。",
+    "use": "先按 9:16 重排标题和红色强调，再看手机缩略图与首帧可读性。",
+    "test": "本地系统终端复验失败。lint 有 8 个错误，包含 left 位移和 __VIDEO_DURATION__ 占位符。运行阶段对 __VIDEO_SRC__ 返回 404，并有布局溢出与文字遮挡。",
+    "license": "Apache-2.0，允许商业使用和再分发。模板说明中另有署名或第三方素材要求时，以模板说明为准。",
+    "poster": "third_party/hyperframes-templates/20261230/full-repos/hyperframes/docs/public/images/films/vs-hyperframes-v1.jpg",
+    "source": "https://github.com/nexu-io/html-video",
+    "work": "third_party/hyperframes-templates/20261230/full-repos/html-video/templates/frame-vignelli",
+    "links": {
+      "本地预览": "third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/index.html",
+      "本地说明": "third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/README.md",
+      "系统终端复验": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-vignelli.json"
+    },
+    "tools": [
+      "tool-hyperframes"
+    ],
+    "style": "竖屏 / 红色强调 / 强排版",
+    "external": {
+      "许可证": "https://github.com/nexu-io/html-video/blob/main/LICENSE"
+    }
+  },
+  {
+    "id": "hfgh-electric-studio",
+    "title": "Electric Studio 分屏引语 · HyperFrames",
+    "group": "视频模板",
+    "state": "HyperFrames check失败 · 根元数据缺失",
+    "ready": false,
+    "stock": "已下载",
+    "version": "html-video 016f888 · template 0.1.0",
+    "tags": [
+      "HyperFrames",
+      "分屏",
+      "引语",
+      "高对比",
+      "产品演示",
+      "客户证言",
+      "HTML"
+    ],
+    "desc": "适合一句引语、客户证言和结论卡。模板记录了 Apache-2.0，设计来源另有 frontend-slides 的 MIT 说明。",
+    "use": "先把引语拆成不超过四行，核对上下分屏、署名和音乐落点。",
+    "test": "本地系统终端复验失败。lint 有 3 个错误：缺 data-composition-id、尺寸和 window.__timelines 注册。",
+    "license": "Apache-2.0，允许商业使用和再分发。模板说明中另有署名或第三方素材要求时，以模板说明为准。",
+    "poster": "third_party/hyperframes-templates/20261230/full-repos/html-video/templates/frame-electric-studio/preview.png",
+    "source": "https://github.com/nexu-io/html-video",
+    "work": "third_party/hyperframes-templates/20261230/full-repos/html-video/templates/frame-electric-studio",
+    "links": {
+      "本地预览": "third_party/hyperframes-templates/20261230/localized/templates/frame-electric-studio/index.html",
+      "本地说明": "third_party/hyperframes-templates/20261230/localized/templates/frame-electric-studio/README.md",
+      "系统终端复验": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-electric-studio.json"
+    },
+    "tools": [
+      "tool-hyperframes"
+    ],
+    "style": "分屏 / 引语 / 高对比",
+    "external": {
+      "许可证": "https://github.com/nexu-io/html-video/blob/main/LICENSE",
+      "设计来源": "https://github.com/zarazhangrui/frontend-slides"
+    }
+  },
+  {
+    "id": "hfs-left-glass-popout",
+    "title": "Left Glass Popout 玻璃弹出 · HyperFrames",
+    "group": "视觉风格",
+    "state": "仅参考 · 缺 source.mp4",
+    "ready": false,
+    "stock": "已下载",
+    "version": "本地快照 2026-12-30",
+    "tags": [
+      "HyperFrames",
+      "玻璃拟态",
+      "左侧弹出",
+      "信息对照",
+      "产品界面",
+      "视觉风格"
+    ],
+    "desc": "这是视觉风格参考，不是一个独立模板。适合从左侧弹出解释卡、产品界面和信息对照。",
+    "use": "先用无素材占位做动作小样，再补 source.mp4 并检查遮挡与接片。",
+    "test": "缺少 assets/source.mp4，不能独立运行。保留为视觉结构参考，不进入生产推荐。",
+    "license": "Apache-2.0，允许商业使用和再分发。模板说明中另有署名或第三方素材要求时，以模板说明为准。",
+    "poster": "third_party/hyperframes-templates/20261230/full-repos/hyperframes/docs/public/images/studio-app/reference-demo-v2.jpg",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "work": "third_party/hyperframes-templates/20261230/localized/styles/left-glass-popout",
+    "links": {
+      "本地预览": "third_party/hyperframes-templates/20261230/localized/styles/left-glass-popout/index.html",
+      "设计说明": "third_party/hyperframes-templates/20261230/localized/styles/left-glass-popout/DESIGN.md",
+      "本地说明": "third_party/hyperframes-templates/20261230/localized/styles/left-glass-popout/README.md"
+    },
+    "tools": [
+      "tool-hyperframes"
+    ],
+    "style": "玻璃拟态 / 左侧弹出 / 对比",
+    "external": {
+      "许可证": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE"
+    }
+  }
+]

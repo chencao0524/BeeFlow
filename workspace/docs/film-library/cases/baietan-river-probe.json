@@ -1,0 +1,121 @@
+{
+  "id": "baietan-river-probe",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "红船试拍 · 航向与前景遮挡",
+  "status": "制作复核",
+  "basis": "制作中的两组本机对照，均有实际动态。第一组对比船相对江岸的航向，第二组对比同一演员在切点两边是否重影。只代表这两个问题的试验结果，未获用户验收。",
+  "sample": "artifacts/runs/rouge-01/qa/红船与灯柱-对照半速.mp4",
+  "poster": "artifacts/runs/rouge-01/qa/遮挡对照.png",
+  "intro": "水袖和浪花向后飞，船却在倒退。改好船的航向，跟着船走的遮挡又让两个花旦同框。沿江岸和人物各做一次比对。两组都是上方初试、下方修正。",
+  "refs": {
+    "半速看两组前后": "artifacts/runs/rouge-01/qa/红船与灯柱-对照半速.mp4",
+    "拍摄取舍": "artifacts/runs/rouge-01/tests/手法记录.md",
+    "试验程序": "artifacts/runs/rouge-01/source/side_by_side.py"
+  },
+  "uses": {
+    "same-frame-review": {
+      "outcome": "沿用",
+      "note": "让两次过江使用同一首帧和相同抽样位置，再把左右两种过柱方向同帧上下排放。能看到船的相对位移，也能看到上方同一角色出现两次。",
+      "proof": "artifacts/runs/rouge-01/qa/红船与灯柱-对照半速.mp4"
+    },
+    "one-hard-shot": {
+      "outcome": "调整",
+      "note": "先在本机低分辨率检查船与岸的相对运动。方向不通过时保留构图，新增抵达帧，暂不做精修。",
+      "proof": "artifacts/runs/rouge-01/qa/航向对照.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "shoreline-heading",
+      "title": "用岸边定点确认船真的在往前走",
+      "stage": "动作",
+      "styles": [
+        "微缩实景",
+        "城市风光",
+        "国风叙事"
+      ],
+      "tags": [
+        "红船",
+        "航向",
+        "过江",
+        "跟拍",
+        "倒退",
+        "背景漂移",
+        "速度",
+        "相对位移",
+        "白鹅潭",
+        "建筑",
+        "江面"
+      ],
+      "media": [
+        "vista",
+        "live"
+      ],
+      "cues": [
+        "船走反了",
+        "船头",
+        "运动方向",
+        "跟拍",
+        "车辆倒退",
+        "水花"
+      ],
+      "image": "artifacts/runs/rouge-01/qa/航向对照.png",
+      "seen": "上排浪花和袖尾都像在向前航行，船头相对远岸却右移 44。下排每隔 12 帧跟踪一次，船头始终向左，累计左移 224。均以 1024 宽画幅坐标计。",
+      "use": "保留原机位和水面高度。给末帧同一岸线，把船首移到左侧，让模型补两点间的水花与衣袖。用岸上四个固定点位移的中位数扣除摄影机移动，再看船首与绳索的位移。",
+      "test": "在首、中、尾各看一次船头与建筑边的关系，再检查中途是否折返。保留一条水花看似正确却走反的对照。",
+      "limit": "强透视、转弯或航拍绕行时，同一条岸线不能代表船所在的深度。需更换参照物并检查视差。",
+      "refs": {
+        "观察数据": "artifacts/runs/rouge-01/qa/heading-low.json",
+        "跟踪代码": "artifacts/runs/rouge-01/source/glide.py",
+        "抵达帧": "artifacts/source/dusk-arrive.png",
+        "动作指令": "artifacts/runs/rouge-01/prompts/glide-b.txt"
+      }
+    },
+    {
+      "id": "occluder-order",
+      "title": "用灯柱换景时，先挡住上一个人",
+      "stage": "转场",
+      "styles": [
+        "微缩实景",
+        "国风叙事"
+      ],
+      "tags": [
+        "遮挡",
+        "双人重影",
+        "角色重复",
+        "前景",
+        "灯笼",
+        "灯柱",
+        "同一演员",
+        "转场",
+        "穿帮"
+      ],
+      "media": [
+        "live",
+        "life",
+        "vista"
+      ],
+      "cues": [
+        "两个人",
+        "擦镜",
+        "前景遮挡",
+        "角色瞬移",
+        "镜头衔接"
+      ],
+      "image": "artifacts/runs/rouge-01/qa/遮挡对照.png",
+      "seen": "红船上的花旦在四成宽处，下一镜人在七成宽处。上排从右向左擦过时，第 144 帧柱子两侧各有一人。下排把遮挡反过来，柱子先盖住船上的人，露出醒狮后才露出花旦。",
+      "use": "先按进出画的位置选方向。让不透明的柱身藏切点，灯罩与流苏仍可透光。比较两个方向的半速实帧，即使某个方向相邻帧差更小，也要检查人物出现几次。",
+      "test": "把两版同一第 143 至 145 帧上下对照，再逐帧看前后约四分之一秒，跟踪头面、扇柄和袖尖。",
+      "limit": "左右选择只适用于这次人物站位。若新人在更左方，或有人穿柱，需要重新定方向和遮挡宽度。",
+      "refs": {
+        "初版": "artifacts/runs/rouge-01/tests/passage-3.mp4",
+        "调整": "artifacts/runs/rouge-01/tests/passage-1.mp4",
+        "柱身与灯罩": "artifacts/runs/rouge-01/source/passage.cpp",
+        "亮度对照": "artifacts/runs/rouge-01/qa/passage-metrics.json"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "e6186bf58fe88436abea01d82ab6b18ac7746a338e2b3370167ac59c19fbcc4c"
+}

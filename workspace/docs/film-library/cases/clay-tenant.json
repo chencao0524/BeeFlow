@@ -1,0 +1,49 @@
+{
+  "id": "clay-tenant",
+  "title": "猫窝一次都没睡，怎么还退不了？",
+  "edition": "定格短片 · 宠物喜剧",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "basis": "调整前后猫扑箱的对照和 834 帧全片解码，47 个复核时刻，整轨核听。",
+  "poster": "artifacts/delivery/03-lemo-animi/02-退不掉的猫窝/封面-9x16.jpg",
+  "intro": "空窝退不掉，原包装里住着猫。",
+  "refs": {
+    "交付复核": "artifacts/delivery/03-lemo-animi/02-退不掉的猫窝/制片复核.md",
+    "成片解码": "artifacts/runs/motion-03/qa/qc01/2-result.json",
+    "制作复盘": "docs/film/lemo/production-log.md",
+    "工具": "artifacts/runs/motion-03/reference/lemo-animi/SKILL.md"
+  },
+  "library_ids": [
+    "voice-qinghe-a",
+    "lemo-felt-clay"
+  ],
+  "cards": [
+    {
+      "id": "clay-cat-rim",
+      "title": "先确定猫在箱内还是箱外，再定耳尖露多高",
+      "stage": "动作",
+      "styles": [
+        "定格动画",
+        "油泥"
+      ],
+      "tags": [
+        "宠物",
+        "纸箱",
+        "遮挡",
+        "起跳"
+      ],
+      "seen": "第一版起跳前猫脚盖住猫窝边沿，容易看成先跳上窝。改成起跳时让空窝遮住身体，再通过纸箱前沿和耳尖定位进箱的动作。",
+      "use": "确定地面、前景和容器口三条边。跳跃中画完整姿态，下降对准内腔，入箱后恢复前沿。探头根据耳尖控制，别用脚底推算每个趴姿。",
+      "test": "复看起跳、最高点、前脚过沿、头落下、再次探头五个时刻，换成睡姿时不能忽然消失。",
+      "limit": "仅一条横边的箱子能这样裁。弧形容器要按实际轮廓做遮挡。工具商用需另核。",
+      "image": "artifacts/runs/motion-03/qa/qc01/2-board-1.jpg",
+      "refs": {
+        "旧版": "artifacts/runs/motion-03/qa/board-05-2.jpg",
+        "新版": "artifacts/runs/motion-03/qa/board-06-2.jpg"
+      }
+    }
+  ],
+  "movie": "artifacts/delivery/03-lemo-animi/02-退不掉的猫窝/退不掉的猫窝.mp4",
+  "batch": "20261228-douyin-craft-01",
+  "sha256": "975b99f93dd43b8ac2cdca92a48ca0192e94b667504142f89ece00c30df75f93"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "baietan-carp-studies",
+  "title": "借一点红 · 鱼眼的五次转向",
+  "edition": "绣鱼与鱼灯　19 秒半速对照",
+  "date": "2026-12-26",
+  "status": "制作复核",
+  "basis": "已核对本批次的连续原画、六段主片编码及一份五段同帧对照。只记录局部方法，未经过用户审定。",
+  "sample": "artifacts/runs/kapok-poise-01/qa/借一点红-鱼眼同帧-半速19秒.mp4",
+  "poster": "artifacts/runs/kapok-poise-01/qa/回望-两版实帧.png",
+  "intro": "一尾绣鱼先注意到朱红，再向浪花游去。等它成为珠江上的鱼灯，目光又回到身后的同伴。",
+  "refs": {
+    "五次转向": "artifacts/runs/kapok-poise-01/qa/眼神对照片段.png",
+    "视线与受光": "artifacts/runs/kapok-poise-01/source/corneas.py",
+    "动眼范围": "artifacts/runs/kapok-poise-01/qa/audit-eyes-06.json",
+    "压制结果": "artifacts/runs/kapok-poise-01/qa/鱼眼-压制后-fragment-master.json"
+  },
+  "uses": {
+    "lead-the-eyeline": {
+      "outcome": "调整",
+      "note": "把人物的视线先行移到绣鱼。瞳仁朝下，随后才入绣浪。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/精看-silk-06.png"
+    },
+    "silk-glint": {
+      "outcome": "调整",
+      "note": "鱼眼外圈沿用绣金线的受光。漆珠高光在眼内按光源和球面变化，不能随纹理一起平移。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/回望-两版实帧.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "pupil-finds-the-next-shot",
+      "title": "鱼先看向哪儿，下一镜就往哪儿走",
+      "stage": "动作",
+      "styles": [
+        "刺绣",
+        "非遗",
+        "文化短片",
+        "动物"
+      ],
+      "tags": [
+        "视线",
+        "鱼眼",
+        "瞳孔",
+        "高光",
+        "眼神",
+        "绣鱼",
+        "鱼灯",
+        "回望",
+        "灵动",
+        "眼珠"
+      ],
+      "cues": [
+        "扇上绣鱼",
+        "绣鱼",
+        "鱼眼",
+        "鱼灯",
+        "鱼游",
+        "灯鱼",
+        "动物的眼睛"
+      ],
+      "image": "artifacts/runs/kapok-poise-01/qa/回望-两版实帧.png",
+      "seen": "旧版金色眼圈和黑眼珠随鱼头一道转，绣线和灯纸很细，眼神却一直看着同一个地方。",
+      "use": "先按情节给它找可看的东西。靠近扇沿先看朱红，游入绣浪前眼珠向下，入江后放慢一点回望。先后错开大鱼和两尾小鱼。保留眼圈、外轮廓和原鱼身，瞳仁的方向、暮色映光和灯珠的亮度分别做。",
+      "test": "同一时间看整条鱼和局部。关掉眼内处理再打开，观察鱼头摆向、瞳孔和反光各自何时转。压制前后分别比较眼窝内亮度差。回到原片尺寸，检查眼珠有没有亮成一颗白点。",
+      "limit": "黑漆眼、玻璃眼和绣珠可以有集中的高光。哑光纸剪、墨线绘鱼应按材质减弱反光。远景只有几像素时只留受光变化。",
+      "refs": {
+        "同帧半速": "artifacts/runs/kapok-poise-01/qa/借一点红-鱼眼同帧-半速19秒.mp4",
+        "相机和注意点": "artifacts/runs/kapok-poise-01/source/corneas.py",
+        "球面渲染": "artifacts/runs/kapok-poise-01/source/ocular.cpp",
+        "局部图像": "artifacts/runs/kapok-poise-01/qa/精看-giant-06.png",
+        "解码检查": "artifacts/runs/kapok-poise-01/source/eyesonfilm.py"
+      }
+    },
+    {
+      "id": "track-eye-before-compositing",
+      "title": "鱼跃到夜空前，先在鱼身上找到眼睛",
+      "stage": "转场",
+      "styles": [
+        "非遗",
+        "微距",
+        "合成"
+      ],
+      "tags": [
+        "出扇",
+        "运动模糊",
+        "眼睛",
+        "眼窝",
+        "高光",
+        "夜空",
+        "快门",
+        "鱼灯",
+        "跟踪",
+        "跳出画面"
+      ],
+      "cues": [
+        "鱼跃",
+        "跃扇",
+        "绣鱼跃出",
+        "快速出画",
+        "夜空中的鱼灯"
+      ],
+      "image": "artifacts/runs/kapok-poise-01/qa/跃出-高光两种快门.png",
+      "seen": "从成片中追最暗位置，鱼眼一遇到夜空，反光就跳到了额头外面。只照一瞬间的亮点，鱼身拖着影子，眼睛却像贴纸。",
+      "use": "先在未合到夜空的活动鱼灯上找眼窝。按同一时刻的缩放和转角投回画面，遮挡段随鱼身一起淡出。越界时让高光的曝光跨度和鱼身匹配。",
+      "test": "在眼睛贴着暗天的前后逐格对比，既看整尾鱼也看大图。试短快门和同拍快门各一次。眼窝经过遮挡时检查落点与透明度，在编码版再看一遍。",
+      "limit": "需要可还原的鱼身运动和独立底片。只有合成画面时，先用相邻轮廓确认眼窝位置，必要时手工量锚点。",
+      "refs": {
+        "越界失败对照": "artifacts/runs/kapok-poise-01/qa/向灯-四拍.png",
+        "两种快门与原镜": "artifacts/runs/kapok-poise-01/qa/跃出-高光两种快门.png",
+        "独立鱼身定位": "artifacts/runs/kapok-poise-01/source/lacuna.py",
+        "眼位记录": "artifacts/runs/kapok-poise-01/work/sockets-04.json",
+        "快门计算": "artifacts/runs/kapok-poise-01/source/corneas.py"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "sha256": "54d2eefba0b861aa06e04e735f70ed00e9e63f55c244815817dfaf1c0478b40a"
+}

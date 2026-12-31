@@ -1,0 +1,60 @@
+{
+  "id": "ny6-phone-focus",
+  "title": "一年前的电话 · 那声“嗯”",
+  "date": "2026-12-29",
+  "edition": "审看 06a · 第 27 镜",
+  "status": "制作复核",
+  "basis": "对照电话两头的反应。核过同一段原声的两次表演、试剪和完整片。制作选择，待观众看。",
+  "intro": "听到对面说“我先挂啦”，她抿嘴笑了一下，轻轻回了一声“嗯”。",
+  "movie": "artifacts/delivery/一年前的电话-审看06a/一年前的电话.mp4",
+  "poster": "artifacts/runs/take07/qa/nod-06a.jpg",
+  "refs": {
+    "逐镜和原声": "docs/phone07/实剪与原声06a.md",
+    "拍摄和取帧": "artifacts/runs/take07/qa/full02/sources.json",
+    "两版逐项对照": "artifacts/runs/take07/qa/full02/delta.json",
+    "七镜小样": "artifacts/runs/take07/output/phoneClearB/一年前的电话.mp4",
+    "逐句复看": "artifacts/delivery/一年前的电话-审看06a/逐句复看.html"
+  },
+  "cards": [
+    {
+      "id": "ny6-phone-eye-cut",
+      "title": "一声“嗯”，等她把嘴合上",
+      "stage": "动作",
+      "styles": [
+        "剧情短片",
+        "人物特写"
+      ],
+      "tags": [
+        "电话",
+        "点头",
+        "眼神",
+        "清晰度",
+        "口型",
+        "对白",
+        "接片",
+        "重拍"
+      ],
+      "image": "artifacts/runs/take07/qa/nod-06a.jpg",
+      "seen": "两排对应同一段“嗯，快吃吧”。上排点头时脸部模糊，转到“吧”还在张口。下排抿嘴，眼睛有笑意，“吧”后垂眼。两版字幕、声音和前后切点都相同。新原画先按整段估计取第 8 帧起，切入对话后偏移估计为负一帧。改从第 7 帧起，五句连看自然，整镜估计回到零。",
+      "use": "先定“嗯”的闭唇和说完后眼睛看向哪里。只重演短答，带上前后的停顿。保持录音和切点，比较相邻两种入点，留出嘴形收完的时间。",
+      "test": "先看上句结束和答话前的眼神，再看说完后怎样交还给对方。把这句和上下文一起输出复听，连着看点头最急的几帧。片段和整片分别验声音，保留两次取帧。",
+      "limit": "本例是隔着电话的短答，抬眼时仍短暂朝向镜头，开口时两帧略软。整镜估计不能代替逐音节、眼神和听感判断。这里的取帧差不能搬到另一条原画。",
+      "refs": {
+        "同帧位对照": "artifacts/runs/take07/qa/nod-06a.json",
+        "第一次取帧": "artifacts/runs/take07/output/phoneClearA/align/check.json",
+        "第二次取帧": "artifacts/runs/take07/output/phoneClearB/align/check.json",
+        "完整片对时": "artifacts/runs/take07/qa/full02/faces/checks.json",
+        "开口前后": "artifacts/runs/take07/qa/two-inmotion.jpg"
+      }
+    }
+  ],
+  "uses": {
+    "ny6-phone-table-reaction": {
+      "outcome": "沿用",
+      "note": "保留原声，截取一句单独补拍。嘴唇先不动，靠眼神接住对方的笑，最后自然垂眼。第 27 镜共 41 帧。",
+      "proof": "artifacts/runs/take07/qa/nod-06a.jpg"
+    }
+  },
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "90b1908f8bd89ed6194053c1bd2660ac71f8267b9fd64b317be052cdba713e5c"
+}

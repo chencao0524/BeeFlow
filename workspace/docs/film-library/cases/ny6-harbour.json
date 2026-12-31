@@ -1,0 +1,41 @@
+{
+  "id": "ny6-harbour",
+  "title": "窗前的第六座城",
+  "date": "2026-12-29",
+  "edition": "审看02",
+  "status": "制作复核",
+  "basis": "导出文件解码、抽帧，观众反馈待收。",
+  "movie": "artifacts/delivery/青禾跨年六条-审看02/01-窗前的第六座城/窗前的第六座城.mp4",
+  "intro": "悉尼烟花图生视频先核实设备，再看动态",
+  "refs": {
+    "制作记录": "docs/剪辑实录.md"
+  },
+  "cards": [
+    {
+      "id": "ny6-harbour-review",
+      "title": "悉尼烟花图生视频先核实设备，再看动态",
+      "tags": [
+        "跨年",
+        "镜头",
+        "窗前的第六座城"
+      ],
+      "stage": "动作",
+      "styles": [
+        "实拍"
+      ],
+      "image": "artifacts/runs/take01/qa2/final1/grid.jpg",
+      "seen": "终端与工作区看到的 Metal 设备不同，模型可以读取。",
+      "use": "同张图片在本机 CPU LTX 2.5 生成 41 帧烟花。保留照片与提示词、模型摘要、计时与五帧图，单独核验 MLX。",
+      "test": "比较首帧、第五秒、关键转折和最后一帧，复查实际输出的时间戳。",
+      "limit": "工作区禁用 Metal，CPU 耗时不代表 GPU。",
+      "refs": {
+        "解码": "artifacts/runs/take01/qa2/final1/check.json",
+        "试拍": "artifacts/runs/take01/qa/harbour.jpg",
+        "设备": "docs/本机GPU核验.md"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "63b1396924c1312ce3af2ed817784c4906df0236aabd816101725a82d500b3c7",
+  "poster": "artifacts/runs/take01/qa2/final1/grid.jpg"
+}

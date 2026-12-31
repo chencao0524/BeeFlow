@@ -1,0 +1,25 @@
+{
+  "id": "paw-tests29",
+  "title": "小猫的毕业考 · 铲屎官版04",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "整片解码、音轨探测与抽帧，非发布数据。",
+  "movie": "artifacts/delivery/06-小猫的毕业考-铲屎官版04/小猫的毕业考.mp4",
+  "intro": "保留跨毯动作和印章，续接抽纸、泥脚和送玩具。第二题先抱猫还是先拖地，最后印章转给主人。",
+  "poster": "artifacts/qa/final29-06/grid.jpg",
+  "refs": {
+    "探测": "artifacts/qa/final29-06/probe.json",
+    "复核": "docs/12月29日-复核06.md"
+  },
+  "uses": {
+    "kitten-line-action": {
+      "outcome": "调整",
+      "note": "保留跨毯动作和印章，续接抽纸、泥脚和送玩具。第二题先抱猫还是先拖地，最后印章转给主人。",
+      "proof": "artifacts/qa/final29-06/grid.jpg"
+    }
+  },
+  "batch": "20261229-douyin-wishes-01",
+  "cards": [],
+  "sha256": "5fcc15c6eb4ba6ba133b709728705c0fe88d40b5d3a6c5d0bd140b28586230ad"
+}

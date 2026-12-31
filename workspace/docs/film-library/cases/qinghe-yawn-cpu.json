@@ -1,0 +1,73 @@
+{
+  "id": "qinghe-yawn-cpu",
+  "title": "猫打完哈欠，舌头往哪边拐？",
+  "edition": "授权实拍 · 定向回放小样",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/青禾电台-猫打哈欠-CPU实拍小样/青禾电台-猫打完哈欠舌头往哪边拐.mp4",
+  "basis": "一条署名实拍、前后两组指示圈位置、双速度时间线与 405 帧复核。仅本机试片，未发布。",
+  "intro": "第一遍先猜，第二遍把速度放慢，最后把圈去掉再看。整条视频只用了一段猫的原始动作。",
+  "refs": {
+    "素材、权利和实测": "docs/制作复核.md",
+    "动作与时间表": "docs/素材索引.json",
+    "前五秒": "artifacts/runs/cpu-01/work/pilot02/film.mp4",
+    "原速慢放与回看": "artifacts/runs/cpu-01/qa/final03.jpg",
+    "作者及改动说明": "artifacts/delivery/青禾电台-猫打哈欠-CPU实拍小样/文案与署名.txt"
+  },
+  "cards": [
+    {
+      "id": "real-motion-replay",
+      "title": "同一段实拍，先辨方向，再跟着细节回看",
+      "stage": "动作",
+      "styles": [
+        "科普短视频",
+        "实拍标注"
+      ],
+      "tags": [
+        "宠物",
+        "猫",
+        "实拍",
+        "慢放",
+        "时间戳",
+        "特写",
+        "CPU",
+        "跟踪",
+        "标注",
+        "授权素材",
+        "素材复用",
+        "真实感",
+        "回放"
+      ],
+      "image": "artifacts/runs/cpu-01/qa/final03.jpg",
+      "seen": "第一遍不到两秒，猫的舌头已往画面右边扫。原片由作者慢放四倍。第二遍保持原片速度，圈先跟鼻尖，后跟舌尖。第一次算出的位置落在下巴，按最终竖幅校正后才对到鼻子。第三遍去掉圈，原速看到猫低头。",
+      "use": "先锁定能解释完整问题的实拍动作，记录作者、许可、原速关系、方向、动作起止和关键帧。问句与动作一起开始。按实际显示时间取帧，在最终裁切坐标跟踪目标。慢放时让提示跟随目标，标明定格，再撤提示回到原速验证。",
+      "test": "原文件 19.309 秒，猫舔鼻可见区域约 12.54 至 13.83 秒。第一遍从原片 5.65 秒起按四倍取样。成片第 93、229、248、300 帧切换慢放、定格、继续慢放与回看。检查第 195、210、222、253、261 帧的圈和舌尖，逐帧对照第一组偏低的标注。本机软件解码与素材准备 3.50 秒，最后合成 6.04 秒，另计找片与配音。",
+      "limit": "只在这一个有速度说明的竖片验证。色块阈值、鼻尖坐标、转速不通用。不能从一个动作推断习性，不能镜像后仍说同一方向，也不能凭开源工具许可决定素材可用。原片和改编按照 CC BY-SA 4.0 保留作者与改动。",
+      "refs": {
+        "原片与作者": "docs/制作复核.md",
+        "指示圈偏低": "artifacts/runs/cpu-01/qa/checkNose02.jpg",
+        "指示圈复核": "artifacts/runs/cpu-01/qa/checkNose03.jpg",
+        "按显示时间取帧": "artifacts/runs/cpu-01/source/prepare2.py",
+        "坐标和标注": "artifacts/runs/cpu-01/source/cut3.py",
+        "软件合成复核": "artifacts/runs/cpu-01/qa/verification03.json",
+        "按动作找素材": "artifacts/runs/cpu-01/source/find_shots.py",
+        "负例与许可测试": "artifacts/runs/cpu-01/qa/search-tests.json"
+      }
+    }
+  ],
+  "uses": {
+    "survey-shot-line": {
+      "outcome": "调整",
+      "note": "建筑对位改成校验特写里移动的鼻尖。保留原片、裁后坐标和时间，逐帧对照提示圈与真实物体。",
+      "proof": "artifacts/runs/cpu-01/qa/checkNose03.jpg"
+    },
+    "swim-without-camera": {
+      "outcome": "调整",
+      "note": "原动作只来自同一台相机。第一次亮出问题、最后回放都固定缩放，第二次轻推，按机位投影校准指示圈。",
+      "proof": "artifacts/runs/cpu-01/qa/final03.jpg"
+    }
+  },
+  "batch": "20261228-multi-cpu-01",
+  "sha256": "82958ff370168326aa6947cd3fd4612a537caead95e28713fa7ed956824d8da6",
+  "poster": "artifacts/runs/cpu-01/qa/final03.jpg"
+}

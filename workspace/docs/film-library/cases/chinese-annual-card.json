@@ -1,0 +1,49 @@
+{
+  "id": "chinese-annual-card",
+  "title": "每天刷手机四小时，一年有多少天？",
+  "edition": "中文信息卡 · 0.1.0",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "basis": "用本机 Chrome 对实例逐帧定位，解码 720 帧，1080×1920，30 帧/秒。",
+  "sample": "artifacts/delivery/685275-样片.mp4",
+  "poster": "artifacts/delivery/685275.jpg",
+  "intro": "用两次排版对照检查竖屏的断句、字号和动画位移。修正版保留原生数字和转场。",
+  "refs": {
+    "目录和包版本": "docs/MotionGit公开模板核验.md",
+    "完整分辨率": "artifacts/delivery/685275-屏幕时间-动效试装.mp4"
+  },
+  "library_ids": [],
+  "cards": [
+    {
+      "id": "mg-vertical-break",
+      "title": "给中文数字留一个完整的行尾",
+      "stage": "造型",
+      "styles": [
+        "竖屏信息卡",
+        "动态排版"
+      ],
+      "tags": [
+        "中文断行",
+        "大数字",
+        "留白",
+        "标题",
+        "MotionGit"
+      ],
+      "image": "artifacts/runs/catalog01/qa/card-strip.jpg",
+      "seen": "原稿把「一年」分到两行，清单标题压住第二项，结尾的「时」孤零零地落在下一行。",
+      "use": "在实例里按语义换行。消掉标题重复的纵向位移，把结尾缩成「一年六十天零二十小时」。保留原包以便更新。",
+      "test": "核查 2.85、17.15、23 秒，比较各段文字边界和进出场过程。",
+      "limit": "只测此版中文竖屏。切换字体、标题或字号后须再验。标题进入前有空场，成片不要照搬这个开头。",
+      "refs": {
+        "原版问题": "artifacts/runs/catalog01/qa/unfixed.jpg",
+        "单例排版": "artifacts/runs/catalog01/source/layout_zh.py",
+        "核验": "artifacts/runs/catalog01/qa/685275.json"
+      }
+    }
+  ],
+  "batch": "20261228-multi-library-01",
+  "sha256": "54028db9c8191847c042b6a05f503b4d7dd55a71f762eea29d0e144317782c72",
+  "archived_library_ids": [
+    "mg-685275"
+  ]
+}

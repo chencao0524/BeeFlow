@@ -1,0 +1,186 @@
+{
+  "id": "baietan-poise",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "45 秒 · 流韵版",
+  "date": "2026-12-26",
+  "status": "制作复核",
+  "basis": "用户指出上一版送扇时身段不顺、收扇后手指朝向反了，几处鱼眼也缺少生气。本次按两版同帧、整镜和半速接片复核。尚未获用户验收或粤剧专业审定。",
+  "movie": "artifacts/delivery/白鹅潭-借一点红-流韵版-45秒-蜂羽映境.mp4",
+  "poster": "artifacts/runs/kapok-poise-01/qa/逐镜-01/右手持扇.png",
+  "intro": "绣鱼先瞧见朱红，再看向江水。花旦望向白狮，把团扇送出去，白狮睁开眼。她收扇等着，漆面那一点红开出一朵木棉。",
+  "refs": {
+    "原速八秒": "artifacts/runs/kapok-poise-01/qa/借一点红-送扇点睛-原速8秒.mp4",
+    "身段半速对照": "artifacts/runs/kapok-poise-01/qa/借一点红-送扇点睛-同帧半速12秒.mp4",
+    "鱼眼半速对照": "artifacts/runs/kapok-poise-01/qa/借一点红-鱼眼同帧-半速19秒.mp4",
+    "握扇对照": "artifacts/runs/kapok-poise-01/qa/29秒-右手对照.png",
+    "看片页": "artifacts/runs/kapok-poise-01/qa/看片.html",
+    "制作复核": "docs/qa-流韵版.md",
+    "核对来源": "artifacts/runs/kapok-poise-01/output/master-01/sources.json",
+    "制作取舍": "artifacts/runs/kapok-poise-01/qa/repair_decisions.jsonl",
+    "交付实帧": "artifacts/runs/kapok-poise-01/qa/交付回读-同框与鱼眼.png"
+  },
+  "uses": {
+    "shoulder-through-the-turn": {
+      "outcome": "调整",
+      "note": "侧身够向狮眼时，人先倒向一侧。改由眼神先找到白狮，腰肩轻移，右肘再送。跟观众看得清的衣纹，检查上身有没有跟着手走。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/逐镜-01/同向-肩臂.jpg"
+    },
+    "open-wrist-lift-cuff": {
+      "outcome": "调整",
+      "note": "取消了左臂向外甩袖的手势。左手在腹前提住来袖，露出前臂方向和纱的落势。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/逐镜-01/提袖.png"
+    },
+    "fan-middle-pose": {
+      "outcome": "不适用",
+      "note": "收扇段给三个姿势引导时，在姿势之间出现两张脸、两把扇。改用相同握法的首尾两点引导，比较中段的折肘。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/试镜-return.jpg"
+    },
+    "register-silk-inside-rim": {
+      "outcome": "沿用",
+      "note": "先量运动底片中握在手中的扇圈，金属柄扣盖回绢面前方。绣鱼离开后，牡丹和鱼的白线随扇一起走。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/逐镜-01/送扇.png"
+    },
+    "one-rim-one-exposure": {
+      "outcome": "调整",
+      "note": "扇沿单圈后，朱色还可能比扇沿多留一拍。让两者在接触前使用同一个曝光时刻，压到漆面时再把残朱收进花瓣。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/点睛-丝绢落漆-附着.png"
+    },
+    "fish-leaves-the-stitches": {
+      "outcome": "沿用",
+      "note": "保留鱼须、头、尾依次离绢的动作。鱼跃出扇面时，鱼眼的反光跟随同一段快门。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/逐镜-01/出扇.png"
+    },
+    "contact-on-curved-lacquer": {
+      "outcome": "调整",
+      "note": "眼睑正在抬，把红印固定在睑边会带着它跑。追黑漆内反射的楼灯，量出色要留下的位置。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/落朱-反光与附着-01.json"
+    },
+    "lead-the-eyeline": {
+      "outcome": "沿用",
+      "note": "从低眉到看狮，先交代朱红和白狮的方位。握扇手留在胸前，眼神起了再走。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/逐镜-01/09.jpg"
+    },
+    "score-lock": {
+      "outcome": "沿用",
+      "note": "接朱、触眼和还花沿用原来的鼓点。新镜头按原时位接入，核对四版音频包和解码后的采样。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/witness-01.json"
+    },
+    "mark-yuv-in-and-out": {
+      "outcome": "沿用",
+      "note": "保留片子的颜色标记，按原速一遍、半速一遍接出检查片，逐窗口回对成片的亮度。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/逐镜-01/节奏检验.json"
+    },
+    "pupil-finds-the-next-shot": {
+      "outcome": "沿用",
+      "note": "近景顺着朱珠、绣浪和江灯依次转眼。实片核对眼窝内的亮度变化，远处小鱼不做夸张转动。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/鱼眼-压制后-01-master.json"
+    },
+    "track-eye-before-compositing": {
+      "outcome": "沿用",
+      "note": "第二次跃出扇沿时，在运动中的鱼身先找眼窝，再合到深色夜空。对照完整鱼身和鱼眼近景，检验跃出前后。",
+      "proof": "artifacts/runs/kapok-poise-01/qa/逐镜-01/扇到灯.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "follow-the-grip-through-the-cut",
+      "title": "右手还握着同一把扇吗",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "人物表演",
+        "文化短片"
+      ],
+      "tags": [
+        "拿反了",
+        "手反了",
+        "肩膀",
+        "身体别扭",
+        "动作不协调",
+        "侧倒",
+        "身段",
+        "收肘",
+        "握扇",
+        "折腕",
+        "指甲",
+        "首尾帧",
+        "水袖",
+        "持物"
+      ],
+      "cues": [
+        "右手持扇",
+        "拢袖",
+        "握扇",
+        "收扇",
+        "沉肘",
+        "右肘",
+        "手腕翻转"
+      ],
+      "image": "artifacts/runs/kapok-poise-01/qa/29秒-右手对照.png",
+      "seen": "旧版里，手腕在侧倒时被大袖遮住，收回来连手指绕柄的方向也换了。只停在扇子最靠近狮子的那一刻，很容易漏看。",
+      "use": "从持物人的视角分清左右手。在起势和收势各挑一帧，找指甲、拇指和扇柄尾扣。先用两个握法一致的端点引导整段。另一手可以顺势接住水袖。中间单独切近物时，回到人身上还要看见相同的持握方向。",
+      "test": "先缩小画面，遮住扇子看身体有没有斜倒。再按原尺寸追肩头牡丹、腰封和持柄手，核对动作快的几格与收住后的几格。全景和手部放在同一个时间点，对着看哪一面有指甲、柄尾从哪边露出来。最后看耳坠和袖纱什么时候停。",
+      "limit": "衣纹会被手遮住，不能直接把跟踪位移当作骨骼。此处一直是一只手持扇。换手、翻道具、换到对侧机位时，应先交代遮挡前后的动作。",
+      "refs": {
+        "实片两版对照": "artifacts/runs/kapok-poise-01/qa/借一点红-送扇点睛-同帧半速12秒.mp4",
+        "两臂与肩腰": "artifacts/runs/kapok-poise-01/qa/逐镜-01/同向-肩臂.jpg",
+        "手与柄尾": "artifacts/runs/kapok-poise-01/qa/逐镜-01/同向-指节.jpg",
+        "两端引导": "artifacts/runs/kapok-poise-01/source/rig-shore.json",
+        "早期叠影": "artifacts/runs/kapok-poise-01/qa/试镜-return.jpg",
+        "局部跟踪": "artifacts/runs/kapok-poise-01/source/together.py",
+        "收势表演": "artifacts/runs/kapok-poise-01/prompts/settle.txt",
+        "收扇 33 帧": "artifacts/runs/kapok-poise-01/qa/逐镜-01/收扇-逐帧.jpg",
+        "印片重测": "artifacts/runs/kapok-poise-01/qa/逐镜-01/握扇定位.json",
+        "入点改变时重新量手": "artifacts/runs/kapok-poise-01/source/reviewpoints.py"
+      }
+    },
+    {
+      "id": "one-drop-two-lenses",
+      "title": "从全景切到近景，让扇沿接着走",
+      "stage": "转场",
+      "styles": [
+        "微距",
+        "非遗",
+        "实景合成"
+      ],
+      "tags": [
+        "点睛",
+        "动接动",
+        "视差",
+        "进出画",
+        "手腕",
+        "双机位",
+        "扇缘",
+        "触眼",
+        "两滴",
+        "飘着",
+        "近景",
+        "抬眼"
+      ],
+      "cues": [
+        "扇沿触眼",
+        "狮眼近景",
+        "朱红点睛",
+        "点实",
+        "朱红与黑漆",
+        "金圈触漆"
+      ],
+      "image": "artifacts/runs/kapok-poise-01/qa/逐镜-01/点睛.png",
+      "seen": "把原来横握扇柄的特写接到竖握的同框镜头里，插入和退出都像换了手。只对齐特写的扇心，靠近镜头的扇沿会突然加速，接触时还可能多出一道红。",
+      "use": "把点睛时刻钉在鼓点上。先根据眼圈换算机位，再量近物与眼圈之间的视差。用全景最后几格确定进近速度，收势最初几格确定退出速度。在两端之间重算扇心和弧度，让朱红短暂压实。颜色留在漆面反光的位置。",
+      "test": "去掉手部特写的干扰，把全景、近景和收势按原速连看。慢放只盯同一颗朱点，检查金圈刚接触、受压、分离三格。再从收势往前看，握法、露出的扇柄、指向和速度是否接得上。",
+      "limit": "机位换算要用两景里都看得见的物件。实物真有自转或反光跟着镜头移动时，不能套本片的固定漆面位置。换收扇入点后要重算近景的离开速度。",
+      "refs": {
+        "扇沿落朱": "artifacts/runs/kapok-poise-01/qa/点睛-丝绢落漆-附着.png",
+        "接触前后": "artifacts/runs/kapok-poise-01/qa/朱红-附着-01.jpg",
+        "反光与开合": "artifacts/runs/kapok-poise-01/qa/落朱-反光与附着-01.json",
+        "手势接入": "artifacts/runs/kapok-poise-01/source/arcbridge.py",
+        "湿朱": "artifacts/runs/kapok-poise-01/source/capillary.py",
+        "机位测量": "artifacts/runs/kapok-poise-01/source/parallax.py",
+        "原速接片": "artifacts/runs/kapok-poise-01/qa/借一点红-送扇点睛-原速8秒.mp4"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "sha256": "06783aa372b7a1f2fd3a0152ec7969dbfcbc9a4374a73ac298379bafa9ca85ad"
+}

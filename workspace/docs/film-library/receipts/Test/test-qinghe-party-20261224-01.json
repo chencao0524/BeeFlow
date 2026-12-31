@@ -1,0 +1,391 @@
+{
+  "source_project": "Test",
+  "package_id": "test-qinghe-party-20261224-01",
+  "manifest_sha256": "4e87a29ee23c3dca08e111eb8d1b26b00a34953a99656f90c64b3b5f884bfcd6",
+  "files": 54,
+  "cases": 3,
+  "cards": 11,
+  "uses": 4,
+  "format": "beeflow-film-receipt/v1",
+  "protocol": "beeflow-film-handoff/v1",
+  "state": "已入库",
+  "items": [
+    {
+      "batch": "20261219-douyin-party-01",
+      "lesson": "artifacts/runs/occlusion-03/qa/lesson.json",
+      "case_id": "party-occlusion-03",
+      "status": "制作复核",
+      "primary_sha256": "fcea4db18c08abc1408e990d8dab69b254d4de78874cfd2926022ab6e96d33f4",
+      "cards": [
+        "party-grip-axis",
+        "party-sleeve-hold"
+      ],
+      "uses": [
+        "same-frame-review"
+      ],
+      "state": "已入库",
+      "related": {
+        "party-grip-axis": [
+          {
+            "id": "same-shape-cut",
+            "title": "换了材料，视线还有落点",
+            "tags": [
+              "变形",
+              "遮挡"
+            ]
+          },
+          {
+            "id": "open-wrist-lift-cuff",
+            "title": "翻腕先看空手，再看被它挡住的袖口",
+            "tags": [
+              "遮挡"
+            ]
+          },
+          {
+            "id": "wrist-through-lantern",
+            "title": "拂袖越过灯笼，保住短暂露出的手腕",
+            "tags": [
+              "遮挡"
+            ]
+          }
+        ],
+        "party-sleeve-hold": [
+          {
+            "id": "party-grip-axis",
+            "title": "先找握点和瓶身，再补露出的瓶口",
+            "tags": [
+              "变形",
+              "遮挡"
+            ]
+          },
+          {
+            "id": "same-shape-cut",
+            "title": "换了材料，视线还有落点",
+            "tags": [
+              "变形",
+              "遮挡"
+            ]
+          },
+          {
+            "id": "occluder-order",
+            "title": "用灯柱换景时，先挡住上一个人",
+            "tags": [
+              "前景",
+              "遮挡"
+            ]
+          }
+        ]
+      },
+      "classes": {
+        "party-grip-axis": [
+          "动作",
+          [
+            "人物替换",
+            "多人遮挡"
+          ]
+        ],
+        "party-sleeve-hold": [
+          "动作",
+          [
+            "人物替换",
+            "多人遮挡"
+          ]
+        ]
+      },
+      "case_sha256": "449e3adb9fcfc648ac63b98139817f5b6abdce51823403318082dec77e19ea86"
+    },
+    {
+      "batch": "20261219-douyin-party-01",
+      "lesson": "artifacts/runs/source-18/qa/lesson.json",
+      "case_id": "party-source-18",
+      "status": "制作复核",
+      "primary_sha256": "45d70070624c2ef184ff277aef5442297d10391eb1c03f2a44fb643a874344b0",
+      "cards": [
+        "party-source-range"
+      ],
+      "uses": [],
+      "state": "已入库",
+      "related": {
+        "party-source-range": []
+      },
+      "classes": {
+        "party-source-range": [
+          "交付",
+          [
+            "人物替换",
+            "版本对照"
+          ]
+        ]
+      },
+      "case_sha256": "7166b86f31b23980281f36081d64e68c3910678dbd1aa8628c4fad768cd782f8"
+    },
+    {
+      "batch": "20261224-douyin-qinghe-01",
+      "lesson": "artifacts/runs/qinghe-full-01/qa/lesson.json",
+      "case_id": "qinghe-birth-01",
+      "status": "选用发布",
+      "primary_sha256": "7400db77633e090fc8ef279bdf403ca391fe76643c767db9a3aeb54609d95810",
+      "cards": [
+        "qh-decision-story",
+        "qh-presenter-pose",
+        "qh-screen-clicks",
+        "qh-blink-control",
+        "qh-two-reads",
+        "qh-question-tone",
+        "qh-track-matrix",
+        "qh-public-proof"
+      ],
+      "uses": [
+        "bilingual-alignment",
+        "one-voice",
+        "same-frame-review"
+      ],
+      "state": "已入库",
+      "related": {
+        "qh-decision-story": [],
+        "qh-presenter-pose": [
+          {
+            "id": "hand-release-order",
+            "title": "松开道具的几格，先看连续原帧",
+            "tags": [
+              "手指"
+            ]
+          },
+          {
+            "id": "master-gesture-registration",
+            "title": "换高清素材时，重新找准指尖的时刻",
+            "tags": [
+              "手势"
+            ]
+          },
+          {
+            "id": "hold-through-turn",
+            "title": "翻身时，绳子还在手里",
+            "tags": [
+              "手指"
+            ]
+          }
+        ],
+        "qh-screen-clicks": [
+          {
+            "id": "poster-reframe-type",
+            "title": "换封面比例时，给题字重新留位置",
+            "tags": [
+              "竖屏"
+            ]
+          }
+        ],
+        "qh-blink-control": [
+          {
+            "id": "lead-the-eyeline",
+            "title": "先让人看见她在看什么",
+            "tags": [
+              "眨眼",
+              "眼神",
+              "表情"
+            ]
+          },
+          {
+            "id": "fan-and-gaze",
+            "title": "用扇子藏住笑，留一双眼睛问话",
+            "tags": [
+              "眨眼",
+              "眼神",
+              "表情"
+            ]
+          },
+          {
+            "id": "gaze-then-smile",
+            "title": "回眸致谢时，目光先落定，笑意再跟上",
+            "tags": [
+              "眼神",
+              "表情"
+            ]
+          }
+        ],
+        "qh-two-reads": [],
+        "qh-question-tone": [],
+        "qh-track-matrix": [
+          {
+            "id": "score-lock",
+            "title": "换画面时守住音乐的落点",
+            "tags": [
+              "音轨"
+            ]
+          },
+          {
+            "id": "one-hard-shot",
+            "title": "先试最容易露馅的那一步",
+            "tags": [
+              "试片"
+            ]
+          }
+        ],
+        "qh-public-proof": [
+          {
+            "id": "qh-screen-clicks",
+            "title": "网页放大时，让点击和弹窗始终对得上",
+            "tags": [
+              "竖屏"
+            ]
+          },
+          {
+            "id": "poster-reframe-type",
+            "title": "换封面比例时，给题字重新留位置",
+            "tags": [
+              "竖屏"
+            ]
+          }
+        ]
+      },
+      "classes": {
+        "qh-decision-story": [
+          "叙事",
+          [
+            "虚拟主播",
+            "制作实录"
+          ]
+        ],
+        "qh-presenter-pose": [
+          "造型",
+          [
+            "虚拟主播",
+            "口播"
+          ]
+        ],
+        "qh-screen-clicks": [
+          "动作",
+          [
+            "网页录屏",
+            "制作实录"
+          ]
+        ],
+        "qh-blink-control": [
+          "动作",
+          [
+            "虚拟主播",
+            "口播"
+          ]
+        ],
+        "qh-two-reads": [
+          "声音",
+          [
+            "虚拟主播",
+            "口播"
+          ]
+        ],
+        "qh-question-tone": [
+          "声音",
+          [
+            "中文配音",
+            "口播"
+          ]
+        ],
+        "qh-track-matrix": [
+          "交付",
+          [
+            "多版本交付",
+            "制作实录"
+          ]
+        ],
+        "qh-public-proof": [
+          "交付",
+          [
+            "短视频发布"
+          ]
+        ]
+      },
+      "case_sha256": "ff8f0624d5fc068a3c2c1081c102dfd574a5ec2fcb8cf4e79256437fa54f68d1"
+    }
+  ],
+  "before": {
+    "cases": 31,
+    "cards": 67,
+    "uses": 112
+  },
+  "added": {
+    "cases": 3,
+    "cards": 11,
+    "uses": 4
+  },
+  "batch_files": 51,
+  "excluded": [
+    "接收说明.md",
+    "经验预览.html",
+    "预检结果.json"
+  ],
+  "receipt": "workspace/docs/film-library/receipts/Test/test-qinghe-party-20261224-01.json",
+  "evidence": {
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/bottles.json": "00858041a7a1ae7019cfccdda79104a101235efab8d1b045b7ab2a51253790c9",
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/crops.json": "0d85e29fd9f720a01c671e84874b250c5e8c5d6a196de0c18e14d16de1cacfad",
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/decisions.json": "2d46aaea410f47080da1e48b91821b4bec3c581adb61b88322ad3bd52673c84e",
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/left-491.jpg": "ed18254eb0520a80fa804af53e641d019c15200f666fd469cf8d5ae3b3d814d6",
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/left-549.jpg": "fcea4db18c08abc1408e990d8dab69b254d4de78874cfd2926022ab6e96d33f4",
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/lesson.json": "c40ed94243d6d350c74aa989f050b4be9838ab5e23bac60cb082885e527afeac",
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/measurements.json": "9c6e23cb6c97ac5cf69e084ca7568a5748d92a3ab7d1ff658b8e8870a81af11f",
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/right-751.jpg": "3792e64ab65c721d531af9af8614cd33bdb34d3f70bdfa99663e45d607c5928a",
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/wrist-590.jpg": "9f26976cc51b9f3e4793ae410635106963247a44b1ed39e44367831e71daae61",
+    "batches/20261219-douyin-party-01/artifacts/runs/occlusion-03/qa/wrist-617.jpg": "fcb5c4cbd6b7d9efce7c43bf86e995e5755aa79c4a7ab9ca3eb55d38e4ad00a3",
+    "batches/20261219-douyin-party-01/artifacts/runs/source-18/qa/lesson.json": "192c73f0586047885fa4bf910fd061ac7306eb7912618b1e6bc16ee897526154",
+    "batches/20261219-douyin-party-01/artifacts/runs/source-18/qa/robot-501.jpg": "45d70070624c2ef184ff277aef5442297d10391eb1c03f2a44fb643a874344b0",
+    "batches/20261219-douyin-party-01/artifacts/runs/source-18/qa/source.json": "30461594265491398e5835bb790b79cf23318889d317697ebab1b5cecfc4785e",
+    "batches/20261219-douyin-party-01/docs/qa.md": "db6c38cf353f3e3c35c557c46809f87ebe170c649f1d1d508456db76270fca54",
+    "batches/20261219-douyin-party-01/handoff.md": "ca98c29a519bc518b3c67fa97434a10d12b5d9f80cb73947850343c1b93b167e",
+    "batches/20261219-douyin-party-01/manifest.csv": "357f047879398cd9ebf8159c5c6884cdf62dca693737da17d8f919b452962c79",
+    "batches/20261224-douyin-qinghe-01/artifacts/delivery/BeeMedia-从5号到青禾-竖版-女声.mp4": "7400db77633e090fc8ef279bdf403ca391fe76643c767db9a3aeb54609d95810",
+    "batches/20261224-douyin-qinghe-01/artifacts/delivery/从5号到青禾.srt": "f70f87165c75212fba22cdb2a20eacce49af62aa90343fae4ec3d1809283a495",
+    "batches/20261224-douyin-qinghe-01/artifacts/delivery/打开看完整版.html": "a497e81aa641cd7c766312ae1fc326a1efd790a5f994f33230df7a3fba5dd773",
+    "batches/20261224-douyin-qinghe-01/artifacts/delivery/横封面-4比3.jpg": "f08292f6e388f76dd6dcccf71d9958d8c9dc3521c197bea0e726e8a99abd7d73",
+    "batches/20261224-douyin-qinghe-01/artifacts/delivery/竖封面-3比4.jpg": "2bfb376f1182a7c1e8570eebd6011e01ce9f8c309f71a32f15b883b148e7dc67",
+    "batches/20261224-douyin-qinghe-01/artifacts/delivery/竖版海报-9比16.jpg": "a9e64b85c4f8d69212f5a2accfa51db68da3de198a8f1e957ee09433a8c81d27",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/blink-4946.jpg": "8742eeaadcf94e41b0b9f4e0ee2372c4dd38973e2235799ea158d2791be551a0",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/browser-1158.jpg": "ff20f3a6f69ec5e02e5cfc4272b89367d6037df6f689afc22e8caa7e6954e86d",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/choice-6298.jpg": "0abb54b9d3a86bbcb34c929c70423be2aef8cd102c11f5c8a33418dbf588ed38",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/clicks.json": "72da741b55795544c3acba837e61efe033a1af2de77f83c887e5428e45756b4e",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/concept-1394.jpg": "e4ad25aff792bf90df9341d95f751ea9b04ddeabf820b5db189731c78e7916d5",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/config.json": "3cca4b4947c3a0c4d0d3961258fde968fbf752883c4e2156da904d08e5fb2ec3",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/count-5311.jpg": "ebf7180e66d1274b87fb6df51586bd535253207a1214651457709fa8b8f1a9ff",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/end-6995.jpg": "55a5da80a6ddc4b5352b62f1518c66aab5c02b8af8544f7ac6aa34c22e462ee7",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/full-qa.json": "45fb24a48ba7fce416d106c89ed249d9c2fbabd24b71d7594a9ad6aa10ebf730",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/lesson.json": "ff4e33b42d6ea3c4148cdba4852dfe57476a58a211af0c76b491ec03f1dff5d8",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/mark.json": "24edd8f2a1d8cdf1c3515c90b3b561fc0481b94145ce73cc687a0ca965ac76b3",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/matrix-195.jpg": "cdc68fed5b646e4cbabbdcfaa7ab2236d9d012bef7ff215f19523bb97f14b957",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/pilot-3463.jpg": "6d36528ca4dd92f7e5687493cb3359e6b4c37fad424313fa01df4d300a0fa763",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/pin-123.jpg": "b1c4f148124819c5f327313b1c1928da1df7ac534e8b00f6f9b67fc937976f5e",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/pose-2397.jpg": "2b1cbe867c140d12fe8f78468e89b24939b64c2126a74aad3fda481ad98dc540",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/public.json": "6c38089811c3caacafeb94d58d38d0228e92b3bc8cc544424e422d3c8511f4f2",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/result-6582.jpg": "aa7ee3bbc9919b99472dd446d4a9e3b83f6a5b2c85b05da6af34dad42af8d75f",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/review-3757.jpg": "8218fed27480e65e5ab2c0fa7a75d5eca4488d2ea3dbf95096dc9a8645692e84",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/short-114.jpg": "b70fe7d25bc4718a9be95c56232777521f42bc36f07d2da165d178d8ab663b29",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/short-qa.json": "991d8300735f3af3f98632bd8fd12614597d30bf3267e9ae180d34924a53cbc1",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/takes.json": "b6e7e9e401ec913db7697ba05bb38d77f44aadf347c200c108b9c3a9285ac5fa",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/versions.json": "290e77c69047cdc02ceefb68766aed355b9a86f7b27a8a78851f33b22772d418",
+    "batches/20261224-douyin-qinghe-01/artifacts/runs/qinghe-full-01/qa/voice-5587.jpg": "b344b7f08cbc7df00b6bcd474a858b6de04779ae35b8d3c32f180aa2894759fa",
+    "batches/20261224-douyin-qinghe-01/docs/decisions.md": "fd3ae9e6ada07ec7ba0440b0688b29d4f5fb5360db20cda8fe59f39267301fa4",
+    "batches/20261224-douyin-qinghe-01/docs/qa.md": "392a82f1131a5b741fa0b9eeab9acccfbfbe49de251d191fca550d90be006868",
+    "batches/20261224-douyin-qinghe-01/docs/scripts/full-timeline.json": "dd88d0c401511027537adcae5308fc575cac6f12b43796e2a48932dd95795edd",
+    "batches/20261224-douyin-qinghe-01/docs/scripts/short-timeline.json": "693d53acbabf892a7c30db86efa85c7b37607256334702f4ca6559ba9118e5d8",
+    "batches/20261224-douyin-qinghe-01/handoff.md": "e078efc4402eb63855629c657a1ec39602655f1cd700ca7dc3bb1eb66ab07ccc",
+    "batches/20261224-douyin-qinghe-01/manifest.csv": "1e0216ba211dd9afbc62bb40024767f6f98d4f14d8e7c4aba3dda87814014c10",
+    "assets/brand/beemedia/v2/蜂羽映境-月白-用于深色画面.png": "926a793d805a14bb07bb24e98db4c987c728a781ebd02f97ffa2fd1bfee0372f"
+  },
+  "catalog": {
+    "cases": 34,
+    "cards": 78,
+    "uses": 116,
+    "files": 587
+  },
+  "checks": {
+    "inventory": true,
+    "learn": true,
+    "copied": true,
+    "build": true,
+    "reuse_check": true
+  },
+  "received_at": "2026-12-26T08:20:29+08:00",
+  "handoff_lengths": {
+    "batches/20261219-douyin-party-01/handoff.md": 1363,
+    "batches/20261224-douyin-qinghe-01/handoff.md": 1471
+  },
+  "receipt_sha256": "933c3e524380c4a7b425ab2cf605bffba4226e316457f9fe1043fc48da7f31ed"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "calendar-qinghe-02",
+  "title": "旧挂历，六年后还能用吗？",
+  "edition": "26.4 秒 · 青禾自然讲解版",
+  "status": "制作复核",
+  "basis": "用户指出前版水印小，配音平，尤其结尾。新片回听全篇并核对 105 字、792 帧和四个接片。待用户听审，未发布。",
+  "movie": "artifacts/delivery/旧挂历，六年后还能用吗-青禾自然讲解版-1080p.mp4",
+  "poster": "artifacts/runs/calendar-qinghe-02/qa/poster.jpg",
+  "intro": "让青禾像拿着挂历给观众看一样说话，控制揭晓答案的时机。放大双语标志，在明暗画面复看。",
+  "refs": {
+    "逐句演绎": "artifacts/runs/calendar-qinghe-02/配音与水印.md",
+    "交付复核": "artifacts/runs/calendar-qinghe-02/qa/delivery.json",
+    "拍摄与声音": "artifacts/runs/calendar-qinghe-02/README.md"
+  },
+  "uses": {
+    "replay-selected-voice": {
+      "outcome": "沿用",
+      "note": "同一 K 声线保留原音素和字音，按语意重新安排韵律和呼吸。",
+      "proof": "artifacts/runs/calendar-qinghe-02/source/presenter.py"
+    },
+    "one-voice": {
+      "outcome": "调整",
+      "note": "同一主播串联发现、解释、提醒和提问。分段修订后整段连听，干声和成片转写都与 105 字原稿相符。",
+      "proof": "artifacts/runs/calendar-qinghe-02/qa/asr.log"
+    },
+    "bed-minus-narration": {
+      "outcome": "调整",
+      "note": "把压低音乐的原有乐底直接留在原位，检查无损混音减去青禾新声部后是否保住原有拟音和音乐。",
+      "proof": "artifacts/runs/calendar-qinghe-02/qa/delivery.json"
+    },
+    "bilingual-alignment": {
+      "outcome": "调整",
+      "note": "取月白全浓度透明母版等比缩放，中英文相对位置不变，在亮纸和松枝背景上回查。",
+      "proof": "artifacts/runs/calendar-qinghe-02/qa/marks-phone.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "presenter-question-reveal",
+      "title": "主播提问要给观众留一拍，揭晓时把末字说完整",
+      "stage": "声音",
+      "styles": [
+        "科普短片",
+        "口播"
+      ],
+      "tags": [
+        "主播",
+        "青禾",
+        "语气",
+        "停顿",
+        "重音",
+        "情感",
+        "配音",
+        "音调",
+        "平铺直叙",
+        "尾音"
+      ],
+      "cues": [
+        "主播讲解",
+        "提问揭晓",
+        "自然口播",
+        "结尾提问",
+        "按文案配音"
+      ],
+      "image": "artifacts/runs/calendar-qinghe-02/qa/joins.jpg",
+      "seen": "用户认为第一次试配的声音太平。首稿的邀请紧接问句，问题和答案间只停约 0.35 秒。只压低尾音会让“年”听着过短。",
+      "use": "按意群写出对谁讲、要对方想到什么，逐句排重音、停连和音调。提醒处收稳，猜猜后轻停，哪年稍扬。给观众约 0.51 秒再说出答案，保留八的平声和年的韵尾。",
+      "test": "同音色按原时长对听，先关画面听邀请是否有回应空间，再连同翻页声听答案。最后从片头正常速度听到片尾，对稿和听感分开核对。",
+      "limit": "具体停顿随画面、文本和受众调整。风险提醒、安抚或陈述收尾另定语气，不把问句上扬和数字提亮强加给其他题材。",
+      "refs": {
+        "对照": "artifacts/runs/calendar-qinghe-02/配音与水印.md",
+        "问句": "artifacts/runs/calendar-qinghe-02/source/ending.py",
+        "答句": "artifacts/runs/calendar-qinghe-02/source/smile.py"
+      }
+    },
+    {
+      "id": "vertical-logo-phone-width",
+      "title": "竖屏双语水印在手机预览里选宽度",
+      "stage": "交付",
+      "styles": [
+        "品牌角标",
+        "信息图"
+      ],
+      "tags": [
+        "左上角",
+        "水印比例",
+        "可读性",
+        "手机",
+        "水印太小",
+        "蜂羽映境"
+      ],
+      "cues": [
+        "竖屏水印",
+        "左上角水印",
+        "放大水印"
+      ],
+      "image": "artifacts/runs/calendar-qinghe-02/qa/logo-before-after.png",
+      "seen": "原标宽 177 像素，按手机宽度 360 像素显示只剩约 59 像素。用户看样反馈偏小。",
+      "use": "同帧对照 177、272、312、350 像素，用全浓度母版从源场景重画。本片取 312 像素宽，占 28.9%，保持中英文字形比例，局部柔和衬底。",
+      "test": "在暗底、浅纸、花枝和移动画面缩到 360 像素看，再回到原尺寸核对最难辨认的帧。检查数字和主体无遮挡。",
+      "limit": "29% 是本片 9:16 横标的试排依据。横版、方标、文字长度和平台控件变化时重新选位。尚未经过真机或线上转码复测。",
+      "refs": {
+        "四档对照": "artifacts/runs/calendar-qinghe-02/qa/mark-grid.png",
+        "图层": "artifacts/runs/calendar-qinghe-02/source/mark.py",
+        "局部回查": "artifacts/runs/calendar-qinghe-02/qa/weakest.png"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "sha256": "c78e5c864c7b0076f97a84d0603e01272c8a6568d40b08b1b7edc86caee96e5c"
+}

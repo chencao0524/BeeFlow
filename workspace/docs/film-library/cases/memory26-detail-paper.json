@@ -1,0 +1,111 @@
+{
+  "id": "memory26-detail-paper",
+  "title": "年度画卷 · 轮对和远景人物分开修",
+  "edition": "04 · 轮组与雪街四版",
+  "date": "2026-12-29",
+  "status": "制作复核",
+  "basis": "用户指出起车轮缘不齐，雪夜远景转身轮廓弱。经同源补拍和几何校正，逐段复听、核实 1224 帧和原音轨。仅为本轮制作结论。",
+  "movie": "artifacts/delivery/细节修订02/04-年度画卷/年度画卷.mp4",
+  "poster": "artifacts/delivery/细节修订02/对照/train.jpg",
+  "intro": "校正车轮时保留红色车身和拱桥。雪街远景用原画另拍女儿，照应近景。",
+  "refs": {
+    "逐镜修订": "docs/detail02/逐镜修订.md",
+    "实帧": "artifacts/qa/mem04fix02/index.html",
+    "对照": "artifacts/delivery/细节修订02/细节复核.html",
+    "采用位置": "docs/detail02/素材登记.md",
+    "交付复核": "docs/detail02/复核.md"
+  },
+  "library_ids": [
+    "frame-media-review",
+    "post-ffmpeg",
+    "voice-qinghe-a",
+    "single-drop-transfer",
+    "painted-seasons-return",
+    "phone-listening-painted",
+    "memo26-p06",
+    "memo26-move-p11",
+    "memo26-move-p01",
+    "memo26-move-p06b",
+    "memo26-train-rig"
+  ],
+  "uses": {
+    "painted-seasons-return": {
+      "outcome": "沿用",
+      "note": "把人物动作留在原街景里，秋冬街角和三级台阶仍可辨。",
+      "proof": "artifacts/runs/detail02/qa/continuity04.jpg"
+    },
+    "phone-listening-painted": {
+      "outcome": "调整",
+      "note": "听完提醒的近景很好，但不能补偿前面远景里鼻尖和手指混在一起的问题。先按原画局部补人物，再保留听完的眼神。",
+      "proof": "artifacts/delivery/细节修订02/对照/snow.jpg"
+    },
+    "single-drop-transfer": {
+      "outcome": "调整",
+      "note": "纸面与起步共用校正后的第一帧，最早露出的轮子就按透视控制。",
+      "proof": "artifacts/runs/detail02/qa/rail-chronology.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "painted-train-wheelsets",
+      "title": "先跟住车厢连接处，再让成对车轮沿桥滚动",
+      "stage": "动作",
+      "styles": [
+        "水彩绘本",
+        "机械运动"
+      ],
+      "tags": [
+        "火车",
+        "轮子",
+        "轨道",
+        "透视",
+        "轮对",
+        "圆形变形",
+        "雪雾"
+      ],
+      "image": "artifacts/delivery/细节修订02/对照/train.jpg",
+      "seen": "原画里轮缘不圆，沿用同一入点只能防跳帧，行驶中仍有车轮挤在一起。第一版校正后轮圈准了，边缘比画里车身锐。",
+      "use": "先沿车底红边和车厢连接处记录位置，从车头到车尾按透视画两组轮对。每帧用前进距离除以投影半径更新转角，轮缘下端切轨。最后用和附近车窗相近的笔锋、雪雾与柔边接回底片。",
+      "test": "用纸面第一帧、驶近、前轮出画、下一节车厢露出四处回看，核对实际轮廓与轮轴位置。分开检查遮挡前的参数和影片中真正显示的轮子。",
+      "limit": "轮组尺寸随本画变化。机位翻转或立体转向时需要另测。不要套用本画的车轮数量去说明实际车型。",
+      "refs": {
+        "偏硬试片": "artifacts/runs/detail02/qa/w02a.jpg",
+        "采用版": "artifacts/runs/detail02/qa/w03a.jpg",
+        "源代码": "artifacts/runs/detail02/src/axles.js",
+        "动态对照": "artifacts/delivery/细节修订02/对照/train.mp4"
+      }
+    },
+    {
+      "id": "snow-street-phone-inset",
+      "title": "雪街全景把像素留给接电话的人",
+      "stage": "动作",
+      "styles": [
+        "水彩绘本",
+        "家庭故事"
+      ],
+      "tags": [
+        "远景",
+        "脸糊",
+        "电话",
+        "动作",
+        "高清",
+        "局部补拍",
+        "水彩",
+        "LTX"
+      ],
+      "image": "artifacts/delivery/细节修订02/对照/snow.jpg",
+      "seen": "远景过模型整幅生成，女孩转身时鼻尖和手机挤成色块。原画还有分辨头发和下巴的笔触。",
+      "use": "取原始画稿中的人物、围巾摆幅、脚下和周围一圈不动的街景，单独拍人物。保持机位不动，用柔边按原始坐标安回，最后整幅运镜。台阶切近也用同一次动作。",
+      "test": "在转身前、侧脸最清楚时和垂眼后看鼻尖、下巴、贴耳的手机。另查屋檐有无错位、脚和地面接触、近景持机侧和转场。",
+      "limit": "人物或道具跨出裁片、后景活动剧烈或机位产生视差时要改用跟踪和分层。只修这一段，不在片头和片尾整片锐化。",
+      "refs": {
+        "局部补拍": "artifacts/runs/detail02/motion/p06b/clip.mp4",
+        "原片与本次": "artifacts/delivery/细节修订02/对照/snow.mp4",
+        "眼神与走位": "artifacts/runs/detail02/qa/continuity04.jpg",
+        "合成": "artifacts/runs/detail02/src/compose.js"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-memory-02",
+  "sha256": "f291c221c7160f011c8cb38c5bc0bc5c45824a231f818789a31386ef655817c8"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BeeFlow 视频制作经验中心"
+  short_description: "从任意项目查询镜头经验，核对实帧和失败条件，归档新方法或复用反馈"
+  default_prompt: "请用 $beeflow-film-reuse 按这次视频的具体问题查库，复核版本与实帧，再把制作经验沉淀进 BeeFlow。"

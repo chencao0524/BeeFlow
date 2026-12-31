@@ -1,0 +1,119 @@
+{
+  "id": "science-basket-01",
+  "title": "投得越平，篮筐真的会变窄吗？",
+  "edition": "32.4 秒 · 青禾讲解第一版",
+  "status": "制作复核",
+  "basis": "972 帧本机解码，6 镜与 5 个连接点，完成正常速度听审。用户观感和平台数据待验。",
+  "movie": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/04-投篮角度/04-投篮角度-青禾-1080p.mp4",
+  "poster": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/04-投篮角度/04-投篮角度-封面-3x4.jpg",
+  "intro": "修复组合渲染漏球、网被拖得过长。开头和穿网段用三维视角，量开口时用相同的正投影标尺。角度改变时球径和长轴保持不变，结尾标出两个不同的切点。",
+  "refs": {
+    "逐项验收": "docs/qa-科普五条.md",
+    "逐句回听": "artifacts/runs/basket-01/配音与水印.md",
+    "分镜": "artifacts/runs/basket-01/board.md",
+    "接片": "artifacts/runs/basket-01/qa/check-m1/README.md",
+    "双封面与文案": "artifacts/runs/basket-01/封面与发布.md",
+    "真实帧号": "artifacts/runs/science-studio-01/qa/m1/lesson-frames.json"
+  },
+  "uses": {
+    "replay-selected-voice": {
+      "outcome": "沿用",
+      "note": "本批沿用青禾 K 的声线计划器，保留本条发音与节奏参数。",
+      "proof": "artifacts/runs/science-studio-01/voice/test02/timing4.json"
+    },
+    "presenter-question-reveal": {
+      "outcome": "调整",
+      "note": "在“量的是”前加“咱们”，留足“入筐角”和“出手角”的间隔。核对余量 liàng、量的是 liáng、三十一点八的“一”和出手角。识别有“投的、寄不过去、入框、出手脚”等同音或近音字，逐句回听和发音参数、画面用字另核，保留“投得、挤不过去、入筐、出手角”。",
+      "proof": "artifacts/runs/basket-01/配音与水印.md"
+    },
+    "one-measure": {
+      "outcome": "调整",
+      "note": "0–2 秒球飞近篮筐，露出悬念。约 2.3 秒转到球的方向，5 秒内看到圈变扁。30° 时球过宽，45° 时能居中通过，26.7 秒起用同一轨迹对照两个角。评论给出更小球径的题目。",
+      "proof": "artifacts/runs/science-studio-01/qa/m1/lesson4.jpg"
+    },
+    "vertical-logo-phone-width": {
+      "outcome": "沿用",
+      "note": "同一双语母版按 312 像素宽导出，暗底和高亮运动中核对。",
+      "proof": "artifacts/runs/science-studio-01/qa/m1/joins4.jpg"
+    },
+    "one-hard-shot": {
+      "outcome": "沿用",
+      "note": "先试关键关系和难点动作，再合成长片。",
+      "proof": "artifacts/runs/science-studio-01/qa/boards/b5.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "hoop-orthographic-opening",
+      "title": "量投篮净空时固定球径和长轴，只改变投影短轴",
+      "stage": "造型",
+      "styles": [
+        "信息图",
+        "微缩摄影"
+      ],
+      "tags": [
+        "投篮",
+        "入筐角",
+        "正投影",
+        "篮球",
+        "比例",
+        "净空",
+        "同尺"
+      ],
+      "cues": [
+        "投影短轴",
+        "入筐角",
+        "球视角",
+        "比较球径"
+      ],
+      "image": "artifacts/runs/science-studio-01/qa/m1/lesson4.jpg",
+      "seen": "场边的透视镜头能让人看到篮圈变扁，但近大远小会影响尺寸判断。打开相机转场并不能直接在屏幕上量净空。",
+      "use": "先实景引入，再用正投影量圈内径。沿入射方向把长轴固定为 45 厘米，短轴由 45 乘角度的正弦得到。用同一颗直径约 24 厘米的居中球，分别对 22.5 与 31.8 厘米的开口，最后才回到穿网镜头。",
+      "test": "冻结 30° 和 45° 的两张图。核对长轴和球径在像素上不变，短轴依次小于和大于球径。片尾同时指出出手角和入筐角。",
+      "limit": "只用于理想薄环、球心匀直地通过圈面附近的几何比较。没有推导最佳投篮角、命中率或碰撞弹性。",
+      "refs": {
+        "净空演示": "artifacts/runs/science-studio-01/work/basket-clearance.mp4",
+        "投影程序": "artifacts/runs/science-studio-01/source/basket.py",
+        "几何自检": "artifacts/runs/science-studio-01/qa/m1/physics.json",
+        "三维模型": "artifacts/runs/science-studio-01/source/hoops.py"
+      }
+    },
+    {
+      "id": "restore-ball-in-shot",
+      "title": "切换渲染组后，抽查球接近、碰圈和过网的三种状态",
+      "stage": "动作",
+      "styles": [
+        "三维动画",
+        "微缩摄影"
+      ],
+      "tags": [
+        "篮网",
+        "遮挡",
+        "球消失",
+        "渲染组",
+        "能见性",
+        "穿网",
+        "拉伸"
+      ],
+      "cues": [
+        "球穿网",
+        "篮球入网",
+        "渲染组"
+      ],
+      "image": "artifacts/runs/science-studio-01/qa/boards/b5.jpg",
+      "seen": "第一组试拍在切换显示集合后，篮板、球圈和篮网都还在，球却没有渲染出来。另一次球网被下落的球过度拖长。",
+      "use": "按镜头明列篮板、篮圈、篮网和球体，逐段恢复可见性。上沿结点固定在圈上，球过网口后减弱拖拽。先验接近，再查接触和穿网回弹。",
+      "test": "核对初次导出和修订后的小样，逐帧追踪球到网底的遮挡关系，网绳不能脱离篮圈。镜头切过后再测一次。",
+      "limit": "这里的网形是受限形变，能说明穿过的过程。特写慢放如要准确展示弹性和绳结，需要单独的动力学测试。",
+      "refs": {
+        "缺球试拍": "artifacts/runs/science-studio-01/qa/h-plates.jpg",
+        "初网形": "artifacts/runs/science-studio-01/qa/hoops-t.png",
+        "调整后": "artifacts/runs/science-studio-01/qa/hoops-b.png",
+        "实际集合": "artifacts/runs/science-studio-01/source/hoops.py"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "sha256": "110e592ca37da578b843a814969445aeab396251ef99dee0bddab81f8416af5b"
+}

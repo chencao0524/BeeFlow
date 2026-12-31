@@ -1,0 +1,41 @@
+{
+  "ok": false,
+  "errorCount": 3,
+  "warningCount": 0,
+  "infoCount": 0,
+  "findings": [
+    {
+      "code": "root_missing_composition_id",
+      "severity": "error",
+      "message": "Root composition is missing `data-composition-id`.",
+      "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper.",
+      "snippet": "<article class=\"w-[1280px] max-w-full\">",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-nyt-chart/index.html",
+      "line": 22,
+      "column": 3
+    },
+    {
+      "code": "root_missing_dimensions",
+      "severity": "error",
+      "message": "Root composition is missing `data-width` or `data-height`.",
+      "fixHint": "Set numeric `data-width` and `data-height` on the entry composition root.",
+      "snippet": "<article class=\"w-[1280px] max-w-full\">",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-nyt-chart/index.html",
+      "line": 22,
+      "column": 3
+    },
+    {
+      "code": "missing_timeline_registry",
+      "severity": "error",
+      "message": "Missing `window.__timelines` registration.",
+      "fixHint": "Register each composition timeline on `window.__timelines[compositionId]`.",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-nyt-chart/index.html"
+    }
+  ],
+  "filesScanned": 1,
+  "unmountedCompositions": [],
+  "_meta": {
+    "version": "0.10.79",
+    "updateAvailable": false
+  }
+}

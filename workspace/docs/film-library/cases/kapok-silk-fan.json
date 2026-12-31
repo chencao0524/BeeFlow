@@ -1,0 +1,83 @@
+{
+  "id": "kapok-silk-fan",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "隔扇看狮 · 朱色与针脚",
+  "status": "制作复核",
+  "basis": "提扇和放扇各有一处绣花失形。2026 年 12 月 25 日复核 1920 × 1080 试剪第 575 至 632 格，分离表演修订与绣面修订，比较相同的 58 帧。",
+  "sample": "artifacts/runs/kapok-01/tests/over-fan-hd-06.mp4",
+  "poster": "artifacts/runs/kapok-01/qa/团扇-针脚与朱色-02.jpg",
+  "intro": "团扇既要藏住笑，也要把朱红送到狮眼。看清扇上两处红，才接得住下一场。",
+  "refs": {
+    "整段含音乐": "artifacts/runs/kapok-01/tests/over-fan-hd-06.mp4",
+    "扇面同格对照": "artifacts/runs/kapok-01/qa/团扇-针脚与朱色-02.mp4",
+    "三次转折": "artifacts/runs/kapok-01/qa/团扇-针脚与朱色-02.jpg",
+    "动作与材质分开看": "artifacts/runs/kapok-01/qa/隔扇-四版复核.png",
+    "绣面测量": "artifacts/runs/kapok-01/source/fan_register.py",
+    "扇面位置": "artifacts/runs/kapok-01/source/fan-threads-01.json",
+    "绣面与朱色": "artifacts/runs/kapok-01/source/fan_threads.py",
+    "逐格记录": "artifacts/runs/kapok-01/qa/团扇-针脚与朱色-02.json"
+  },
+  "uses": {
+    "fan-and-gaze": {
+      "outcome": "沿用",
+      "note": "歪头先探、遮笑再收扇，眼神跟着白狮。",
+      "proof": "artifacts/runs/kapok-01/tests/over-fan-hd-06.mp4"
+    },
+    "single-drop-transfer": {
+      "outcome": "调整",
+      "note": "朱珠从笔转到扇缘后还会经过快速的上下摆动。顺着扇沿弧度校准，保住一颗朱珠。",
+      "proof": "artifacts/runs/kapok-01/qa/团扇-针脚与朱色-02.mp4"
+    }
+  },
+  "cards": [
+    {
+      "id": "fan-motif-in-motion",
+      "title": "扇面在动，绣花跟扇心，朱珠跟扇缘",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "真人表演",
+        "刺绣"
+      ],
+      "tags": [
+        "团扇",
+        "绣花",
+        "丝绸",
+        "针脚",
+        "运动模糊",
+        "朱色",
+        "道具",
+        "跟踪"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "扇子动起来绣花变样",
+        "转扇时局部发虚",
+        "朱红拖出尾巴",
+        "珠子被拉长",
+        "道具花纹漂移"
+      ],
+      "image": "artifacts/runs/kapok-01/qa/团扇-针脚与朱色-02.jpg",
+      "seen": "上抬、停顿和下落时，扇上的牡丹一度只剩一团红。扇沿的朱色则拖成两点。第 613 格原画的边缘数值更高，放大才看出那是破碎的针脚。",
+      "use": "先选表演和时机。把扇心、金边和附在边上的小物分开观察，分别跟住绣面朝向和局部边缘。用同一段动作两端清楚的连续曝光校准刺绣细节。保留当时的明暗、边框遮挡和运动方向，红珠再随金边移动。",
+      "test": "同帧对照抬扇最快、上方转折和撤扇的画面。先找同一组叶尖和花蕊，再看边缘的朱珠始终只有一粒。半速核对拖尾和握扇手指，原速确认观众的视线还在眉眼。",
+      "limit": "只在同一件物、同一朝向且针脚可辨时复用。扇面翻转、弯折或被手覆盖时须另分区或保留原动作，不能套本片的几何值。",
+      "refs": {
+        "整段含音乐": "artifacts/runs/kapok-01/tests/over-fan-hd-06.mp4",
+        "扇面同格对照": "artifacts/runs/kapok-01/qa/团扇-针脚与朱色-02.mp4",
+        "三次转折": "artifacts/runs/kapok-01/qa/团扇-针脚与朱色-02.jpg",
+        "动作与材质分开看": "artifacts/runs/kapok-01/qa/隔扇-四版复核.png",
+        "绣面测量": "artifacts/runs/kapok-01/source/fan_register.py",
+        "扇面位置": "artifacts/runs/kapok-01/source/fan-threads-01.json",
+        "绣面与朱色": "artifacts/runs/kapok-01/source/fan_threads.py",
+        "逐格记录": "artifacts/runs/kapok-01/qa/团扇-针脚与朱色-02.json"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-25",
+  "sha256": "08146b83ca1dead485827ae8b3f7820607be8bec5a7a64f7cd7bb8d63a6503f2"
+}

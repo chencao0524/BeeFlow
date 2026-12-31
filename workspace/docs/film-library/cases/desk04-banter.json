@@ -1,0 +1,25 @@
+{
+  "id": "desk04-banter",
+  "title": "和同桌见面 · 闺蜜版04",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "逐帧缩图、分轨、哈希和本机播放器。听感和口型合看待验。",
+  "movie": "artifacts/delivery/03-和同桌见面-闺蜜版04/和同桌见面.mp4",
+  "intro": "原配字幕交流改成闺蜜对白，第三句按成片眼镜女生的表演重录，保留尾音笑声。检查段外解码像素和分轨。",
+  "poster": "artifacts/runs/desk04/final/view02.jpg",
+  "refs": {
+    "探测": "artifacts/qa/meal04/audit.json",
+    "复核": "docs/desk04/技术审片.md"
+  },
+  "uses": {
+    "desk-calendar-action": {
+      "outcome": "调整",
+      "note": "原配字幕交流改成闺蜜对白，第三句按成片眼镜女生的表演重录，保留尾音笑声。检查段外解码像素和分轨。",
+      "proof": "artifacts/runs/desk04/final/view02.jpg"
+    }
+  },
+  "batch": "20261229-douyin-time-01",
+  "cards": [],
+  "sha256": "dbfd451c06dab209072d8ae85156138c31e0d8751ab3decf2033c9237697c73f"
+}

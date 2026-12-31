@@ -1,0 +1,104 @@
+{
+  "id": "party-occlusion-03",
+  "batch": "20261219-douyin-party-01",
+  "title": "聚会嗨唱 · 前后景交叠",
+  "edition": "综合精修版 · 局部复核",
+  "date": "2026-12-19",
+  "status": "制作复核",
+  "basis": "核对两版成片校验值并重新解码五组同帧局部。前版问题来自委托反馈，精修结果仅有制作复核。未假定用户对精修逐项验收或已发布。",
+  "sample": "artifacts/runs/occlusion-03/qa/left-549.jpg",
+  "poster": "artifacts/runs/occlusion-03/qa/left-549.jpg",
+  "intro": "从瓶身找到瓶口，从衣料里分出前景的手。只处理露出来的部分。",
+  "refs": {
+    "五组位置": "artifacts/runs/occlusion-03/qa/crops.json",
+    "复核记录": "docs/qa.md",
+    "取舍与边界": "artifacts/runs/occlusion-03/qa/decisions.json"
+  },
+  "cards": [
+    {
+      "id": "party-grip-axis",
+      "title": "先找握点和瓶身，再补露出的瓶口",
+      "stage": "动作",
+      "styles": [
+        "人物替换",
+        "多人遮挡"
+      ],
+      "tags": [
+        "酒瓶",
+        "瓶口",
+        "变形",
+        "角度",
+        "过长",
+        "遮挡",
+        "话筒",
+        "握持"
+      ],
+      "cues": [
+        "后排举瓶",
+        "瓶口被挡",
+        "瓶身变形",
+        "酒瓶与话筒"
+      ],
+      "image": "artifacts/runs/occlusion-03/qa/left-549.jpg",
+      "seen": "聚会片 15 秒后，前版的两个瓶口偏长，与手中瓶身轴向不一致。第 491 帧瓶口接近耳后，第 549、751 帧能分别看到两侧握持。对比图左侧是前版，右侧是精修版。",
+      "use": "用每只手的握点和露出的瓶身分别定轴。沿轴投影瓶颈与瓶口，前景手指和人物挡住的部分不画。左右两只分别跟踪，允许角度与可见长度不同。",
+      "test": "选刚露出、握稳、再次被挡的连续帧，沿瓶身中心向瓶口延一条想象线。回放时检查瓶口有没有越过手、跳到麦克风或贴住耳廓。",
+      "limit": "两侧长度中位比约 0.593 和 0.690，只描述本次投影变化。整段遮挡时没有可测长度。另一条话筒混入瓶口的原片需另查，不能套用这里的坐标。",
+      "refs": {
+        "贴耳处对比": "artifacts/runs/occlusion-03/qa/left-491.jpg",
+        "另一侧对比": "artifacts/runs/occlusion-03/qa/right-751.jpg",
+        "轨迹与可见性": "artifacts/runs/occlusion-03/qa/bottles.json",
+        "测量": "artifacts/runs/occlusion-03/qa/measurements.json"
+      }
+    },
+    {
+      "id": "party-sleeve-hold",
+      "title": "前景的手划过衣襟时，分开稳定衣料和手",
+      "stage": "动作",
+      "styles": [
+        "人物替换",
+        "多人遮挡"
+      ],
+      "tags": [
+        "衣襟",
+        "变形",
+        "拉扯",
+        "手腕",
+        "胸腹",
+        "抖动",
+        "虚影",
+        "遮挡",
+        "前景"
+      ],
+      "cues": [
+        "手划过衣襟",
+        "手臂挡住胸口",
+        "前景挥手",
+        "胸腹变形"
+      ],
+      "image": "artifacts/runs/occlusion-03/qa/wrist-617.jpg",
+      "seen": "前排手腕掠过主角时，衣襟出现局部拉扯。九个动作段里，第七和第八段可见衣襟边缘位置的二阶差分均值分别下降约 40.3% 和 58.6%。第三段只有约 0.1%。",
+      "use": "按动作段单独跟踪衣襟。用遮挡前后可见的衣料补局部纹理，手仍在前层，保留原运动模糊。把脸和旁人列为保护区，避免用整个人体缩放处理交叠。",
+      "test": "从遮挡前连续回看到手完全离开。看衣襟是否跟手走、手指是否缺边、周围人物是否拉伸。对运动快慢相近的片段分别统计，不只报告改善最大的片段。",
+      "limit": "局部指标下降不能代表整片观感。快速运动处仍可能有轻微软边。推拉镜头和大幅转身要重新评估衣物参考点。",
+      "refs": {
+        "第七段对比": "artifacts/runs/occlusion-03/qa/wrist-590.jpg",
+        "九段数据": "artifacts/runs/occlusion-03/qa/measurements.json",
+        "当时的取舍": "artifacts/runs/occlusion-03/qa/decisions.json",
+        "前后裁切位置": "artifacts/runs/occlusion-03/qa/crops.json"
+      }
+    }
+  ],
+  "uses": {
+    "same-frame-review": {
+      "outcome": "沿用",
+      "note": "两条同时间线的编码成片使用相同帧号、裁切位置和倍率。对照中左旧右新，动作结论另看原片回放与时间序列。",
+      "proof": "artifacts/runs/occlusion-03/qa/crops.json"
+    }
+  },
+  "sha256": "fcea4db18c08abc1408e990d8dab69b254d4de78874cfd2926022ab6e96d33f4",
+  "origin": {
+    "source_project": "Test",
+    "package_id": "test-qinghe-party-20261224-01"
+  }
+}

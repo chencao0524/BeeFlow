@@ -1,0 +1,138 @@
+{
+  "id": "baietan-wooden-boat",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "木船行进和水袖透光",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 24 日，过江第三次合成检查。观测 720p 实际剪辑，按帧号复核解码顺序。全片和高清版另外核对。",
+  "sample": "artifacts/runs/kapok-01/tests/heave-look-03.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/moving-palms.png",
+  "intro": "船头没压到水里，浪花就会像船舷上的白漆。水袖换到新的岸线，还得把旧灯光一起换掉。",
+  "refs": {
+    "过江全景": "artifacts/runs/kapok-01/tests/moving-palms.png",
+    "看船首": "artifacts/runs/kapok-01/tests/wave-running.png",
+    "看握扇": "artifacts/runs/kapok-01/tests/holdex2.png",
+    "逐帧位移": "artifacts/runs/kapok-01/qa/heave03-motion.json",
+    "实景对照": "artifacts/runs/kapok-01/tests/拂袖-03.html",
+    "换旧光": "artifacts/runs/kapok-01/source/sheer.py",
+    "压浪": "artifacts/runs/kapok-01/source/spray.py",
+    "船体随波": "artifacts/runs/kapok-01/source/keel.py",
+    "航向复核": "artifacts/runs/kapok-01/qa/heave03-timeline.json"
+  },
+  "uses": {
+    "sleeve-reflection": {
+      "outcome": "调整",
+      "note": "纱在岸线前遮住倒影，但有一部分灯火应透过来。额外核对袖内能否看见旧建筑。",
+      "proof": "artifacts/runs/kapok-01/tests/moving-palms.png"
+    },
+    "shoreline-heading": {
+      "outcome": "调整",
+      "note": "两侧固定窗框和靠前的船头作独立参照。整段解码按帧号截取，防止时间寻址多取首帧。",
+      "proof": "artifacts/runs/kapok-01/qa/heave03-timeline.json"
+    },
+    "wrist-through-lantern": {
+      "outcome": "沿用",
+      "note": "检查扇柄与掌心几帧内短暂脱节的情况，沿实际手腕运动在局部找回手上的颜色。",
+      "proof": "artifacts/runs/kapok-01/tests/holdex2.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "bow-in-current",
+      "title": "船随水起伏，碎浪离开船头向后散",
+      "stage": "动作",
+      "styles": [
+        "航拍与沿江",
+        "实景合成",
+        "国风叙事"
+      ],
+      "tags": [
+        "红船",
+        "行船",
+        "船头",
+        "压浪",
+        "水流",
+        "水面",
+        "浪花",
+        "风",
+        "摇晃",
+        "江面"
+      ],
+      "media": [
+        "live",
+        "vista"
+      ],
+      "cues": [
+        "船在水里行驶一定要有真实感",
+        "船头像贴了一层白边",
+        "水流浪花和风",
+        "人物脚下打滑",
+        "船和岸一起滑"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/wave-running.png",
+      "seen": "旧素材的一排白点跟在木纹下面，船头一升，白点一起升。新片以两侧楼面作参照，船体与人物一起俯仰，波峰从船头迎水处向后分开，白光不连续。",
+      "use": "用移动素材找吃水点与船首方向。先单独看岸、船和人，再补近水层。投影时同一条船、船上人和船篷共同受浪，腰背和发饰保留各自的惯性。按船速让离开船头的碎沫落后，分开水纹、折射、倒影和白沫，浪峰明暗随船首入水变化。",
+      "test": "按物理帧号解码。既看全景里船相对楼面确实前进，也把局部跟着船头看，白沫应随水移动。核对裸水变化、逐帧位移、船体起伏、衣袖和灯笼。",
+      "limit": "此片为横向缓行的小木船。航速、浪高与色温应随素材重定。数值用于发现忽停或逆行，不能以单一像素阈值判定真实。",
+      "refs": {
+        "过江全景": "artifacts/runs/kapok-01/tests/moving-palms.png",
+        "看船首": "artifacts/runs/kapok-01/tests/wave-running.png",
+        "看握扇": "artifacts/runs/kapok-01/tests/holdex2.png",
+        "逐帧位移": "artifacts/runs/kapok-01/qa/heave03-motion.json",
+        "实景对照": "artifacts/runs/kapok-01/tests/拂袖-03.html",
+        "换旧光": "artifacts/runs/kapok-01/source/sheer.py",
+        "压浪": "artifacts/runs/kapok-01/source/spray.py",
+        "船体随波": "artifacts/runs/kapok-01/source/keel.py",
+        "航向复核": "artifacts/runs/kapok-01/qa/heave03-timeline.json"
+      }
+    },
+    {
+      "id": "gauze-through-window",
+      "title": "半透明衣袖过江，别把原来的灯带带走",
+      "stage": "动作",
+      "styles": [
+        "粤剧",
+        "舞蹈",
+        "人物特写"
+      ],
+      "tags": [
+        "纱",
+        "水袖",
+        "飘带",
+        "服饰",
+        "倒影",
+        "透光",
+        "衣料",
+        "遮挡"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "水袖不透光",
+        "换背景后衣服透出原来的光",
+        "飘带像纸片",
+        "手指变透明"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/moving-palms.png",
+      "seen": "白纱绕起后，在实际建筑以外又透出一条旧金边。整片提高透明度时手腕和扇柄也会消失。",
+      "use": "先把手掌、扇柄、袖边与纱心分开。找同一机位里纱还没经过的曝光，估计原背景的灯色，减弱这部分，再按实际亮度把新岸线透进纱心。腕和袖口保留实体感。",
+      "test": "分别在最亮灯带、天空、树影和手腕交叠处逐帧看。应能读出同一个屋顶，白纱的厚薄仍有差别，指尖、发珠与扇柄不消失。",
+      "limit": "需要同机位相对干净的参照。不能把压住的丝纹猜成皮肤或把珠饰一起抹掉。",
+      "refs": {
+        "过江全景": "artifacts/runs/kapok-01/tests/moving-palms.png",
+        "看船首": "artifacts/runs/kapok-01/tests/wave-running.png",
+        "看握扇": "artifacts/runs/kapok-01/tests/holdex2.png",
+        "逐帧位移": "artifacts/runs/kapok-01/qa/heave03-motion.json",
+        "实景对照": "artifacts/runs/kapok-01/tests/拂袖-03.html",
+        "换旧光": "artifacts/runs/kapok-01/source/sheer.py",
+        "压浪": "artifacts/runs/kapok-01/source/spray.py",
+        "船体随波": "artifacts/runs/kapok-01/source/keel.py",
+        "航向复核": "artifacts/runs/kapok-01/qa/heave03-timeline.json"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "c85eec4195411b71ed6c9a55c77a3a48b4e26ffc77aeafa0c605d6eb44eac084"
+}

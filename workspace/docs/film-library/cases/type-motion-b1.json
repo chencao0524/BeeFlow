@@ -1,0 +1,47 @@
+{
+  "id": "type-motion-b1",
+  "title": "末班车的三种剪法",
+  "edition": "横屏文字 B1 · 公开版 0.2.7",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "basis": "本机试装 1920×1080，60 帧/秒，实解码 480 帧。未验证其他场景或官网新版。",
+  "sample": "artifacts/delivery/385712-样片.mp4",
+  "poster": "artifacts/delivery/385712.jpg",
+  "intro": "用字形和明暗变化给口播分段。选中一段原生动画，以确定的时间点逐帧导出，便于在竖屏画中画中插入。",
+  "refs": {
+    "目录和包版本": "docs/MotionGit公开模板核验.md",
+    "完整分辨率": "artifacts/delivery/385712-同一班车三种剪法-动效试装.mp4"
+  },
+  "library_ids": [],
+  "cards": [
+    {
+      "id": "mg-b1-time-range",
+      "title": "用场景本身的时间轴导出指定片段",
+      "stage": "动作",
+      "styles": [
+        "动态排版"
+      ],
+      "tags": [
+        "科技口播",
+        "文字动效",
+        "片头",
+        "MotionGit",
+        "逐帧导出"
+      ],
+      "image": "artifacts/runs/catalog01/qa/frame-strip.jpg",
+      "seen": "本次实例的 B1 动画起点为第 15000 帧。从整个演示的零点截取，取不到准备好的这段文字。",
+      "use": "在副本替换文案，检查实例的场景起止点。等字体加载完，再从本段时间戳依次调用 renderAt。",
+      "test": "解码检查首中尾与换字节点。首帧需要单独审看，必要时从有字的时刻入片。",
+      "limit": "本次适用于公开包的横屏 B1。改项目后要重读时间轴。未实测平台保护包、原有导出器或竖版。",
+      "refs": {
+        "试装记录": "artifacts/runs/catalog01/qa/385712.json",
+        "准备结果": "artifacts/runs/catalog01/qa/prepare01.json"
+      }
+    }
+  ],
+  "batch": "20261228-multi-library-01",
+  "sha256": "09ce4dd477f0dc7ecbb31084af381be2017ceec993b79780346a90868f9b1d9a",
+  "archived_library_ids": [
+    "mg-385712"
+  ]
+}

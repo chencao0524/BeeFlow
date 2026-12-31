@@ -1,0 +1,87 @@
+{
+  "id": "eyes-over-fan",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "隔扇探望，眨眼松气",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 24 日。第三剪的隔扇片段，1280 × 720，原速与半速复核。在 58 格看清脸部位移、绒球的边缘和朱珠与扇沿的接触。",
+  "sample": "artifacts/runs/kapok-01/tests/peek-review-01.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/peek-01-seam.png",
+  "intro": "露出半张脸，让眼睛先问一句。扇落下来，观众才看到她笑。",
+  "refs": {
+    "隔扇原速": "artifacts/runs/kapok-01/tests/peek-review-01.mp4",
+    "前后半速": "artifacts/runs/kapok-01/tests/隔扇望狮-半速.mp4",
+    "原画眼神": "artifacts/runs/kapok-01/tests/peep-track.png",
+    "朱点位置": "artifacts/runs/kapok-01/tests/peep-bead.png",
+    "头顶原始边缘": "artifacts/runs/kapok-01/tests/peep-crest-01.png",
+    "绒球邻格": "artifacts/runs/kapok-01/tests/crest-peep-02.png",
+    "白狮毛尖": "artifacts/runs/kapok-01/tests/crest-left-03.png",
+    "改后逐格": "artifacts/runs/kapok-01/tests/peek-review-01-faces.json",
+    "镜头脚本": "artifacts/runs/kapok-01/prompts/peep.json",
+    "同镜头补绒球": "artifacts/runs/kapok-01/source/aperture.py"
+  },
+  "uses": {
+    "headdress-continuity": {
+      "outcome": "调整",
+      "note": "先查 896 × 512 的完整原画，仍有两格红绒球抵到顶。其余动作正常，在相邻画格能找到同一颗绒球的顶缘。对准后只补绒球尖，不动眼神。",
+      "proof": "artifacts/runs/kapok-01/tests/crest-peep-02.png"
+    },
+    "prop-response": {
+      "outcome": "调整",
+      "note": "狮子暂时不动，调动花旦的眼神、团扇和两手。先是左手提袖，接着用扇遮住笑，露出笑后再出扇。",
+      "proof": "artifacts/runs/kapok-01/tests/隔扇望狮-半速.mp4"
+    }
+  },
+  "cards": [
+    {
+      "id": "fan-and-gaze",
+      "title": "用扇子藏住笑，留一双眼睛问话",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "民俗短片",
+        "国风叙事"
+      ],
+      "tags": [
+        "眼神",
+        "角色表演",
+        "身段",
+        "花旦",
+        "表情",
+        "眨眼",
+        "水袖",
+        "头饰",
+        "团扇"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "花旦姿势僵硬",
+        "眼睛没有戏",
+        "角色一直笑",
+        "团扇挡脸"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/peek-01-seam.png",
+      "seen": "前景只留醒狮的毛尖，演员朝那一侧抬眉，手里一柄团扇。扇只盖住嘴和鼻尖，视线先往上探。眨眼后扇一落，嘴角已经弯起来。把声音关掉，仍能看出她从好奇到放松。",
+      "use": "先决定她要看谁，再定拿扇的手、扇缘高度和另一只手的去处。拍三种状态，先让观众看清她的脸，用扇藏住一半，最后让扇让开。保持扇面的花纹、朱点和视线方向。留足上方头饰和下方握扇的空间。",
+      "test": "停在遮得最多的一格，两个瞳孔、眉、扇缘和红点都要看得清。看全段，眨眼、换气和落扇有先后。半速核对出扇时换手、珠穗穿过扇面或绒球出画的问题。",
+      "limit": "动作要合角色与场合。遮住嘴不适合观众必须看清口型的时段。补边只适合原动作很好且相邻画格还保有同一小块纹理的情况，不能据此补演整只手、脸或其他缺失的动作。",
+      "refs": {
+        "隔扇原速": "artifacts/runs/kapok-01/tests/peek-review-01.mp4",
+        "前后半速": "artifacts/runs/kapok-01/tests/隔扇望狮-半速.mp4",
+        "原画眼神": "artifacts/runs/kapok-01/tests/peep-track.png",
+        "朱点位置": "artifacts/runs/kapok-01/tests/peep-bead.png",
+        "头顶原始边缘": "artifacts/runs/kapok-01/tests/peep-crest-01.png",
+        "绒球邻格": "artifacts/runs/kapok-01/tests/crest-peep-02.png",
+        "白狮毛尖": "artifacts/runs/kapok-01/tests/crest-left-03.png",
+        "改后逐格": "artifacts/runs/kapok-01/tests/peek-review-01-faces.json",
+        "镜头脚本": "artifacts/runs/kapok-01/prompts/peep.json",
+        "同镜头补绒球": "artifacts/runs/kapok-01/source/aperture.py"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "d7f822223cbc4576a51679ca0590f5e42af4db801df62c71e403180d6b0f386f"
+}

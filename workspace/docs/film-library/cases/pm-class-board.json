@@ -1,0 +1,85 @@
+{
+  "id": "pm-class-board",
+  "title": "媒介与传播的关系 · 原稿板书",
+  "edition": "粉笔板书 03",
+  "date": "2026-12-30",
+  "status": "制作复核",
+  "basis": "同课原稿与声音保持不变，复用 509 个讲师帧，逐个讲师帧查看。独听全片，原速浏览器检查到尾。",
+  "intro": "保留演播室讲师和板书，按原稿分 13 页展开，试过点页码定位到相应讲解。",
+  "movie": "artifacts/delivery/pm粉笔板书/媒介与传播的关系-粉笔板书.mp4",
+  "poster": "artifacts/delivery/pm粉笔板书/封面/媒介与传播的关系-粉笔板书-横版.png",
+  "library_ids": [
+    "pm",
+    "ppt-master-ppt169-teachers-day-chalkboard"
+  ],
+  "refs": {
+    "课件": "artifacts/delivery/pm粉笔板书/打开课件.html",
+    "原文回读": "docs/pm-course/粉笔板书03/原文回读.json",
+    "逐项复核": "artifacts/qa/pm-chalk-film/review.json"
+  },
+  "cards": [
+    {
+      "id": "pm-chalk-local-font",
+      "title": "黑板课件先用课名核对中文笔画",
+      "stage": "交付",
+      "image": "artifacts/runs/pm-chalk-01/audit01/f0000.jpg",
+      "styles": [
+        "数字人课件"
+      ],
+      "tags": [
+        "板书",
+        "课件",
+        "中文字体",
+        "可编辑 PPTX",
+        "讲稿"
+      ],
+      "seen": "PPTX 的可编辑文字写明 Kaiti SC，首轮静态预览的“介”仍呈双层空心线。课堂讲稿可读性受影响。",
+      "use": "原模板只渲染背景、边框和插图。课堂视频与固定预览按同一份文字、时间和位置在本机中文字体环境排印。演讲备注保留全文。",
+      "test": "先看首帧“媒介”两字放大和手机宽度，再检查最长对照句与带 AI 的中英文混排。",
+      "limit": "修复针对视频与固定预览。换机器的 PowerPoint 字体和实际投影结果要再核。",
+      "refs": {
+        "首轮字形": "artifacts/runs/pm-chalk-01/intro-font.png",
+        "双版对照": "artifacts/runs/pm-chalk-01/audit01/before-after.jpg",
+        "文字坐标": "artifacts/runs/pm-chalk-01/rev02/build/timing.json",
+        "讲解预览": "artifacts/delivery/pm粉笔板书/打开课件.html"
+      }
+    },
+    {
+      "id": "pm-small80-window",
+      "title": "数字人窗体缩至80%并去除项目水印",
+      "stage": "交付",
+      "image": "artifacts/runs/pm-chalk-01/small80/final01/at24.jpg",
+      "styles": [
+        "数字人课件",
+        "粉笔板书"
+      ],
+      "tags": [
+        "数字人",
+        "讲师窗",
+        "板书",
+        "小窗",
+        "去水印",
+        "逐帧审片",
+        "课件"
+      ],
+      "seen": "缩小后四次出镜的圆窗边缘、人物脸部、口型和板书占比需要同时稳定。只看封面不能证明中段和尾帧没有残留。",
+      "use": "复制原版运行目录，在新版本中统一按0.8倍调整窗体直径，中心位置保持不变。只处理项目自有水印。先检查四段出镜，再检查全片板书状态与尾帧。",
+      "test": "核对原版与新版同一时间点的窗体中心、直径和水印区域。运行逐帧审片，填写连续区间，最后用原速浏览器播放到尾。",
+      "limit": "本次未在桌面PowerPoint或另一投影设备实测。外部第三方水印不适用此方法。",
+      "refs": {
+        "成片": "artifacts/delivery/pm粉笔板书-小窗无水印/媒介与传播的关系-粉笔板书-小窗无水印.mp4",
+        "实际复核": "artifacts/qa/pm-small80-film/review.json",
+        "交接": "handoff.md"
+      }
+    }
+  ],
+  "uses": {
+    "pm-shared-speaker-frames": {
+      "outcome": "沿用",
+      "note": "同一讲稿的板书版本复用四段原表演，讲师源帧摘要和音轨时间戳一致，讲师在右侧圆框内取代讲台。",
+      "proof": "docs/pm-course/粉笔板书03/成片编排.json"
+    }
+  },
+  "batch": "20261229-multi-lecture-01",
+  "sha256": "2cc3361907f0751d2893680c84a3b27c116a0a128cffafafab22f12eac11837a"
+}

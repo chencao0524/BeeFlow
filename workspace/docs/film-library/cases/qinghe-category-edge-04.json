@@ -1,0 +1,40 @@
+{
+  "id": "qinghe-category-edge-04",
+  "title": "乒乓球触台顶边和侧面",
+  "edition": "青禾 A 版 · 停顿切回球台",
+  "status": "制作复核",
+  "basis": "交付片逐帧解码和配音的取样对照。原时段三次候选、实际接片、切换点后的击球帧和音轨同查。本次不含用户反馈或平台留存。",
+  "movie": "artifacts/delivery/青禾电台-宠物运动美妆九条-A版/04-乒乓球擦边/青禾电台-乒乓球判分.mp4",
+  "poster": "artifacts/runs/category-02/qa/recheck/edge-pause-master1/exit.jpg",
+  "intro": "说完“慢一点”已经停声，三个主播候选的嘴还在动。把球台特写提前十帧接上，保留原声和球落到边上的时刻。",
+  "refs": {
+    "三次试演同段": "artifacts/runs/category-02/qa/full-view/edge-tail-3.jpg",
+    "导出片声音与切点": "artifacts/runs/category-02/qa/recheck/edge-pause-master1/evidence.json",
+    "同段出画与后续触台": "artifacts/runs/category-02/qa/recheck/edge-pause-master1/exit.jpg",
+    "原剪法": "artifacts/runs/category-02/source/edgelook_pre_pause.py",
+    "切点复查": "artifacts/runs/category-02/source/edge_pause.py",
+    "逐段同步": "artifacts/runs/category-02/qa/master1/matched4.json",
+    "整片复核": "docs/category02/复核/04.md"
+  },
+  "uses": {
+    "keep-voice-change-shot": {
+      "outcome": "调整",
+      "note": "主动发声的 377 至 434 帧保留。435 帧切回球台，替代旧版末尾的十帧静音人像。第 476 帧仍见触台。只适合这时已说完且能顺势把视线交回球的情境。",
+      "proof": "artifacts/runs/category-02/qa/recheck/edge-pause-master1/exit.jpg"
+    },
+    "judge-the-whole-performance": {
+      "outcome": "沿用",
+      "note": "三次试演的末尾在停顿中仍见嘴形变化。只看同步统计会把它漏过，逐个检查停声到完全切出之间的嘴和下颌。",
+      "proof": "artifacts/runs/category-02/qa/full-view/edge-tail-3.jpg"
+    },
+    "qinghe-record-first": {
+      "outcome": "沿用",
+      "note": "新出镜区间内的 58000 个录音驱动采样与原记录一致。成片匹配原音在 24 kHz 下偏移 0。只换可见镜头，未剪走停顿。",
+      "proof": "artifacts/runs/category-02/qa/recheck/edge-pause-master1/evidence.json"
+    }
+  },
+  "batch": "20261227-qinghe-shorts-09",
+  "date": "2026-12-28",
+  "cards": [],
+  "sha256": "fab6c033a0272e6e198d271709120c5273a92ade0429dee724038c4c4daf6bd6"
+}

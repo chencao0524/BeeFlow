@@ -1,0 +1,41 @@
+{
+  "id": "pet-bed-album",
+  "title": "猫长大了，我怎么还不敢翻身？",
+  "date": "2026-12-29",
+  "edition": "相册第二版",
+  "status": "制作复核",
+  "basis": "仅本地解码和分镜实帧，未取得观众反馈。",
+  "movie": "artifacts/delivery/猫长大了我怎么还不敢翻身.mp4",
+  "intro": "用床位变化讲清两次不敢翻身的原因。",
+  "refs": {
+    "登记": "artifacts/source/catalog.json",
+    "复核": "docs/film/逐项复核.md"
+  },
+  "cards": [
+    {
+      "id": "pet-bed-map",
+      "title": "让床位跟照片一起变，脚印避开换页文字",
+      "tags": [
+        "萌宠",
+        "相册",
+        "遮挡"
+      ],
+      "stage": "动作",
+      "styles": [
+        "信息图"
+      ],
+      "image": "artifacts/runs/bed01/final2.jpg",
+      "seen": "首版第164帧脚印压到正在移动的图注，第204帧猫还留在枕边。",
+      "use": "换页隐藏脚印，落版同步把猫移入床中间。第二版第204帧人已挪向床边。",
+      "test": "并排看换页中点和落版后一秒，核对图注与位置。",
+      "limit": "只用于明确注明演绎的相册，示意图不证明宠物身份。",
+      "refs": {
+        "首版": "artifacts/runs/bed01/final.jpg",
+        "时间线": "artifacts/runs/bed01/film.js"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-pet-01",
+  "sha256": "6d2877a451d8bb148430b0ede7afe6c2d4941627e9d801c867cab371f8e396bd",
+  "poster": "artifacts/runs/bed01/final2.jpg"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "science-release-01",
+  "title": "青禾讲科学 · 五条封面与发布材料",
+  "edition": "系列独立封面与离线看片页",
+  "status": "制作复核",
+  "basis": "比对十张原图、两档缩略图及桌面与手机宽度的播放和按钮入参。未实测抖音客户端或发布。",
+  "sample": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/五条封面一览.jpg",
+  "poster": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/01-旧挂历/01-旧挂历-封面-3x4.jpg",
+  "intro": "一集一份独立封面与文案，给同系列的作品一个可以直接看片和取文案的入口。",
+  "refs": {
+    "逐条验收": "docs/qa-科普五条.md",
+    "看片与复制": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/打开看片与复制文案.html",
+    "包校验": "artifacts/runs/science-studio-01/qa/package.json",
+    "C1 新封面": "artifacts/runs/science-studio-01/qa/C1-封面与发布.md"
+  },
+  "uses": {
+    "poster-reframe-type": {
+      "outcome": "调整",
+      "note": "两种画幅分别放题字，重新拉开球网与底边的距离，地铁片底部信息向上收。",
+      "proof": "artifacts/runs/science-studio-01/source/posters.py"
+    },
+    "vertical-logo-phone-width": {
+      "outcome": "沿用",
+      "note": "在两套封面上保留 312 像素双语标，缩到列表再查题字和标志。",
+      "proof": "artifacts/runs/science-studio-01/qa/posts3-1440.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "per-episode-release",
+      "title": "每条成片、两种封面和复制按钮用同一条记录关联",
+      "stage": "交付",
+      "styles": [
+        "科普短片",
+        "信息图"
+      ],
+      "tags": [
+        "批量制作",
+        "抖音文案",
+        "独立封面",
+        "标题",
+        "话题",
+        "错配",
+        "发布材料",
+        "手机预览"
+      ],
+      "cues": [
+        "独立封面",
+        "抖音文案",
+        "发布材料",
+        "封面与发布",
+        "复制文案"
+      ],
+      "image": "artifacts/runs/science-studio-01/qa/看片页-桌面.jpg",
+      "seen": "系列封面缩小后，部分说明过靠下，篮球网贴底。交付材料分散时，还容易把上一集的描述、评论或话题贴到当前片。",
+      "use": "每集的文件、题字、标题、描述、话题、评论和发布备注放在同一份记录里。两种比例分开排，主片不加静帧。总表、分集文字和离线页都从同一份记录出。复制正文只拼描述和话题。封面和文案均在成片原件之外。",
+      "test": "从交付目录逐片试播并跳到关键点。打开两种封面，在手机宽度看缩略图。模拟写入剪贴板，逐项核对文字和分集文件，检查回切时不会串集。解包后再做文件摘要对照。",
+      "limit": "这里用了 3∶4 和 9∶16，两种都按实际平台和当前委托调整。浏览器窄屏不能代表客户端实际裁切，复核通过不授予发布或置顶权限。",
+      "refs": {
+        "缩略图试排": "artifacts/runs/science-studio-01/qa/posts2-1440.jpg",
+        "手机宽度": "artifacts/runs/science-studio-01/qa/看片页-手机宽度.jpg",
+        "竖版缩略图": "artifacts/runs/science-studio-01/qa/posts3-1920.jpg",
+        "同源文案": "artifacts/runs/science-studio-01/source/copybook.py",
+        "浏览器复测": "artifacts/runs/science-studio-01/qa/player.json",
+        "交付核验": "artifacts/runs/science-studio-01/source/final_package.py"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "sha256": "293e338f85ac301a17d3d76efede90d464c3eed69685d2f26c192c760585765d"
+}

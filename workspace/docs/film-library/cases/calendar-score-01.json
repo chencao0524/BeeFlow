@@ -1,0 +1,61 @@
+{
+  "id": "calendar-score-01",
+  "title": "旧挂历，六年后还能用吗？",
+  "edition": "26.4 秒 · 纸上逢春配乐版",
+  "status": "制作复核",
+  "basis": "完整回听新音轨，792 个视频包与原版一致。配乐前后核对 15 段口播位置。未发布，未取得用户对新版的反馈。",
+  "movie": "artifacts/delivery/旧挂历，六年后还能用吗-配乐版-1080p.mp4",
+  "poster": "artifacts/delivery/旧挂历-首版封面.jpg",
+  "intro": "原版已有完整的旁白和纸笔声，增加器乐时保存各层，并检验旁白节奏与画面时间线。",
+  "refs": {
+    "配乐与检查": "docs/配乐来源与制作.md",
+    "音频验证": "artifacts/runs/calendar-music-01/qa/verify.json"
+  },
+  "uses": {
+    "score-lock": {
+      "outcome": "调整",
+      "note": "这次音乐是新增层。固定旁白与翻页声，给猜年份处留白，15 段旁白与原混音相关峰均在零偏移。",
+      "proof": "artifacts/runs/calendar-music-01/qa/verify.json"
+    },
+    "verify-the-packet-cut": {
+      "outcome": "沿用",
+      "note": "只改声音，用流复制保留画面，逐包检查 792 个视频包的时间戳和负载。",
+      "proof": "artifacts/runs/calendar-music-01/source/check.py"
+    }
+  },
+  "cards": [
+    {
+      "id": "bed-minus-narration",
+      "title": "加配乐后，先在无损混音里扣掉乐轨再核对原声",
+      "stage": "声音",
+      "styles": [
+        "信息图",
+        "科普短片"
+      ],
+      "tags": [
+        "配乐",
+        "拟音",
+        "旁白",
+        "声部",
+        "混音核验"
+      ],
+      "cues": [
+        "保留旁白",
+        "加配乐",
+        "配乐版"
+      ],
+      "image": "artifacts/runs/calendar-music-01/qa/scored.jpg",
+      "seen": "交付比较会提示 AAC 与首版不同。这条片要保住完整旁白、画圈和翻页声，单看总时长不能说明它们有无重排。",
+      "use": "先用同一采样率保存原声、实际加入的乐轨和叠加结果。编码前做新混音减乐轨再减原声，本片最大残差为零。输出后取 15 处有旁白的半秒窗口与原声做相关定位，全部零采样偏移。",
+      "test": "先看叠加峰值有没有过载，再核对无损层残差、交付音频首尾及转折处的偏移。连贯听完问句和转页，音乐避开关键数字。",
+      "limit": "仅适合线性叠加且原轨不另调增益的版本。总线限幅、重采样和有损编码都会改变样本，不能要求 AAC 的残差也为零。",
+      "refs": {
+        "混音": "artifacts/runs/calendar-music-01/source/leaf_music.py",
+        "核对": "artifacts/runs/calendar-music-01/source/check.py"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-26",
+  "sha256": "f37abac14177e3552885f522558977d41e2d530e2635ff5cce52f5b9f97213a4"
+}

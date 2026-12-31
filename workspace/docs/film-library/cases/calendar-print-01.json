@@ -1,0 +1,103 @@
+{
+  "id": "calendar-print-01",
+  "title": "旧挂历，六年后还能用吗？",
+  "edition": "26.4 秒 · 拍摄首版",
+  "status": "制作复核",
+  "basis": "已解码交付文件 792 帧，对照月表、翻页、亮度变化和声音。待用户看首版，没有发布数据。",
+  "movie": "artifacts/delivery/旧挂历，六年后还能用吗-首版-1080p.mp4",
+  "poster": "artifacts/delivery/旧挂历-首版封面.jpg",
+  "intro": "两套日历重合要看清哪天对应哪一列，卷起的纸背也要能盖过装订环。",
+  "refs": {
+    "制作复核": "docs/qa-日历首版.md",
+    "脚本": "docs/scripts/日历-首版.md",
+    "做法与限制": "artifacts/runs/series-01/README.md"
+  },
+  "uses": {
+    "one-measure": {
+      "outcome": "调整",
+      "note": "日历图改用一个圆点代表一天，每月分别落点，二月 28 点，十二行合计 365。",
+      "proof": "artifacts/runs/series-01/qa/check01/frame-0573.jpg"
+    },
+    "one-voice": {
+      "outcome": "沿用",
+      "note": "一位本地通用声线一次读完全段，纸声在问句间起落，不切换解说员。",
+      "proof": "artifacts/runs/series-01/voice/c1-a.json"
+    },
+    "one-hard-shot": {
+      "outcome": "沿用",
+      "note": "先单测一月到二月翻页，定位夹具穿透，检查从卷起到收尾的整段。",
+      "proof": "artifacts/runs/series-01/qa/flip-test/move.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "calendar-register-grid",
+      "title": "两套日期对齐时，让观众只读到一套数字",
+      "stage": "动作",
+      "styles": [
+        "信息图",
+        "纸艺"
+      ],
+      "tags": [
+        "挂历",
+        "日期",
+        "套印",
+        "重影",
+        "透光"
+      ],
+      "cues": [
+        "日期套印",
+        "日历重合",
+        "挂历"
+      ],
+      "image": "artifacts/runs/series-01/qa/overlay2/move.png",
+      "seen": "两套字表半透明横移时，日期变成挤在一起的长数字，接近对齐时最难读。",
+      "use": "分别保留两年的年份栏。来页移动时用较实的纸面遮下层，接近落定短暂透印。把原 1.03 至 2.68 秒的移动改为 0.89 至 2.10 秒，落位后直接取同一份公历格。",
+      "test": "分别看两层错开一格、半格、已合拢的手机尺寸，再核首日和每月末日。",
+      "limit": "只有事实相同的格子才可以并为一份，闰日、农历和节假日另查。",
+      "refs": {
+        "重影试验": "artifacts/runs/series-01/qa/overlay-test/move.png",
+        "成片套印": "artifacts/runs/series-01/qa/check01/january.jpg",
+        "日期核算": "artifacts/runs/series-01/qa/dates.json",
+        "落位时序": "artifacts/runs/series-01/source/shoot.py"
+      }
+    },
+    {
+      "id": "page-turn-ring-depth",
+      "title": "翻页掠过铜环时，按纸背高度让装订环退到后面",
+      "stage": "转场",
+      "styles": [
+        "微缩实景",
+        "纸艺"
+      ],
+      "tags": [
+        "装订环",
+        "纸背",
+        "翻页",
+        "遮挡",
+        "穿透"
+      ],
+      "media": [
+        "miniature"
+      ],
+      "cues": [
+        "翻页",
+        "卷起纸页",
+        "铜环"
+      ],
+      "image": "artifacts/runs/series-01/qa/check01/frame-0291.jpg",
+      "seen": "把铜环始终放在顶层时，书页掀到上方，金属环竟穿过纸背。纸边纹理和投影单独看都正常。",
+      "use": "卷曲网格同时输出可见面、纸面高度和投影。只在纸面高于装订处的像素收掉环层，平铺和翻过后的铜环继续保留。",
+      "test": "同帧对照卷页边先盖住一组环再盖住另一组的时刻，再检查纸页离开后整排环是否恢复。",
+      "limit": "本例采用接近正俯视的浅铜环，10 个模型单位是特定近似。侧拍或厚夹具改用真实逐像素深度。",
+      "refs": {
+        "穿透帧": "artifacts/runs/series-01/qa/initial/bend/check71.jpg",
+        "连续动作": "artifacts/runs/series-01/qa/flip-test/move.png",
+        "卷页程序": "artifacts/runs/series-01/source/bend.cpp"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-26",
+  "sha256": "fc8324103e7bc8149390acf42d229defbecc55056fee4e651aa4b72c1bbee53b"
+}

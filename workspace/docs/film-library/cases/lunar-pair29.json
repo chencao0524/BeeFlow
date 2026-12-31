@@ -1,0 +1,25 @@
+{
+  "id": "lunar-pair29",
+  "title": "月球上的摆钟 · 实验版02",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "整片解码、音轨探测与抽帧，非发布数据。",
+  "movie": "artifacts/delivery/04-月球上的摆钟-实验版02/月球上的摆钟.mp4",
+  "intro": "复用原片配音，把两钟第一次回摆做成独立计时，用双盘和轨迹对照两秒与约四点九秒。",
+  "poster": "artifacts/qa/final29-04/grid.jpg",
+  "refs": {
+    "探测": "artifacts/qa/final29-04/probe.json",
+    "复核": "docs/12月29日-复核04.md"
+  },
+  "uses": {
+    "moon-cycle-action": {
+      "outcome": "调整",
+      "note": "复用原片配音，把两钟第一次回摆做成独立计时，用双盘和轨迹对照两秒与约四点九秒。",
+      "proof": "artifacts/qa/final29-04/grid.jpg"
+    }
+  },
+  "batch": "20261229-douyin-time-01",
+  "cards": [],
+  "sha256": "bb97935854b997522e8259edc5c176441ac970bfdcf711ec4dbf1ce4a6c9c57e"
+}

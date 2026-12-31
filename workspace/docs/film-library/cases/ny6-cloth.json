@@ -1,0 +1,41 @@
+{
+  "id": "ny6-cloth",
+  "title": "晾衣三招",
+  "date": "2026-12-29",
+  "edition": "审看02",
+  "status": "制作复核",
+  "basis": "导出文件解码、抽帧，观众反馈待收。",
+  "movie": "artifacts/delivery/青禾跨年六条-审看02/03-晾衣三招/晾衣三招.mp4",
+  "intro": "招式题签别压住演员的眼睛",
+  "refs": {
+    "制作记录": "docs/剪辑实录.md"
+  },
+  "cards": [
+    {
+      "id": "ny6-cloth-review",
+      "title": "招式题签别压住演员的眼睛",
+      "tags": [
+        "跨年",
+        "镜头",
+        "晾衣三招"
+      ],
+      "stage": "动作",
+      "styles": [
+        "实拍"
+      ],
+      "image": "artifacts/runs/take01/qa2/final3/grid.jpg",
+      "seen": "第一轮第 119 帧题签遮住脸。",
+      "use": "把招式移到画面下部，和字幕拉开，保留上半部表情。",
+      "test": "比较首帧、第五秒、关键转折和最后一帧，复查实际输出的时间戳。",
+      "limit": "适用于有下方空间的镜头，未在平台手势区实测。",
+      "refs": {
+        "解码": "artifacts/runs/take01/qa2/final3/check.json",
+        "修改前": "artifacts/runs/take01/qa/pilot01/3-3.jpg",
+        "修改后": "artifacts/runs/take01/qa/pilot02/3-3.jpg"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "b07a2616d43e8f3a04f1a7c89bd7e38f70167466ee775fb94ea70a02d4a81616",
+  "poster": "artifacts/runs/take01/qa2/final3/grid.jpg"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "glam-calendar-02",
+  "title": "我的淡妆计划 · 十二个月",
+  "date": "2026-12-29",
+  "edition": "月历审看版 02",
+  "status": "制作复核",
+  "basis": "用户询问原片日期跳跃的含义，本版分镜和解码已核，新版反馈与留存待验。",
+  "movie": "artifacts/delivery/01-我的淡妆计划-月历版02/我的淡妆计划-月历版.mp4",
+  "intro": "日历从按天到按月怎样接",
+  "refs": {
+    "复核": "docs/calendar02/复核.md",
+    "原稿": "docs/film/scripts.json",
+    "本版": "docs/calendar02/逐镜稿.md"
+  },
+  "cards": [
+    {
+      "id": "glam-day-month",
+      "title": "从逐日承诺到全年盘点，先给转换理由",
+      "tags": [
+        "动作",
+        "我的淡妆计划"
+      ],
+      "stage": "动作",
+      "styles": [
+        "虚拟主播"
+      ],
+      "image": "artifacts/runs/calendar02/qa/early.jpg",
+      "seen": "用户未能确定原版从二号跳到三月的用意。新版 0、2、4 秒逐日展示，三号换正红后用旁白接月历。",
+      "use": "先让观众看懂第几天破功，随后一句话解释为何往后按月展示。结尾同步多推一天，避免沿用旧数字。",
+      "test": "静音核对前三个日期和唇色，再看十至十二月的月份是否连贯，核结尾说出的四号。",
+      "limit": "新稿解决日期缺口；观众笑点是否成立仍需反馈。",
+      "refs": {
+        "完整解码": "artifacts/runs/calendar02/qa/probe.json",
+        "抽样": "artifacts/runs/calendar02/qa/all.jpg"
+      }
+    }
+  ],
+  "batch": "20261228-douyin-glam-01",
+  "sha256": "cca8790ea5c458befba32952e2aba32b3913f566d9069f0352adc2e2280bf3e0",
+  "poster": "artifacts/runs/calendar02/qa/early.jpg"
+}

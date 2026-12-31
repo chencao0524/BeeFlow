@@ -1,0 +1,91 @@
+{
+  "id": "kapok-in-the-air",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "木棉离扇 · 微距",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 25 日。同一镜头相同的 19 个时刻，逐帧对照离扇、旋转、升起。高清试剪另看花旦把空扇收回和手指擦过珠穗。",
+  "sample": "artifacts/runs/kapok-01/tests/return-close-05.mp4",
+  "poster": "artifacts/runs/kapok-01/qa/木棉离扇-同格.jpg",
+  "intro": "近处的花转得快，花丝最容易黏在一起。看清它们从哪里长出来，才有机会把它们分开。",
+  "refs": {
+    "原动作": "artifacts/runs/kapok-01/tests/return-close-01.mp4",
+    "局部复核": "artifacts/runs/kapok-01/tests/return-close-05.mp4",
+    "前后同格": "artifacts/runs/kapok-01/qa/木棉离扇-同格.jpg",
+    "三分之一速度": "artifacts/runs/kapok-01/qa/木棉离扇-同格.mp4",
+    "转角测量": "artifacts/runs/kapok-01/tests/stamen-motion-plane-01.png",
+    "局部取样": "artifacts/runs/kapok-01/source/stamens.py",
+    "取景框": "artifacts/runs/kapok-01/portraits/kapok-lens.json",
+    "对照脚本": "artifacts/runs/kapok-01/source/kapok_review.py",
+    "装饰物遮挡": "artifacts/runs/kapok-01/source/ornament.py"
+  },
+  "uses": {
+    "moving-portrait-detail": {
+      "outcome": "调整",
+      "note": "把花心当成近景的主角。从高分辨率画面直接取它，同步跟着花的位置和转角，另从花瓣接缝校准摆动。",
+      "proof": "artifacts/runs/kapok-01/source/stamens.py"
+    },
+    "repair-range": {
+      "outcome": "调整",
+      "note": "花瓣、落影和手的节奏已可用，只在同一条素材中寻找更清楚的花丝。",
+      "proof": "artifacts/runs/kapok-01/qa/木棉离扇-同格.mp4"
+    },
+    "master-gesture-registration": {
+      "outcome": "调整",
+      "note": "回身时先换到手指和头饰更清晰的一段，仍有几格指尖被珠光穿过。沿同一根食指核对遮挡。",
+      "proof": "artifacts/runs/kapok-01/source/ornament.py"
+    }
+  },
+  "cards": [
+    {
+      "id": "follow-flower-core",
+      "title": "花在转，先找到花丝的根",
+      "stage": "动作",
+      "styles": [
+        "实景微距",
+        "国风叙事",
+        "微缩实景"
+      ],
+      "tags": [
+        "木棉",
+        "花蕊",
+        "微距",
+        "局部",
+        "转动",
+        "运动模糊",
+        "焦点",
+        "材料",
+        "花瓣"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "近景花蕊糊成一团",
+        "推近后细节发虚",
+        "花瓣转动不自然",
+        "手里道具黏住了",
+        "快速转动有碎光"
+      ],
+      "image": "artifacts/runs/kapok-01/qa/木棉离扇-同格.jpg",
+      "seen": "花刚离扇面，红色花瓣能看清，金色花丝在转得最快时粘成了一片。把每一格以同一处花瓣接缝对齐，才发现稍晚的连续素材里根根分明。",
+      "use": "同时记录接缝位置、花心朝向和投影长宽。先在转正的画面里看前后一小段连续曝光，确认纹理和光向可接。只把清楚的花丝随花心带回去，根部固定，末端留一点余摆。用外层花瓣的速度估计动态模糊，接回原来的花托与手。",
+      "test": "先看整朵花和扇面有没有滑动，再在同样大小的窗口逐格看花丝，尤其留意最外沿的高光是否多了一条。比较转速最快时花蕊、花瓣的清晰度是否协调，回到正常速度看动作。",
+      "limit": "要有同一朵花、角度接近且光照一致的连续画面。若花瓣绕到花心前面，先解决遮挡。看不清根部、没有合适的清晰段落时应重拍。角度、长度和余摆都需重新量。",
+      "refs": {
+        "原动作": "artifacts/runs/kapok-01/tests/return-close-01.mp4",
+        "局部复核": "artifacts/runs/kapok-01/tests/return-close-05.mp4",
+        "前后同格": "artifacts/runs/kapok-01/qa/木棉离扇-同格.jpg",
+        "三分之一速度": "artifacts/runs/kapok-01/qa/木棉离扇-同格.mp4",
+        "转角测量": "artifacts/runs/kapok-01/tests/stamen-motion-plane-01.png",
+        "局部取样": "artifacts/runs/kapok-01/source/stamens.py",
+        "取景框": "artifacts/runs/kapok-01/portraits/kapok-lens.json",
+        "对照脚本": "artifacts/runs/kapok-01/source/kapok_review.py",
+        "装饰物遮挡": "artifacts/runs/kapok-01/source/ornament.py"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-25",
+  "sha256": "728626d9a3ad5b5994ab168ede7dc37f1b50a82995027dcb114d5fd0443e4047"
+}

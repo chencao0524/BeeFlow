@@ -1,0 +1,85 @@
+{
+  "id": "quiet-return-glance",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "接花回眸 · 温婉版",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 25 日。用户指出原片段里目光太急、嘴角拉开，容易让人联想到喜剧。修订片段已解码复核，正常速度保留配乐，半速对照 47 个画格。",
+  "sample": "artifacts/runs/kapok-01/tests/thank-you-hd-04.mp4",
+  "poster": "artifacts/runs/kapok-01/qa/回眸-同格对照-04.png",
+  "intro": "眼睛要有神，也要看她望的是谁。醒狮刚送回木棉，花旦这一眼是在答谢。",
+  "refs": {
+    "原速含音乐": "artifacts/runs/kapok-01/tests/thank-you-hd-04.mp4",
+    "左旧右新半速": "artifacts/runs/kapok-01/qa/回眸-同格对照-04.mp4",
+    "同一时刻": "artifacts/runs/kapok-01/qa/回眸-同格对照-04.png",
+    "接下来的中景": "artifacts/runs/kapok-01/tests/old-new-high-04.png",
+    "早期动作指令": "artifacts/runs/kapok-01/prompts/petal-light.txt",
+    "原取样": "artifacts/runs/kapok-01/source/history/before-soft-gaze.json",
+    "眼睑和唇角": "artifacts/runs/kapok-01/source/soft_reply.py",
+    "逐格复核": "artifacts/runs/kapok-01/tests/thank-you-hd-04-pace.json"
+  },
+  "uses": {
+    "fan-and-gaze": {
+      "outcome": "调整",
+      "note": "扇后逗狮可以俏皮，接下礼物时改为低眉、抬睫、注视，最后才带一点笑。",
+      "proof": "artifacts/runs/kapok-01/qa/回眸-同格对照-04.mp4"
+    },
+    "prop-response": {
+      "outcome": "调整",
+      "note": "物先到、目光去找送礼者、嘴角后跟。中景和近景的唇形也要对应。",
+      "proof": "artifacts/runs/kapok-01/tests/old-new-high-04.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "gaze-then-smile",
+      "title": "回眸致谢时，目光先落定，笑意再跟上",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "国风叙事",
+        "真人表演"
+      ],
+      "tags": [
+        "花旦",
+        "眼神",
+        "回眸",
+        "温婉",
+        "微笑",
+        "表情",
+        "脸部",
+        "闭唇",
+        "接花",
+        "角色情绪"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "瞪眼咧嘴像喜剧",
+        "人物不灵动",
+        "抬眼太夸张",
+        "切远景突然露齿",
+        "致谢的眼神太惊讶"
+      ],
+      "image": "artifacts/runs/kapok-01/qa/回眸-同格对照-04.png",
+      "seen": "前一次把迅速望向极左、挑眉、放大眼睛、开口笑写进同一个动作，白狮还礼读起来像受惊。收住末端表情后，下一个中景里突然露出的牙齿又把情绪拉回去了。",
+      "use": "先写清角色在看谁，以及这一眼想告诉对方什么。低眉接礼，让眼帘慢慢打开。视线停在对方身上，闭唇略笑，再回到手里的物件。把两个景别放在同一段里挑表演。能从原素材找出细微回应就先选取合适的连续区间。保留眨眼、瞳孔反光和珠穗余摆。",
+      "test": "原速看能否读出人物在道谢。半速对照接物、睁眼、对上视线和切中景这几格。放大查看两眼是否同向，眼睑遮挡是否自然，唇边有没有残红、牙齿或双影。手机宽度看表情会不会过强。",
+      "limit": "这条适合亲昵、温婉的回应。需要喜剧、惊讶或开口唱念时要按角色意图重排。眼睑遮挡和局部口形只可用同一角色、角度匹配的连续画面。姿态差异大时应另择镜头或重拍，不能照抄坐标。",
+      "refs": {
+        "原速含音乐": "artifacts/runs/kapok-01/tests/thank-you-hd-04.mp4",
+        "左旧右新半速": "artifacts/runs/kapok-01/qa/回眸-同格对照-04.mp4",
+        "同一时刻": "artifacts/runs/kapok-01/qa/回眸-同格对照-04.png",
+        "接下来的中景": "artifacts/runs/kapok-01/tests/old-new-high-04.png",
+        "早期动作指令": "artifacts/runs/kapok-01/prompts/petal-light.txt",
+        "原取样": "artifacts/runs/kapok-01/source/history/before-soft-gaze.json",
+        "眼睑和唇角": "artifacts/runs/kapok-01/source/soft_reply.py",
+        "逐格复核": "artifacts/runs/kapok-01/tests/thank-you-hd-04-pace.json"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-25",
+  "sha256": "39572e65d71f363c6f075a80a5727454b6197fc66176f8e81890635665043623"
+}

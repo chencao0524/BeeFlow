@@ -1,0 +1,102 @@
+{
+  "source_project": "RiverProof",
+  "package_id": "20261226-multi-riverproof-01",
+  "manifest_sha256": "65ed83c24a32c8f27e5d383ebfb1db4e5b0c73c829b5009fc43dada4bcb3bf5b",
+  "files": 5,
+  "cases": 1,
+  "cards": 1,
+  "uses": 2,
+  "format": "beeflow-film-receipt/v1",
+  "protocol": "beeflow-film-handoff/v1",
+  "state": "已入库",
+  "items": [
+    {
+      "batch": "20261226-multi-riverproof-01",
+      "lesson": "artifacts/runs/run-01/qa/lesson.json",
+      "case_id": "20261226-multi-riverproof-01",
+      "status": "制作复核",
+      "primary_sha256": "03ce2b6c82bd2a225f4005da5972ba28007dcd0e57e1228cb123423a36e272ff",
+      "cards": [
+        "riverproof-swap-labels"
+      ],
+      "uses": [
+        "qh-track-matrix",
+        "title-safe-vignette"
+      ],
+      "state": "已入库",
+      "related": {
+        "riverproof-swap-labels": [
+          {
+            "id": "title-safe-vignette",
+            "title": "题签和水印分版时，把柔光也算进范围",
+            "tags": [
+              "水印",
+              "题签"
+            ]
+          },
+          {
+            "id": "qh-track-matrix",
+            "title": "横竖屏和男女声交叉出片，按预期相同的轨道逐对检查",
+            "tags": [
+              "错版"
+            ]
+          },
+          {
+            "id": "two-prints",
+            "title": "一个母版交付有标和无标两版",
+            "tags": [
+              "水印"
+            ]
+          }
+        ]
+      },
+      "classes": {
+        "riverproof-swap-labels": [
+          "交付",
+          [
+            "多版本交付"
+          ]
+        ]
+      },
+      "case_sha256": "4a2a7251afaeab7526ecea785c39e79f474b1bc26eac84a44a9e541af5390409"
+    }
+  ],
+  "before": {
+    "cases": 34,
+    "cards": 78,
+    "uses": 116
+  },
+  "added": {
+    "cases": 1,
+    "cards": 1,
+    "uses": 2
+  },
+  "batch_files": 5,
+  "excluded": [],
+  "receipt": "workspace/docs/film-library/receipts/RiverProof/20261226-multi-riverproof-01.json",
+  "evidence": {
+    "batches/20261226-multi-riverproof-01/artifacts/runs/run-01/qa/four-285.jpg": "03ce2b6c82bd2a225f4005da5972ba28007dcd0e57e1228cb123423a36e272ff",
+    "batches/20261226-multi-riverproof-01/artifacts/runs/run-01/qa/lesson.json": "aab25438b6b8e4e9ea3d4ccb055cf771d9d473eaef9a59cf02051e94073301e3",
+    "batches/20261226-multi-riverproof-01/artifacts/runs/run-01/qa/packets.json": "b36362287d1ae3e82699c3abc5fd9fec98844d11dc7bf4af038856c57b2781e7",
+    "batches/20261226-multi-riverproof-01/docs/复核.md": "4478973036e1edcc379a96aad39912cda47201bc63c2bd3578fc009c6a0e9ed4",
+    "batches/20261226-multi-riverproof-01/handoff.md": "560e7960bf6eadb48de08b93224d2d2fec8b33f73abf0ab2ccdf514e7d89e23b"
+  },
+  "catalog": {
+    "cases": 35,
+    "cards": 79,
+    "uses": 118,
+    "files": 590
+  },
+  "checks": {
+    "inventory": true,
+    "learn": true,
+    "copied": true,
+    "build": true,
+    "reuse_check": true
+  },
+  "received_at": "2026-12-26T08:23:55+08:00",
+  "handoff_lengths": {
+    "batches/20261226-multi-riverproof-01/handoff.md": 1145
+  },
+  "receipt_sha256": "4762cbca80fe67f6ca33a26845439cec1364004ca80ec241927dc23502237023"
+}

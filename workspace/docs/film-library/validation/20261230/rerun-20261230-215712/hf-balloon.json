@@ -1,0 +1,115 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 40.70833333,
+    "samples": [
+      2.262,
+      6.785,
+      11.308,
+      15.831,
+      20.354,
+      24.877,
+      29.4,
+      33.924,
+      38.447,
+      40.675
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.262,
+      11.308,
+      20.354,
+      29.4,
+      38.447
+    ],
+    "checked": 0,
+    "passed": 0
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 327
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "7a470b86-c8cf-4062-9776-983338c0c34f",
+    "revision": null,
+    "report": "/Users/chencao/Developer/BeeFlow/workspace/batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v1/s3/.hyperframes/artifacts/checks/7a470b86-c8cf-4062-9776-983338c0c34f.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.79",
+    "latestVersion": "0.10.82",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-30T13:57:14.098Z"
+  }
+}

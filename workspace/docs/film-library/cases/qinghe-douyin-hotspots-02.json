@@ -1,0 +1,34 @@
+{
+  "id": "qinghe-douyin-hotspots-02",
+  "title": "青禾电台 · 待发四片复查",
+  "edition": "从热点延伸到观众会问的具体问题",
+  "date": "2026-12-27",
+  "status": "制作复核",
+  "sample": "artifacts/runs/douyin-hotspots-02/qa/fields-2-readback.jpeg",
+  "basis": "按用户意见扩展关联候选，只补可编辑的待发布作品。三条新申请与一条已有申请均重开原作品核对。未验证是否进入热点榜或获得播放增长。",
+  "intro": "搜索地震预警没有结果，改查地震与震区后，核对片中哪些镜头能回答观众对手机倒计时的疑问。",
+  "refs": {
+    "复核记录": "artifacts/runs/douyin-hotspots-02/README.md",
+    "选词过程": "artifacts/runs/douyin-hotspots-02/qa/results.json",
+    "原理词没有结果": "artifacts/runs/douyin-hotspots-02/qa/fields-2-地震预警.jpeg",
+    "震区候选": "artifacts/runs/douyin-hotspots-02/qa/fields-2-options.jpeg",
+    "手机照片": "artifacts/runs/douyin-hotspots-02/qa/fields-5-readback.jpeg",
+    "篮球投进": "artifacts/runs/douyin-hotspots-02/qa/fields-4-readback.jpeg"
+  },
+  "uses": {
+    "douyin-hotspot-match": {
+      "outcome": "调整",
+      "note": "只给可编辑的待发布作品补关联。专名之外也查近期事件和生活场景。观众看完热点会追问什么，片中哪一镜回答了？地震引出手机预警，年度照片引出存储与备份，投进引出入筐角度。三项已回读，均保留事实边界与原排期。",
+      "proof": "artifacts/runs/douyin-hotspots-02/README.md"
+    },
+    "qh-public-proof": {
+      "outcome": "沿用",
+      "note": "原定时作品每条只提交一次，修改成功后查同一作品。重开核对热点和设置，实际生效与公开播放另验。",
+      "proof": "artifacts/runs/douyin-hotspots-02/qa/results.json"
+    }
+  },
+  "batch": "20261226-multi-science-01",
+  "cards": [],
+  "sha256": "8fb3837dd95d2377916e5029a370ee66741e104cb4c6aa82ff01d3d74420e02f",
+  "poster": "artifacts/runs/douyin-hotspots-02/qa/fields-2-readback.jpeg"
+}

@@ -1,0 +1,111 @@
+{
+  "ok": false,
+  "errorCount": 8,
+  "warningCount": 1,
+  "infoCount": 0,
+  "findings": [
+    {
+      "code": "gsap_non_transform_motion",
+      "severity": "error",
+      "message": "GSAP tween on \"#curtain-black\" uses motion that snaps to integer device pixels: left. Layout and text-reflow properties snap during browser layout; roundProps rounds the tween value. Slow motion or an ease-out tail then stutters under the seek-by-frame capture engine. Animate transforms (x/y/scale/opacity) instead.",
+      "selector": "#curtain-black",
+      "fixHint": "replace left with the transform equivalent (x), e.g. tl.fromTo(\"#curtain-black\", { x: -1300 }, { x: 0, ...yourAnimation }). Transforms interpolate sub-pixel and stay smooth at any speed.",
+      "snippet": "tl.to(\"#curtain-black\", { left: \"0%\", duration: 0.2, ease: \"power2.inOut\" }, 3.5)",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-vignelli/index.html",
+      "line": 154,
+      "column": 9
+    },
+    {
+      "code": "gsap_non_transform_motion",
+      "severity": "error",
+      "message": "GSAP tween on \"#curtain-red\" uses motion that snaps to integer device pixels: left. Layout and text-reflow properties snap during browser layout; roundProps rounds the tween value. Slow motion or an ease-out tail then stutters under the seek-by-frame capture engine. Animate transforms (x/y/scale/opacity) instead.",
+      "selector": "#curtain-red",
+      "fixHint": "replace left with the transform equivalent (x), e.g. tl.fromTo(\"#curtain-red\", { x: -1300 }, { x: 0, ...yourAnimation }). Transforms interpolate sub-pixel and stay smooth at any speed.",
+      "snippet": "tl.to(\"#curtain-red\", { left: \"0%\", duration: 0.2, ease: \"power2.inOut\" }, 7.1)",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-vignelli/index.html",
+      "line": 160,
+      "column": 9
+    },
+    {
+      "code": "invalid_data_duration",
+      "severity": "error",
+      "message": "<div id=\"main-composition\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+      "elementId": "main-composition",
+      "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\".",
+      "snippet": "<div id=\"main-composition\" data-composition-id=\"main-comp\" data-width=\"1080\" data-height=\"1920\" data-start=\"0\" data-duration=\"__VIDEO_DURATION__\" >",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-vignelli/index.html",
+      "line": 103,
+      "column": 5
+    },
+    {
+      "code": "invalid_data_duration",
+      "severity": "error",
+      "message": "<div id=\"overlays-comp\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+      "elementId": "overlays-comp",
+      "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\".",
+      "snippet": "<div id=\"overlays-comp\" data-composition-id=\"overlays\" data-composition-src=\"compositions/overlays.html\" data-start=\"0\" data-duration=\"__VIDEO_DURATION__\" data-track-index=\"2\" >",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-vignelli/index.html",
+      "line": 116,
+      "column": 7
+    },
+    {
+      "code": "invalid_data_duration",
+      "severity": "error",
+      "message": "<div id=\"captions-comp\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+      "elementId": "captions-comp",
+      "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\".",
+      "snippet": "<div id=\"captions-comp\" data-composition-id=\"captions\" data-composition-src=\"compositions/captions.html\" data-start=\"0\" data-duration=\"__VIDEO_DURATION__\" data-track-index=\"3\" >",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-vignelli/index.html",
+      "line": 126,
+      "column": 7
+    },
+    {
+      "code": "invalid_data_duration",
+      "severity": "error",
+      "message": "<video id=\"a-roll\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+      "elementId": "a-roll",
+      "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\".",
+      "snippet": "<video id=\"a-roll\" src=\"__VIDEO_SRC__\" muted playsinline data-start=\"0\" data-duration=\"__VIDEO_DURATION__\" data-track-index=\"0\" >",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-vignelli/index.html",
+      "line": 171,
+      "column": 7
+    },
+    {
+      "code": "invalid_data_duration",
+      "severity": "error",
+      "message": "<audio id=\"a-roll-audio\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+      "elementId": "a-roll-audio",
+      "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\".",
+      "snippet": "<audio id=\"a-roll-audio\" src=\"__VIDEO_SRC__\" data-start=\"0\" data-duration=\"__VIDEO_DURATION__\" data-track-index=\"5\" data-volume=\"1\" >",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-vignelli/index.html",
+      "line": 181,
+      "column": 5
+    },
+    {
+      "code": "caption_track_kind_missing",
+      "severity": "warning",
+      "message": "<div id=\"captions-comp\"> looks like captions but is not marked as such, so the timeline cannot group it on the caption track.",
+      "elementId": "captions-comp",
+      "fixHint": "Add data-track-kind=\"captions\" to <div id=\"captions-comp\">.",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-vignelli/index.html",
+      "line": 126,
+      "column": 7
+    },
+    {
+      "code": "invalid_data_duration",
+      "severity": "error",
+      "message": "<div> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+      "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\".",
+      "snippet": "<div data-composition-id=\"captions\" data-width=\"1080\" data-height=\"1920\" data-duration=\"__VIDEO_DURATION__\" >",
+      "file": "/private/tmp/beeflow-template-validation-20261230/hfgh-vignelli/compositions/captions.html",
+      "line": 2,
+      "column": 3
+    }
+  ],
+  "filesScanned": 3,
+  "unmountedCompositions": [],
+  "_meta": {
+    "version": "0.10.79",
+    "updateAvailable": false
+  }
+}

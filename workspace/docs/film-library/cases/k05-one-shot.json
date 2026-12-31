@@ -1,0 +1,25 @@
+{
+  "id": "k05-one-shot",
+  "title": "我的淡妆计划 · K连续05",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "逐帧缩图、分轨、哈希和本机播放器。听感和口型合看待验。",
+  "movie": "artifacts/delivery/01-我的淡妆计划-K连续05/我的淡妆计划.mp4",
+  "intro": "每月保留整段人物动作，删除每段后反复出现的定妆照。六月慢动作闭眼过久，调整局部速度。独立封面按截图选回初版。",
+  "poster": "artifacts/runs/k05/qa/look1.jpg",
+  "refs": {
+    "探测": "artifacts/qa/k05body/audit.json",
+    "复核": "docs/k05/技术审片.md"
+  },
+  "uses": {
+    "glam-speech-action": {
+      "outcome": "调整",
+      "note": "每月保留整段人物动作，删除每段后反复出现的定妆照。六月慢动作闭眼过久，调整局部速度。独立封面按截图选回初版。",
+      "proof": "artifacts/runs/k05/qa/look1.jpg"
+    }
+  },
+  "batch": "20261228-douyin-glam-01",
+  "cards": [],
+  "sha256": "9d9c68bd3159dc6dfea0932e397505a60431ff5c4837c31a0ca44bb846687b79"
+}

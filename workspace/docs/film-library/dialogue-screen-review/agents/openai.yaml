@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧情对白审片"
+  short_description: "检查对白归属、听者反应与口型线索，给出可回看的时间和改法"
+  default_prompt: "用 $dialogue-screen-review 检查这段对话最早在哪儿让人认错说话人，分开给出叙事、表演和画面证据。"

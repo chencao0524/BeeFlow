@@ -1,0 +1,80 @@
+{
+  "id": "qinghe-making-headset-01",
+  "title": "耳机都还没造出来，AI怎么给它拍广告？",
+  "edition": "青禾电台 · AI 视频制作试作 05 · 第一版",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/AI视频制作-五条仿作-第一版/05-耳机概念片/青禾电台-05-耳机概念片.mp4",
+  "poster": "artifacts/delivery/AI视频制作-五条仿作-第一版/05-耳机概念片/封面-3x4.jpg",
+  "basis": "本机查看成片和独立封面，回听完整混音并检查解码画面。借 3D Motion Video 的镜头原则。Blender 按耳罩轴心展开零件并跟随构图，改掉了拆件偏出画面的问题。耳机与内部结构均为示意。 仅为制作端复核。未收到用户对本片的评价，没有发布或受众数据。",
+  "intro": "4.25 秒切回同角度灰模。约 15 秒扫光，20 秒拆件，25 秒合回。让市场人员能指出哪处轮廓、结构或灯光还需要改。",
+  "refs": {
+    "逐条取舍": "docs/film/making-05/assessment36-final.json",
+    "分镜和声音": "docs/film/making-05/05-耳机概念片-制作记录.md",
+    "原作线索与公开资料": "artifacts/runs/shot-lab-01/reference/读过的技术资料.json",
+    "实际导出检查": "artifacts/runs/shot-lab-01/qa/output/cut01/5/report.json",
+    "成片接片": "artifacts/runs/shot-lab-01/qa/output/cut01/5/film.jpg",
+    "绘图程序": "artifacts/runs/shot-lab-01/source/film5.js",
+    "输出程序": "artifacts/runs/shot-lab-01/source/movie.js"
+  },
+  "cards": [
+    {
+      "id": "driver-axis-overlay",
+      "title": "拆开耳罩时让镜头和标注都跟着零件的三维轴心",
+      "stage": "动作",
+      "styles": [
+        "三维动画",
+        "微距",
+        "信息图"
+      ],
+      "tags": [
+        "耳机",
+        "拆解",
+        "爆炸图",
+        "装配",
+        "产品镜头",
+        "标签漂移",
+        "投影",
+        "三维",
+        "轴心",
+        "Blender"
+      ],
+      "cues": [
+        "拆件偏心",
+        "耳罩",
+        "零件分离",
+        "零件标注",
+        "沿轴拉开",
+        "产品拆解"
+      ],
+      "image": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/05c.png",
+      "seen": "拆解第一帧按旧相机取景时，发声单元的投影在画层高度的 43.56%。放到 1296 像素高的画层，中心比预期高约 83 像素。把标签直接钉到固定画面坐标，转动时会失去对应。",
+      "use": "选定发声单元的局部中心，随转动变换到世界坐标，相机跟随这个点。沿同一轴拉开软垫与外壳，逐帧输出三个投影坐标。合成时使用相同画层缩放与偏移，软垫、单元、外壳的线依次亮起，回装时收掉标注。",
+      "test": "从拆解开始到结束，逐帧计算发声单元投影与画面中心的距离。本片 109 个投影点按 1080 × 1296 换算，两轴最大偏差均在 0.01 像素内。再从导出片看软垫、外壳、引线和字是否对应，零件合拢后是否还留缝。",
+      "limit": "数字只描述模型投影，不代表分割边缘、实物精度、装配公差或所有机位。虚构产品只作镜头示意。换产品时重新核对可公开的结构与几何关系。",
+      "refs": {
+        "原拆解首帧": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/05a.png",
+        "改后首帧": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/05b.png",
+        "沿轴展开": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/05c.png",
+        "相机与部件": "artifacts/runs/shot-lab-01/source/headset.py",
+        "坐标和标签": "artifacts/runs/shot-lab-01/source/film5.js",
+        "读回程序": "artifacts/runs/shot-lab-01/source/evidence.py",
+        "初版与 109 帧投影复核": "artifacts/runs/shot-lab-01/proof/experiments.json"
+      }
+    }
+  ],
+  "uses": {
+    "start-question-with-motion": {
+      "outcome": "沿用",
+      "note": "静音首帧直接提出「耳机还没造出来，AI怎么拍广告？」，第一句语音和镜头同时进入问题。",
+      "proof": "artifacts/runs/shot-lab-01/qa/output/cut01/5/0000.png"
+    },
+    "qinghe-decoded-caption-check": {
+      "outcome": "沿用",
+      "note": "把 24 帧时间码对回实际干声及导出文件，末句显示到第 974 帧，之后还留 18 帧画面，结束留白与人声时长分开记录。",
+      "proof": "docs/film/making-05/05-耳机概念片-制作记录.md"
+    }
+  },
+  "batch": "20261228-multi-making-01",
+  "sha256": "aeea7e564baceb5fe6f908b5969ad5b052f66258288e666c5874651745a2c3d6"
+}

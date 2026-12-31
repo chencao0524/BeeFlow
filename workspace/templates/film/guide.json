@@ -1,0 +1,22 @@
+{
+  "schema": "beeflow.guide/1",
+  "shot": "veil",
+  "mode": "motion-first",
+  "inputs": {
+    "prompt": {"path": "artifacts/runs/rehearsal/shot.txt"},
+    "first": {"path": "artifacts/runs/rehearsal/look.png"},
+    "motion": {"path": "artifacts/runs/rehearsal/action.mkv"}
+  },
+  "width": 512,
+  "height": 288,
+  "frames": 33,
+  "fps": 24,
+  "seed": 643028,
+  "checks": [
+    {"frame": 0, "expect": "白狮在左，花旦在右，演员只握一把团扇。"},
+    {"frame": 19, "expect": "扇心沉到低处，手指仍然扣住扇柄。"},
+    {"frame": 30, "expect": "团扇遮到嘴边，眼神清晰。"},
+    {"frame": 32, "expect": "抬腕收势后能接下一镜。"}
+  ],
+  "notes": "帧号从零起。请按新镜头改路径、规格和验收时点。"
+}

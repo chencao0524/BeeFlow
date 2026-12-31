@@ -1,0 +1,69 @@
+{
+  "id": "pacific-two-midnights",
+  "title": "太平洋上的两个零点",
+  "edition": "青禾电台 · Vibe Motion 方法试验 01 · 完整工作版",
+  "date": "2026-12-29",
+  "status": "制作复核",
+  "intro": "两个钟都指零点，日历却差一天。用同一时刻的地球、两地钟面和翻开的日期，解释日界线附近的时间差。",
+  "basis": "完整解码音画并核对 1143 帧的显示时间，抽看七处实帧和对应实现。仅记录当前工作版可复核的做法，保留原有验收和使用范围。未正式交付、未发布。",
+  "sample": "artifacts/runs/motion-04/output/final01/1.mp4",
+  "sha256": "e4a98eb709148118a1e9c6f4853f93c1afd0eba47a6d28089f597257b72a2434",
+  "poster": "artifacts/qa/20261229-归档/07-0000.jpg",
+  "refs": {
+    "七处实帧": "artifacts/qa/20261229-归档/07-实帧.jpg",
+    "整片核对": "artifacts/qa/20261229-归档/现存八条核对.json",
+    "方案": "docs/film/vibe/preflight.json"
+  },
+  "library_ids": [
+    "vm-threejs-earth-render",
+    "local-remotion-player",
+    "voice-qinghe-a"
+  ],
+  "cards": [
+    {
+      "id": "globe-date-clock-pair",
+      "title": "三维地球转动时，地名锚在球面，日历留在屏幕",
+      "stage": "动作",
+      "styles": [
+        "信息图",
+        "三维动画",
+        "地图"
+      ],
+      "tags": [
+        "三维地球",
+        "Three.js",
+        "时区",
+        "同一瞬间",
+        "双时钟",
+        "日界线",
+        "遮挡"
+      ],
+      "image": "artifacts/qa/20261229-归档/07-0687.jpg",
+      "seen": "第 183 帧给两张日历，第 270 帧用北京 18 时作参照，第 442 帧两点落在球面，第 687 帧标出日界线附近的两天。片尾回到双钟。",
+      "use": "从一个 UTC 时刻计算三个时区。把经纬度投到相机屏幕，检测视线是否穿过地球。地名随锚点，日期卡和标题在屏幕层排版。揭晓时让钟面让出日期的位置。",
+      "test": "对照 2026 年 12 月 31 日 UTC 10 时。北京 18 时，基里巴斯圣诞岛已是次年元旦零点，檀香山为当日零点。回看标题切换和球面边缘，防止标注压字或透到背面。",
+      "limit": "局部边界只作示意，换题要按目标日期及当地时区重算。该片用 Three.js 0.161.0 和 Remotion 重新实现。地球纹理来自 Solar System Scope，按 CC BY 4.0 保留署名、链接与调整说明。",
+      "refs": {
+        "球面和投影": "artifacts/runs/motion-04/source/world.ts",
+        "标签和双钟": "artifacts/runs/motion-04/source/atlas.ts",
+        "时区与底图来源": "artifacts/runs/motion-04/reference/earth/geometry.json",
+        "时区复算": "artifacts/runs/motion-04/qa/examples.json",
+        "定位实帧": "artifacts/qa/20261229-归档/07-0442.jpg",
+        "上游方法记录": "artifacts/runs/motion-04/reference/skills/readings.json"
+      }
+    }
+  ],
+  "uses": {
+    "seekable-graphics-export": {
+      "outcome": "调整",
+      "note": "地球需要 WebGL。保留逐帧定位，改在浏览器中等素材和绘制完成，检查导出后的 MP4。",
+      "proof": "artifacts/qa/20261229-归档/07-实帧.jpg"
+    },
+    "one-measure": {
+      "outcome": "沿用",
+      "note": "用同一北京时间对应两地日历，把时区差放在同一瞬间比较。",
+      "proof": "artifacts/qa/20261229-归档/07-实帧.jpg"
+    }
+  },
+  "batch": "20261228-douyin-craft-01"
+}

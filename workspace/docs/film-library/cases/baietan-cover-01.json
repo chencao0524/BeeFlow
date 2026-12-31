@@ -1,0 +1,83 @@
+{
+  "id": "baietan-cover-01",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "点睛前一瞬 · 电影封面",
+  "status": "制作复核",
+  "basis": "从修订片核对三帧，生成一款构图的三个画幅。检查原尺寸及手机缩图，保留居中裁切失败对照。未做平台投放或观众测试。",
+  "sample": "artifacts/delivery/借一点红-封面/借一点红-封面-竖版3x4.jpg",
+  "poster": "artifacts/delivery/借一点红-封面/借一点红-封面-竖版3x4.jpg",
+  "intro": "花旦的目光从绣扇上那一点朱红落向白狮合着的眼。封面只留点睛前的一瞬，白狮送花的结局留在片里。",
+  "refs": {
+    "三种画幅": "artifacts/runs/kapok-cover-01/qa/三种小图.png",
+    "画面依据与原稿": "artifacts/runs/kapok-cover-01/README.md",
+    "三种尺寸和PNG": "artifacts/delivery/借一点红-封面三种画幅.zip",
+    "交付核对": "artifacts/runs/kapok-cover-01/qa/release.json",
+    "原片": "artifacts/delivery/白鹅潭-借一点红-修订版-45秒-蜂羽映境.mp4"
+  },
+  "uses": {
+    "lead-the-eyeline": {
+      "outcome": "沿用",
+      "note": "近景同时看见花旦、扇沿和狮眼。花旦专注看朱红，视线朝画面内走。",
+      "proof": "artifacts/delivery/借一点红-封面/借一点红-封面-竖版3x4.jpg"
+    },
+    "story-in-the-missing-piece": {
+      "outcome": "调整",
+      "note": "海报只选动作发生前那一瞬。眼还合着，红还在扇沿，留给观众猜下一步。",
+      "proof": "artifacts/runs/kapok-cover-01/qa/三种小图.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "poster-reframe-type",
+      "title": "换封面比例时，给题字重新留位置",
+      "stage": "交付",
+      "styles": [
+        "电影封面",
+        "文化短片",
+        "书法题字"
+      ],
+      "tags": [
+        "封面",
+        "海报",
+        "小图",
+        "留白",
+        "题字",
+        "横版",
+        "9:16",
+        "3:4",
+        "16:9",
+        "竖屏",
+        "构图",
+        "裁切",
+        "标题"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "封面",
+        "海报",
+        "标题被裁",
+        "缩小后看不清"
+      ],
+      "image": "artifacts/runs/kapok-cover-01/qa/左裁右扩.png",
+      "seen": "左图把 3∶4 直接居中裁为 9∶16，左右笔锋被切。右图上下延展夜空和水光，片名收窄，仍能同时看见闭合的眼、绣扇和朱红。",
+      "use": "先从片中取人物、对手和接触位置。将三处关系放在同一幅画面里。横图可让题字竖排进入暗处，长图向上、下延展背景，给标题两头空出余地。",
+      "test": "先看原尺寸的眼神、手指、道具与字形，再把竖版缩到 180 像素宽，横版缩到 320 像素宽，检查四角、字的起收笔和故事物件。",
+      "limit": "字形与画中位置要逐图验证。扩图可能改动首饰和小道具，仍须对照片中角色。缩图试验没有覆盖平台的控件和裁切策略。",
+      "refs": {
+        "竖版": "artifacts/delivery/借一点红-封面/借一点红-封面-竖版3x4.jpg",
+        "横版": "artifacts/delivery/借一点红-封面/借一点红-封面-横版16x9.jpg",
+        "全屏": "artifacts/delivery/借一点红-封面/借一点红-封面-全屏9x16.jpg",
+        "主提示词": "artifacts/runs/kapok-cover-01/prompts/portrait-01.json",
+        "横版提示词": "artifacts/runs/kapok-cover-01/prompts/landscape-01.json",
+        "全屏提示词": "artifacts/runs/kapok-cover-01/prompts/full-01.json",
+        "缩图": "artifacts/runs/kapok-cover-01/qa/三种小图.png"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-25",
+  "sha256": "3e876ff80d136e5a79a8d49ab1e3565f4c85d8463409c4d15f846cdbe31fee8d"
+}

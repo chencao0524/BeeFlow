@@ -1,0 +1,210 @@
+{
+  "id": "qinghe-radio-open-01",
+  "title": "青禾电台 · 五条科普正式版",
+  "edition": "青禾 A · 双标与动态提问",
+  "status": "制作复核",
+  "basis": "用户选择青禾 A 和两枚自有标志。正式版 4651 帧、五条首句与五个收尾完成制作复核，未发布。新版观感与平台数据待验。",
+  "movie": "artifacts/delivery/青禾电台-五条科普正式版/先看五条开场-24秒.mp4",
+  "poster": "artifacts/delivery/青禾电台-五条科普正式版/01-旧日历还能用吗/封面-3x4.jpg",
+  "intro": "独立封面、首屏提问、原声和最后一镜一起核对。用同一条正片分开试看首句和静音开头，结尾看到文件停止。",
+  "refs": {
+    "五题复核": "docs/qa-青禾电台正式版.md",
+    "五题收尾原速连看": "artifacts/runs/qinghe-radio-02/output/青禾电台-五条结尾原速连看.mp4",
+    "封面、首帧与第一秒": "artifacts/runs/qinghe-radio-02/qa/封面与开场对照.jpg",
+    "逐项开场与收获": "artifacts/runs/qinghe-radio-02/qa/五条正式片-前2秒前5秒与结尾.jpg",
+    "换标与开场工程": "artifacts/runs/qinghe-radio-02/README.md",
+    "五条发布文案": "artifacts/delivery/青禾电台-五条科普正式版/五条抖音发布文案.txt",
+    "语气和片尾": "artifacts/runs/qinghe-radio-02/qa/closing.json",
+    "看片和复制": "artifacts/delivery/青禾电台-五条科普正式版/打开看片与发布.html",
+    "选型与使用范围": "artifacts/runs/qinghe-radio-02/refs/README.md",
+    "水印覆盖检查": "artifacts/runs/qinghe-radio-02/qa/kit.json"
+  },
+  "assets": {
+    "双标素材包": "brand/qinghe-radio/青禾电台-标志与双水印-v1.zip",
+    "青禾横标": "brand/qinghe-radio/v1/masters/青禾电台-横标-深底用-月白.png",
+    "视频双标": "brand/qinghe-radio/v1/蜂羽映境与青禾电台-视频-9x16.png",
+    "独立竖封双标": "brand/qinghe-radio/v1/蜂羽映境与青禾电台-封面-9x16.png",
+    "三比四封面双标": "brand/qinghe-radio/v1/蜂羽映境与青禾电台-封面-3x4.png"
+  },
+  "uses": {
+    "two-prints": {
+      "outcome": "调整",
+      "note": "沿用分层母版与明暗复查，只交付一种双标正片，左右分别表示出品与讲解。",
+      "proof": "artifacts/runs/qinghe-radio-01/qa/logo-strip.png"
+    },
+    "first-picture-in-time": {
+      "outcome": "调整",
+      "note": "保留第一处不可省略的动作。科普短片把封面疑问交给正片的动态题字，另做独立封面，无需排一段静止开场。",
+      "proof": "artifacts/runs/qinghe-radio-02/qa/封面与开场对照.jpg"
+    },
+    "return-lights": {
+      "outcome": "调整",
+      "note": "热气球照片在开场与读回时可辨，片尾以备份提醒收住。",
+      "proof": "artifacts/runs/qinghe-radio-02/qa/close-5.jpg"
+    },
+    "vertical-logo-phone-width": {
+      "outcome": "沿用",
+      "note": "保留左侧 312 像素，另看浅纸、亮车灯和暗部的轮廓。",
+      "proof": "artifacts/runs/qinghe-radio-02/qa/id-covers1920.png"
+    },
+    "bilingual-alignment": {
+      "outcome": "沿用",
+      "note": "蜂羽映境整枚透明标原样放置，英文中文的相对字面保持不变。",
+      "proof": "artifacts/runs/qinghe-radio-02/qa/first-3.png"
+    },
+    "repair-range": {
+      "outcome": "调整",
+      "note": "第一轮证明仅右上有变动，第二轮限定开头题字。每轮在编码之前比较原生帧并验参照视频流。",
+      "proof": "artifacts/runs/qinghe-radio-02/repair_decisions.jsonl"
+    },
+    "per-episode-release": {
+      "outcome": "调整",
+      "note": "由同一条目输出正式片、两种独立封面、字幕及带互动建议的发布稿。",
+      "proof": "artifacts/runs/qinghe-radio-02/qa/files.json"
+    },
+    "equal-bed-voice-audition": {
+      "outcome": "沿用",
+      "note": "用户全选五条青禾 A。保留选定文件原混音及时间戳，回读 AAC 和采样复核。",
+      "proof": "artifacts/runs/qinghe-radio-02/qa/final-3.json"
+    },
+    "preserve-original-hook": {
+      "outcome": "调整",
+      "note": "保留首句与讲解节奏，把上班耗时的疑问前移到第一帧，口播继续请人心算。",
+      "proof": "docs/scripts/C3-radio-start.md"
+    },
+    "one-measure": {
+      "outcome": "调整",
+      "note": "前 2 秒与前 5 秒看动作和线索。芯片标注提前会碰到移开的玻璃，按动作落点保留。",
+      "proof": "artifacts/runs/qinghe-radio-02/trial/闪存标注时点.jpg"
+    },
+    "presenter-question-reveal": {
+      "outcome": "沿用",
+      "note": "日历留足思考时间再出现年份，用实际末帧和青禾末音回查年份是否说全、回答是否已出现。",
+      "proof": "artifacts/runs/qinghe-radio-02/qa/close-1.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "start-question-with-motion",
+      "title": "让没见过封面的观众第一眼就知道在问什么",
+      "stage": "叙事",
+      "styles": [
+        "科普短片",
+        "信息图"
+      ],
+      "tags": [
+        "首帧",
+        "开场提问",
+        "口播",
+        "文案",
+        "分镜",
+        "留存",
+        "静音",
+        "封面"
+      ],
+      "cues": [
+        "前两秒",
+        "五秒",
+        "跳出",
+        "吸引人",
+        "评论",
+        "关注"
+      ],
+      "image": "artifacts/runs/qinghe-radio-02/qa/封面与开场对照.jpg",
+      "seen": "只换品牌时，地铁开头先见里程，篮球开头先听角色假设，封面里的生活问题在第一眼还不明显。改版后前者直接问通勤时间，后者问球为什么投不进，车和球同步运动。",
+      "use": "从最想知道答案的问题起笔。先写首句与首帧各给哪条信息。锁定原句时，让画面先问，声音立刻带人验证。独立封面另构图。分别只听、静音、合看，逐条检查前两秒反差、五秒内线索和结尾兑现，评论用观众有经历可说的细节。",
+      "test": "竖排封面、第零帧和第一秒，另看第 59、149 帧及结尾。让没看过封面的人复述问题和收获。发布后有授权才看真实留存、讨论与关注转化。",
+      "limit": "帧号按 30 fps 换算。没有自然问题就从发现或动作起步。不同题材间的表现不能证明某种开头提高了流量。",
+      "refs": {
+        "上一版": "artifacts/runs/qinghe-radio-01/qa/封面与开场对照.jpg",
+        "三档试排": "artifacts/runs/qinghe-radio-02/trial/screen-trials.jpg",
+        "真实帧复核": "artifacts/runs/qinghe-radio-02/qa/五条正式片-前2秒前5秒与结尾.jpg",
+        "原生题字": "artifacts/runs/qinghe-radio-02/source/questions.py",
+        "声音与画面分开试": "artifacts/delivery/青禾电台-五条科普正式版/打开看片与发布.html",
+        "播放测试": "artifacts/runs/qinghe-radio-02/qa/controls-desktop.json",
+        "原始口播": "docs/scripts/C3-radio-start.md"
+      }
+    },
+    {
+      "id": "dual-logo-visual-weight",
+      "title": "两端标志按字面和亮度选宽，再看最亮的一帧",
+      "stage": "交付",
+      "styles": [
+        "科普短片",
+        "信息图"
+      ],
+      "tags": [
+        "双水印",
+        "青禾电台",
+        "蜂羽映境",
+        "角标",
+        "品牌",
+        "透明标志"
+      ],
+      "cues": [
+        "水印太小",
+        "右上角",
+        "标志",
+        "logo",
+        "双标"
+      ],
+      "image": "artifacts/runs/qinghe-radio-01/qa/logo-strip.png",
+      "seen": "左侧中英标 312 像素宽，右侧四个字和图案的笔画更密。同一底色按亮度折算，左侧约 3671 个全白像素，右侧宽 268 达 5372。右侧宽 224 时约 3820，手机尺寸双标字面相近。",
+      "use": "用同一颜色、同一背景和共同的可见边距比较候选。检查亮纸、灯光和暗底，按各自透明轮廓加细边。单独输出两种封面与视频的透明图层，再从成片查两侧对比最弱的帧。",
+      "test": "先做三档大小，比较原尺寸、手机宽度和片中最亮的底。清空旧题签，检查左右识别和正中题字。",
+      "limit": "亮度积分仅辅助，不能代替视觉判断。该宽度用于本组母版和 1080 宽画面。其他品牌、分辨率、应用控件和授权另验。",
+      "refs": {
+        "手机试排": "artifacts/runs/qinghe-radio-01/trial/sizes/phones.png",
+        "测量": "artifacts/runs/qinghe-radio-01/qa/weight-test.json",
+        "可编辑路径": "artifacts/runs/qinghe-radio-02/source/radio.cpp",
+        "合成": "artifacts/runs/qinghe-radio-02/source/brand.py",
+        "成片薄弱时点": "artifacts/runs/qinghe-radio-02/qa/worse-1.png",
+        "两种封面": "artifacts/runs/qinghe-radio-02/qa/covers.json"
+      }
+    },
+    {
+      "id": "answer-through-last-frame",
+      "title": "关掉循环看最后两镜，查清故事、动作和声音是否都已结束",
+      "stage": "叙事",
+      "styles": [
+        "科普短片",
+        "信息图"
+      ],
+      "tags": [
+        "自然收尾",
+        "完整情节",
+        "片尾",
+        "末帧",
+        "尾音",
+        "结尾",
+        "分镜"
+      ],
+      "cues": [
+        "戛然而止",
+        "嘎然而止",
+        "切断",
+        "收束",
+        "完播",
+        "最后一句",
+        "情节完整"
+      ],
+      "image": "artifacts/runs/qinghe-radio-02/qa/close-5.jpg",
+      "seen": "日历先问下一年，等观众猜过再揭晓 2038。手机先把开场的照片还原，随后才提醒备份。五条末句结束后仍有约 0.68 至 1.33 秒听见音乐收住，最后一帧保留结果。",
+      "use": "写开头时就标明哪一镜回答它。把末两镜从一个新句或动作的起点原速放到文件结束，分别看无声结果和听完整尾音，再一起看。对照人声分轨和成片找截句，检查末字、乐句、动作完成和结果能读完这四处。",
+      "test": "去掉关注引导和片尾标版，关循环回看，能否复述开头、变化与结果？换一条没有旁白的片，查最后一个动作的落点和情绪是否结束。",
+      "limit": "余量来自本批 10 毫秒声音窗口。不要把它写成时长标准。只补静帧或淡出补不了缺失的因果。制作复看不能代表用户听感或真实完播率。",
+      "refs": {
+        "原速结尾": "artifacts/runs/qinghe-radio-02/output/青禾电台-五条结尾原速连看.mp4",
+        "连看取帧": "artifacts/runs/qinghe-radio-02/qa/end-reel.json",
+        "实际首尾核对": "artifacts/runs/qinghe-radio-02/qa/closing-reel-verified.json",
+        "日历收尾": "artifacts/runs/qinghe-radio-02/qa/close-1.jpg",
+        "篮球收尾": "artifacts/runs/qinghe-radio-02/qa/close-4.jpg",
+        "声画复核": "artifacts/runs/qinghe-radio-02/source/closing_check.py",
+        "人声与混音": "artifacts/runs/qinghe-radio-02/qa/closing.json"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "sha256": "226c0f91ea15d537036091dfc7c0abfa9e4c34f0d6cbccde6157cb083921c47c"
+}

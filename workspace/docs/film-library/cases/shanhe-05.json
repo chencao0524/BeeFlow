@@ -1,0 +1,629 @@
+{
+  "id": "shanhe-05",
+  "batch": "20261222-douyin-crab-01",
+  "title": "共织山河",
+  "edition": "第五剪 · 45 秒",
+  "date": "2026-12-24",
+  "status": "用户认可",
+  "basis": "用户认可第五剪的整片效果。制作记录包含 14 镜造型、14 段动作和 13 处接片的复核。",
+  "movie": "artifacts/delivery/共织山河-第五剪-无水印-45秒.mp4",
+  "sha256": "861a803b812f668578a17c4df1a89a30cd336daa94662b4af2848a7474d2a4fa",
+  "poster": "artifacts/runs/river-film-05/output/shanhe-05/review/shuttle.png",
+  "intro": "一只小蟹把金线牵过山河。等它在织机上横走，才看清那些路、桥和灯火，原来都在同一幅绣里。",
+  "refs": {
+    "逐镜看样": "artifacts/runs/river-film-05/output/shanhe-05/review/index.html",
+    "第五剪复盘": "docs/共织山河-第五剪复盘.md",
+    "分镜与节拍": "artifacts/runs/river-shoot-05/board.md",
+    "分镜原稿": "docs/film/river-cut5.json",
+    "实际用片": "artifacts/runs/river-film-05/output/shanhe-05/validation/用片清单.md",
+    "质检记录": "docs/qa.md",
+    "原小号水印版": "artifacts/delivery/共织山河-第五剪-蜂羽映境水印-45秒.mp4",
+    "水印对齐版 · 制作复核": "artifacts/delivery/共织山河-第五剪-蜂羽映境水印-对齐版-45秒.mp4"
+  },
+  "uses": {
+    "dew-join": {
+      "outcome": "沿用",
+      "note": "保留过渡版第 105–218 帧，在长片中作为连续的 114 帧使用，优先匹配前后的新镜头。",
+      "proof": "artifacts/runs/river-film-05/output/shanhe-05/validation/用片清单.md"
+    },
+    "silk-glint": {
+      "outcome": "调整",
+      "note": "已经绣好的蟹只动光和露珠。正在织造时另做八足横走，沿针路逐步露出青绿山水，织完再停一拍。",
+      "proof": "docs/共织山河-第五剪复盘.md"
+    }
+  },
+  "cards": [
+    {
+      "id": "thread-story",
+      "title": "让主角的本领改变风景",
+      "stage": "叙事",
+      "styles": [
+        "国风叙事"
+      ],
+      "tags": [
+        "文化",
+        "非遗",
+        "山河",
+        "丝路",
+        "长城",
+        "丝绸之路",
+        "串场",
+        "主线",
+        "主题",
+        "牵引",
+        "织出",
+        "铺路",
+        "织成"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/dunes.png",
+      "seen": "螯能夹线，横走像梭。螯边开出来的绸路让骆驼落脚，绸边再顺着雪岭长出城垛。观众先看到它有用，最后才看到整幅山河。",
+      "use": "从角色擅长的动作倒推场景。每镜写下谁动了、在环境里留下什么、下一位用它做了什么。重复出现的物件要有新的用途。",
+      "test": "先连两镜，把旁白和标题遮掉。若调换顺序也说得通，补上一个只有前一镜才能造成的结果。",
+      "limit": "下一部可以是燕子衔泥、修巢、雏鸟避雨。沿用动作的因果，金线、长城和横走留给小蟹。",
+      "refs": {
+        "沙漠实帧": "artifacts/runs/river-film-05/output/shanhe-05/review/dunes-six.jpg",
+        "绸带入雪": "artifacts/runs/river-shoot-05/qa/shanhe-05/join-04.png",
+        "花路合成": "artifacts/runs/river-film-02/passes/tang-r1/config.json",
+        "镜头设计": "docs/scripts/共织山河-第二剪.md"
+      },
+      "cues": [
+        "丝路",
+        "驼队",
+        "城垛",
+        "长城",
+        "沙丘",
+        "织出",
+        "绸路",
+        "串起",
+        "丝绸之路",
+        "非遗"
+      ]
+    },
+    {
+      "id": "hold-through-turn",
+      "title": "翻身时，绳子还在手里",
+      "stage": "动作",
+      "styles": [
+        "皮影",
+        "手部特写"
+      ],
+      "tags": [
+        "手指",
+        "手部",
+        "牵线",
+        "绳子",
+        "脱手",
+        "穿帮",
+        "指尖",
+        "抓握",
+        "牵住",
+        "提线",
+        "捏住",
+        "红绳",
+        "持物",
+        "拉线",
+        "握线",
+        "翻身",
+        "断线",
+        "26秒",
+        "风筝",
+        "缰绳",
+        "手和道具"
+      ],
+      "media": [
+        "shadow"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/validation/at26.png",
+      "seen": "第四剪只查到第 616 帧，下一帧开始松手，26 秒整已脱开。第五剪第 624 帧从螯上铜扣能一直看到指腹，拇指下还露出短缨。手和线一起入墨。",
+      "use": "把动作写到抓握结束。让指腹挡住一小段线，在另一侧留可摆的线尾。合指后由腕部带动，转身时调整弧垂，让另一只螯能从线前经过。",
+      "test": "原速看整段，再从每份交付文件取指定帧和前后连续帧。找合指、受力、转身和退场四处，确认指缝有线、线尾跟手、遮挡后接得上。",
+      "limit": "本片用 22 次子采样查接触，手指和线端坐标相等仍可能看不清。换成绳结、风筝或缰绳，要重算松紧、可见宽度和遮挡次序。",
+      "refs": {
+        "26 秒前后对照": "artifacts/runs/river-film-05/output/shanhe-05/validation/26s.png",
+        "半速左右对比": "artifacts/runs/river-film-05/output/shanhe-05/validation/comparison.mp4",
+        "正常速度": "artifacts/runs/river-film-05/tests/moment/normal.mp4",
+        "手部原提示词": "artifacts/runs/river-film-01/prompts/shadow-solo.txt",
+        "手部动作": "artifacts/runs/river-film-05/source/fingers.hpp",
+        "绳子与短缨": "artifacts/runs/river-film-05/source/tie.hpp",
+        "接触测量": "artifacts/runs/river-film-05/output/shanhe-05/validation/gesture.json",
+        "淡出处理": "artifacts/runs/river-film-05/source/inkveil.cpp"
+      },
+      "cues": [
+        "皮影",
+        "指尖",
+        "指腹",
+        "拇指",
+        "牵线",
+        "手持",
+        "手握",
+        "夹线",
+        "用手拉",
+        "抓握",
+        "提线",
+        "手捏",
+        "捏住",
+        "拈住",
+        "红绳",
+        "风筝线",
+        "缰绳"
+      ]
+    },
+    {
+      "id": "loom-steps",
+      "title": "让脚带着身体走过织机",
+      "stage": "动作",
+      "styles": [
+        "织绣",
+        "角色表演"
+      ],
+      "tags": [
+        "八足",
+        "步态",
+        "滑步",
+        "滑行",
+        "横走",
+        "横移",
+        "换向",
+        "走路",
+        "小跑",
+        "行走",
+        "梭子",
+        "来回",
+        "织机",
+        "支撑",
+        "迈步",
+        "足尖"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/shuttle.png",
+      "seen": "小蟹去程踩住经线，回程更换领步侧。第 809–815 帧先减小步幅、转眼、交线，接稳才换向，快速段仍有四到五只脚支撑。",
+      "use": "把一步拆成落脚、承重、送身、离地。脚在承重时相对地面稳定，其他脚错开抬起。把换向当成一次单独的表演，先交接再加速。",
+      "test": "只试起步、连续两步、掉头。原速看轮廓是不是在飘，半速盯一只支撑脚和地面同一点，再核对换向哪一端受力。",
+      "limit": "支点数量只适用于这只八足蟹。两足、四足和机械结构分别设计步态，避免直接把去程倒放。",
+      "refs": {
+        "去程": "artifacts/runs/river-film-03/output/shanhe-03/validation/playback/high-speed.png",
+        "换向": "artifacts/runs/river-film-03/output/shanhe-03/validation/playback/pivot.png",
+        "回程": "artifacts/runs/river-film-03/output/shanhe-03/validation/playback/return-steps.png",
+        "支点数据": "artifacts/runs/river-film-03/output/shanhe-03/validation/gait.json",
+        "步态程序": "artifacts/runs/river-film-03/source/step.hpp",
+        "沿用范围": "artifacts/runs/river-film-05/output/shanhe-05/validation/用片清单.md"
+      },
+      "cues": [
+        "八足",
+        "八条腿",
+        "步态",
+        "滑步",
+        "迈步",
+        "走路",
+        "横走",
+        "横行",
+        "交替落脚",
+        "换向",
+        "来回穿梭"
+      ]
+    },
+    {
+      "id": "line-source",
+      "title": "一根线承重，另一根线牵引",
+      "stage": "动作",
+      "styles": [
+        "国风叙事",
+        "道具受力"
+      ],
+      "tags": [
+        "螯尖",
+        "线头",
+        "无来源",
+        "牵引线",
+        "支索",
+        "后脚",
+        "受力",
+        "悬空",
+        "出线",
+        "金线",
+        "引线"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/gorge.png",
+      "seen": "退潮时能看到线头缠在前螯。到了峡谷，脚下承重的支索近直，螯下的金线有弧垂。瀑布顺水流分丝，观众能跟到绸边，原先含义不清的线团消失。",
+      "use": "把谁在拉、拉着什么、另一端固定在哪里分别画清。两根线并存时用粗细、弧垂和支点区分作用。线成为新物件时，先让它参与结构。",
+      "test": "从起点到变形前取三帧，沿线倒着找回发力处。遮住背景，确认能分清哪条在承重、哪条在被牵动。",
+      "limit": "只有一条绳时无需凭空加第二条。软带、硬杆和水流各有自己的支撑方式，按真实材料重新判断。",
+      "refs": {
+        "出线": "artifacts/runs/river-film-05/output/shanhe-05/review/tide-six.jpg",
+        "支索与牵引": "artifacts/runs/river-film-05/output/shanhe-05/review/gorge-six.jpg",
+        "顺水分丝": "artifacts/runs/river-film-05/output/shanhe-05/review/falls-six.jpg",
+        "前螯定位": "artifacts/runs/river-film-02/passes/clamp-d/config.json",
+        "悬索设置": "artifacts/runs/river-film-02/passes/carry-c/config.json"
+      },
+      "cues": [
+        "前螯夹",
+        "粗索",
+        "斜拉",
+        "支索",
+        "出线",
+        "牵引线",
+        "拉紧",
+        "绷直",
+        "悬索",
+        "螯尖",
+        "丝索"
+      ]
+    },
+    {
+      "id": "bridge-before-step",
+      "title": "先让桥承重，再让人迈步",
+      "stage": "叙事",
+      "styles": [
+        "水墨",
+        "国风叙事"
+      ],
+      "tags": [
+        "桥面",
+        "拱桥",
+        "桥梁",
+        "造桥",
+        "铺桥",
+        "人走",
+        "路面",
+        "绘制",
+        "生长",
+        "落脚",
+        "扁担",
+        "承重",
+        "生成过程"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/bridge.png",
+      "seen": "空河先露出来，前螯一抬，桥拱、木梁、桥板逐次连上。行人才踩上去，栏杆的一缕丝又成了扁担，筐随步伐摆动。",
+      "use": "留出变化前的空处，按结构需要的顺序画出结果。新物件一成形，就给下一位角色一个会触到它的动作。",
+      "test": "截变化前、合拢、第一次承重三帧。看脚底能否踩到已经成形的桥面，担子是否稍后才回应。",
+      "limit": "不必每个物件都长成下一件。对源头有误解时，先简化线的去向，保留最直接的一次使用。",
+      "refs": {
+        "六帧动作": "artifacts/runs/river-film-05/output/shanhe-05/review/bridge-six.jpg",
+        "桥的起笔": "artifacts/runs/river-film-02/passes/carp-g/config.json",
+        "扁担": "artifacts/runs/river-film-02/passes/pole-r1/config.json",
+        "接窗台": "artifacts/runs/river-shoot-05/qa/shanhe-05/join-06.png"
+      },
+      "cues": [
+        "桥面",
+        "造桥",
+        "铺桥",
+        "架桥",
+        "桥拱",
+        "桥板",
+        "扁担",
+        "挑担人",
+        "铺路"
+      ]
+    },
+    {
+      "id": "paper-touch",
+      "title": "从碰到玻璃的那只螯开始变",
+      "stage": "造型",
+      "styles": [
+        "剪纸",
+        "国风叙事"
+      ],
+      "tags": [
+        "剪纸",
+        "窗花",
+        "红纸",
+        "镂空",
+        "触窗",
+        "纸雕",
+        "贴窗",
+        "变身"
+      ],
+      "media": [
+        "papercut"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/paper.png",
+      "seen": "前螯先触窗，钳尖变红，后足最后才收进剪纸。红纸里还找得到同一座桥和一双鱼，老人按住纸边。",
+      "use": "在变身前后各画一个能独立成立的造型，保留两个识别点。让材质从接触处沿轮廓展开，最后一只脚收进去才交给下一双手。",
+      "test": "并排看接触前、中、后和背光透过的成品。缩小时能认出主角，放大时纸筋连通、镂空透光，边缘不长出第二套轮廓。",
+      "limit": "平面窗花要能整张拿起。多层纸雕换成分层支撑和真实厚度，剪纸的平薄不能直接套过去。",
+      "refs": {
+        "接触过程": "artifacts/runs/river-film-05/output/shanhe-05/review/paper-six.jpg",
+        "窗花造型": "artifacts/runs/river-film-02/source/papercraft.cpp",
+        "纸筋和开孔": "artifacts/runs/river-film-02/passes/window-g/config.json",
+        "双鱼接灯": "artifacts/runs/river-shoot-05/qa/shanhe-05/join-07.png"
+      },
+      "cues": [
+        "剪纸",
+        "红纸",
+        "纸筋",
+        "按住窗花",
+        "贴窗",
+        "纸雕",
+        "镂空"
+      ]
+    },
+    {
+      "id": "prop-response",
+      "title": "让两盏灯先相遇",
+      "stage": "动作",
+      "styles": [
+        "生活近景",
+        "花灯"
+      ],
+      "tags": [
+        "情侣",
+        "双人",
+        "对视",
+        "鱼灯",
+        "灯笼",
+        "提灯",
+        "眼神",
+        "回应",
+        "演员",
+        "人物互动",
+        "生活感"
+      ],
+      "media": [
+        "lantern"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/fish.png",
+      "seen": "红白鱼灯先凑近，人物随后才抬眼。两根手柄仍各自连着一只手，灯穗稍晚停下。片尾同一对颜色又回到桥头。",
+      "use": "给两人一个共同关注的物件。先排手和物的距离，再让目光、笑意和余摆依次回应。留一个片尾可以认出的细节。",
+      "test": "静音缩到手机宽，看得出谁先动、谁接住。回到原尺寸检查手柄、手指和挂件有没有分家。",
+      "limit": "异步来自角色反应。合力抬重物时先保证两人同时承重，别为了自然把受力点错开。",
+      "refs": {
+        "人物节拍": "artifacts/runs/river-film-05/output/shanhe-05/review/fish-six.jpg",
+        "灯穗修复": "artifacts/runs/river-film-01/CONTACT.md",
+        "鱼灯回到桥上": "artifacts/runs/river-film-05/output/shanhe-05/review/town.png"
+      },
+      "cues": [
+        "两人目光",
+        "人物对视",
+        "目光相遇",
+        "情侣",
+        "灯穗",
+        "挂件",
+        "眼神",
+        "抬眼"
+      ]
+    },
+    {
+      "id": "same-shape-cut",
+      "title": "换了材料，视线还有落点",
+      "stage": "转场",
+      "styles": [
+        "国风叙事",
+        "跨材质"
+      ],
+      "tags": [
+        "接片",
+        "衔接",
+        "变形",
+        "过渡",
+        "遮挡",
+        "跳切",
+        "双影",
+        "重影",
+        "换景",
+        "转场",
+        "门洞",
+        "白鱼灯",
+        "漫过",
+        "焦点"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/wall.png",
+      "seen": "沙尘里的绸边沿着山脊变成城垛，镜头穿过同一座门楼，先从洞里看到船。后来白鱼灯贴近镜头，暖白灯面接成了皮影幕。",
+      "use": "先找两镜都能认出的形状、方向或光。差异小时沿动作切，差异大时让有来处的前景遮一下，提前露出下一镜的一处信息。",
+      "test": "把切点前后各取约四分之一秒，补到整次遮挡结束。静音看一遍，再半速找双轮廓、失焦后跳位和无来处的白闪。",
+      "limit": "亮度变化只能帮忙定位。第 131 帧水雾有意提亮，复看仍能追到亮点，保留。硬切节奏明确时无需强做遮挡。",
+      "refs": {
+        "穿门见船": "artifacts/runs/river-shoot-05/qa/shanhe-05/join-05.png",
+        "灯面入幕": "artifacts/runs/river-shoot-05/qa/shanhe-05/join-08.png",
+        "水雾": "artifacts/runs/river-shoot-05/qa/shanhe-05/join-02.png",
+        "13 处接片": "artifacts/runs/river-shoot-05/qa/shanhe-05/README.md"
+      },
+      "cues": [
+        "遮挡",
+        "遮住",
+        "掠过",
+        "穿过",
+        "推近",
+        "门洞",
+        "门楼",
+        "展开",
+        "同一",
+        "灯面",
+        "灯罩",
+        "光斑",
+        "过渡",
+        "切换",
+        "接起",
+        "焦点",
+        "前景",
+        "对准"
+      ]
+    },
+    {
+      "id": "embroidered-landscape",
+      "title": "一幅山水怎样看出针脚",
+      "stage": "造型",
+      "styles": [
+        "织绣",
+        "刺绣"
+      ],
+      "tags": [
+        "刺绣",
+        "绣线",
+        "山水",
+        "青绿",
+        "针脚",
+        "织锦",
+        "经纬",
+        "金边",
+        "千里江山图",
+        "丝光",
+        "山河图"
+      ],
+      "media": [
+        "brocade"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/town.png",
+      "seen": "去程织出红帆和小桥，回程铺开石青、石绿，金边依着山脊走。第 864 帧起能看清完整绣幅，拱券的针路沿弧线弯。",
+      "use": "先画出远看成立的明暗和层次，再按山脊、水面、屋瓦分区排针。让线色有疏密和方向，只让少量迎光纤维亮起来。完成后留一拍全景。",
+      "test": "同一幅图对照手机宽的全景和 1∶1 的山脊、拱券。把光移一点，亮边应换位置，山和桥仍在原处。",
+      "limit": "这段是织机上的动态织造。已完成的平绣保持图案固定。换花样时重新定针向、密度和反光范围。",
+      "refs": {
+        "展绣连帧": "artifacts/runs/river-film-03/output/shanhe-03/validation/playback/embroidery.png",
+        "针向": "artifacts/runs/river-film-03/source/needle.hpp",
+        "织物参数": "artifacts/runs/river-film-03/passes/thread-g/config.json",
+        "桥面原尺寸": "artifacts/runs/river-film-05/output/shanhe-05/validation/materials/town.png",
+        "分镜与帧号": "docs/scripts/共织山河-第三剪.md"
+      },
+      "cues": [
+        "刺绣",
+        "织造",
+        "梭子",
+        "绣线",
+        "针脚",
+        "绣面",
+        "织锦",
+        "织机"
+      ]
+    },
+    {
+      "id": "return-lights",
+      "title": "让片尾找得回前面的人",
+      "stage": "叙事",
+      "styles": [
+        "国风叙事",
+        "夜景"
+      ],
+      "tags": [
+        "首尾呼应",
+        "点题",
+        "落款",
+        "片尾",
+        "结尾",
+        "收尾",
+        "题字",
+        "灯火",
+        "万家灯火",
+        "夜景"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/lights.png",
+      "seen": "从整幅绣品沿河推向桥，之前的红白鱼灯率先亮起，再化为真实夜河。最后 48 帧屋檐和文字稳定，河面还有灯影在动。",
+      "use": "开头或中段埋下一个可辨认的细节。结尾先让它出现，再给观众看它在更大场景里的位置。把动态留在不会夺走阅读注意力的地方。",
+      "test": "先遮住片名，看得到前面的角色或物件吗？再放回题字，按原速默读，确认形状稳定、时长够读。",
+      "limit": "这部片用两秒和无句号的题字。下部片按文字量、语种和收尾情绪决定停留时间与标点。",
+      "refs": {
+        "从绣桥到夜河": "artifacts/runs/river-shoot-05/qa/shanhe-05/join-13.png",
+        "落款与灯影": "artifacts/runs/river-film-05/output/shanhe-05/validation/end.json",
+        "片尾连帧": "artifacts/runs/river-film-03/output/shanhe-03/validation/playback/closing.png",
+        "片尾设计": "docs/scripts/共织山河-第三剪.md"
+      },
+      "cues": [
+        "万家灯火",
+        "题字",
+        "落款",
+        "片尾",
+        "首尾呼应",
+        "夜景",
+        "收尾"
+      ]
+    },
+    {
+      "id": "repair-range",
+      "title": "只修出错的那段动作",
+      "stage": "交付",
+      "styles": [
+        "通用"
+      ],
+      "tags": [
+        "验收",
+        "返工",
+        "只改",
+        "局部修改",
+        "保留原片",
+        "原画",
+        "核对",
+        "指定秒数",
+        "质检",
+        "修复",
+        "漏检"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/signature/frame-0640.png",
+      "seen": "第四剪 26 秒松手。第五剪保持原来的手部底片，重做握线和纸雾。对照两版编码前的原画，只有第 613–646 帧改变，另 1046 帧保留。原曲和 114 帧水墨、苏绣原画保持。",
+      "use": "先从交付文件定位最后正常、首次异常和恢复三处。分清问题来自造型、动作、接片还是编码。锁住满意部分，从影响最小的一层修改，另存新版本。",
+      "test": "从每个最终文件按帧号回读用户指出的时刻，向前后延至动作结束，核对接点和未改段。需要保持的音轨检查采样与起点。",
+      "limit": "这里的 34 帧是本次修复范围。重新编码会改变像素，原画一致与压缩后逐像素一致应分别报告。",
+      "refs": {
+        "改动范围": "artifacts/runs/river-film-05/output/shanhe-05/validation/provenance.json",
+        "最终文件回读": "artifacts/runs/river-film-05/output/shanhe-05/validation/delivery-frames.json",
+        "新旧对照": "artifacts/runs/river-film-05/output/shanhe-05/validation/26s.png",
+        "验证脚本": "artifacts/runs/river-film-05/source/delivery_frames.py",
+        "时间轴": "artifacts/runs/river-film-05/output/shanhe-05/frames.csv"
+      }
+    },
+    {
+      "id": "two-prints",
+      "title": "一个母版交付有标和无标两版",
+      "stage": "交付",
+      "styles": [
+        "品牌角标"
+      ],
+      "tags": [
+        "水印",
+        "角标",
+        "标志",
+        "logo",
+        "双语标",
+        "署名",
+        "蜂羽映境",
+        "双版本",
+        "无水印"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/signature/frame-0229.png",
+      "seen": "两版从同一份无损原画输出。1024 × 576 画面中，蜂羽映境标志放在左上角 (16, 12)，占 121 × 21 像素，主色不透明度 66%。按场景平滑切换深浅色。",
+      "use": "先检查无标版，再在同一原画上叠加独立标层。用亮纸面、深色树木、细密图案和字幕检查负形与对比，声音和时间轴保持一致。",
+      "test": "并排比较最亮、最暗和转场几帧。确认标志持续、无忽明忽暗、主体和字幕不被压住。核对无标版无残留。",
+      "limit": "这个角标由用户提供的截取图整理。品牌、位置、比例和透明度按新片重新确认，竖屏还要避开平台界面。",
+      "refs": {
+        "六个明暗场景": "artifacts/runs/river-film-05/output/shanhe-05/signature/six.png",
+        "标志来源": "artifacts/runs/river-film-04/brand/README.md",
+        "颜色切换": "artifacts/runs/river-film-05/source/imprint.py",
+        "逐帧验证": "artifacts/runs/river-film-05/output/shanhe-05/signature/quality.json"
+      }
+    },
+    {
+      "id": "score-lock",
+      "title": "换画面时守住音乐的落点",
+      "stage": "声音",
+      "styles": [
+        "纯器乐"
+      ],
+      "tags": [
+        "纯音乐",
+        "器乐",
+        "配乐",
+        "音轨",
+        "同步",
+        "漂移",
+        "音画节奏",
+        "乐句"
+      ],
+      "image": "artifacts/runs/river-film-05/output/shanhe-05/review/gorge.png",
+      "seen": "第五剪没有新增声音。原器乐《一梭》延续前版，左右声道各查 58 个位置，最大采样偏移为零，片尾留水光收束。",
+      "use": "在分镜中写清动作重拍和留白，修画时把已认可的声轨保持在原位置。按导出的成片核对开头、中段、末尾的对齐。",
+      "test": "画面单改时先核对音频起点、时长和解码样本，再看片中动作是否仍落在原来的节拍上。",
+      "limit": "仅适用于有权使用且要求保留的原声。换片重新确认声音需求和使用范围。样本相同无法证明音乐适合新故事。",
+      "refs": {
+        "节拍": "artifacts/runs/river-shoot-05/board.md",
+        "采样复核": "artifacts/runs/river-film-05/output/shanhe-05/validation/score-drift.json",
+        "核对程序": "artifacts/runs/river-film-05/source/music_alignment.py"
+      },
+      "cues": [
+        "纯器乐",
+        "纯音乐",
+        "保留原声",
+        "原曲",
+        "保留配乐",
+        "原音轨",
+        "保留原音轨"
+      ]
+    }
+  ]
+}

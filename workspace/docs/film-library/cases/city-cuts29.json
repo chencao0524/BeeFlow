@@ -1,0 +1,25 @@
+{
+  "id": "city-cuts29",
+  "title": "我的淡妆计划 · 都市版03",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "整片解码、音轨探测与抽帧，非发布数据。",
+  "movie": "artifacts/delivery/01-我的淡妆计划-都市版03/我的淡妆计划.mp4",
+  "intro": "从元旦淡妆到年会酒红，动作近景交替，借电梯口红、枫叶、拿铁把月份放回生活，随新鼓点切换。",
+  "poster": "artifacts/qa/final29-01/grid.jpg",
+  "refs": {
+    "探测": "artifacts/qa/final29-01/probe.json",
+    "复核": "docs/12月29日-复核01.md"
+  },
+  "uses": {
+    "glam-speech-action": {
+      "outcome": "调整",
+      "note": "从元旦淡妆到年会酒红，动作近景交替，借电梯口红、枫叶、拿铁把月份放回生活，随新鼓点切换。",
+      "proof": "artifacts/qa/final29-01/grid.jpg"
+    }
+  },
+  "batch": "20261228-douyin-glam-01",
+  "cards": [],
+  "sha256": "27be5032dac78737a4801504d6a76d1abad2df0dbcfbeeda9365e135a696a2ff"
+}

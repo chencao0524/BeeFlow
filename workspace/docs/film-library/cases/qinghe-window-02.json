@@ -1,0 +1,106 @@
+{
+  "id": "qinghe-window-02",
+  "title": "青禾科技小窗的剪辑与口型复盘",
+  "edition": "前沿科技小窗版 · 保留剪辑，重拍人物",
+  "date": "2026-12-27",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/青禾电台-前沿科技口播-小窗新版/01-情书和一个字/青禾电台-01-情书和一个字.mp4",
+  "basis": "用户复看五条，明确肯定剪辑风格，指出每条口型都有问题且全组颜色太像。按出镜镜头复查 35 段，并与用户指定的旧片后半段的原始表演对照。没有平台流量或新增人评样本。",
+  "intro": "AI 只回一个字，怎么比写整封情书还费词元？保留漫画对话和猜一猜，单独收录打分与口型观感冲突的反例。",
+  "refs": {
+    "样本研究": "docs/eva-adaptation.md",
+    "成片回读": "artifacts/runs/studio-02/qa/release.json",
+    "口型追溯": "docs/口型回溯.md",
+    "用户复看记录": "handoff.md"
+  },
+  "cards": [
+    {
+      "id": "judge-the-whole-performance",
+      "title": "对得上时间，为什么看起来仍像嘴在单独动",
+      "stage": "动作",
+      "styles": [
+        "虚拟主播",
+        "科普短视频"
+      ],
+      "tags": [
+        "数字人",
+        "口型",
+        "脱节",
+        "下巴",
+        "下颌",
+        "SyncNet",
+        "音画同步",
+        "不自然",
+        "青禾",
+        "说话"
+      ],
+      "image": "artifacts/runs/studio-02/qa/jaw/cross.jpg",
+      "seen": "前一版在旧表演上换了嘴，改版又补下巴。35 段成片小窗的最佳整体偏移均在一帧内，用户仍指出五条口型生硬。换台词后，嘴唇、咬肌、眉眼和呼吸缺少同一次表演的联系。",
+      "use": "把声音、整张脸和当前台词作为一个镜头来检查。先找用户认可的完整讲解，追到它的原录音、生成方法和出镜剪点。新台词若与旧底片不符，就用新句子的原声生成整段表演。眉眼和下颌仍在表演另一句时，停止局部修嘴。",
+      "test": "锁住人声，查看闭口、送气、停顿和末字。逐镜对照未裁原画、实际出镜窗和含配乐的成片。正常速度看表情节奏，半速确认下颌和牙齿，分句检测只定位问题。",
+      "limit": "相关系数、偏移、分句评分和脸框命中率都不能判断真人感。这是一次用户反馈和工程复盘，未测量单个问题的因果权重。",
+      "refs": {
+        "原速和半速对照": "artifacts/runs/studio-02/qa/jaw/同一句旧口播-两种下颌处理.mp4",
+        "动作记录": "artifacts/runs/studio-02/qa/jaw/h1-1-metrics.json",
+        "旧片来源": "artifacts/runs/portrait-04/qa/control/reference.json",
+        "旧片后半段连续近景": "artifacts/runs/portrait-04/qa/check/control/deskK.jpg",
+        "分句回读": "artifacts/runs/portrait-04/qa/check/control/deskK.json"
+      }
+    },
+    {
+      "id": "frame-the-question",
+      "title": "让提问的人和回答问题的物件轮流占画面",
+      "stage": "造型",
+      "styles": [
+        "信息图",
+        "科普短视频",
+        "虚拟主播"
+      ],
+      "tags": [
+        "小窗",
+        "漫画",
+        "剪辑",
+        "青禾",
+        "配色",
+        "封面",
+        "词元",
+        "上官伊娃"
+      ],
+      "image": "artifacts/runs/studio-02/qa/verified/master1/first-1.jpg",
+      "seen": "第一帧把一个字和一封信放在青禾旁边，观众先看到悬念，再进入群聊逐条计数。用户肯定五条的剪辑风格，但连续观看时难用色调区分。",
+      "use": "问句给表情，计数或实验把正中让给演示。沿用一套文字层级、双标和抢答停顿。开场、过程和收尾一起按选题选色，封面和出镜用同一造型。",
+      "test": "先排五张首帧，缩到手机宽看问题和实物，再并排各期的中段，检查能否认出是哪一条。把倒计时、数字揭晓和变色对到语句。",
+      "limit": "肯定的范围仅限剪辑风格。换色与造型仍要看新片。角色、音乐和参考片画面不随方法复用。",
+      "refs": {
+        "情书小窗分镜": "artifacts/runs/studio-02/qa/verified/master1/all-1.jpg",
+        "原始样本与限制": "docs/eva-adaptation.md",
+        "重拍配色预演": "artifacts/runs/portrait-04/qa/五片色彩分镜.jpg"
+      }
+    }
+  ],
+  "uses": {
+    "keep-voice-change-shot": {
+      "outcome": "调整",
+      "note": "保留青禾整段声音。原先通过挑选自动分较好的另一个表演仍被用户指出不自然，改查口型、下颌和整张脸。",
+      "proof": "docs/口型回溯.md"
+    },
+    "qh-presenter-pose": {
+      "outcome": "不适用",
+      "note": "不同台词的现成动作不能直接套给这一段新口播，单换嘴或单修下巴均未得到用户认可。",
+      "proof": "artifacts/runs/studio-02/qa/jaw/同一句旧口播-两种下颌处理.mp4"
+    },
+    "check-the-missing-beat": {
+      "outcome": "沿用",
+      "note": "改小窗仍要实际检查静音、亮灯和空出的拍点。",
+      "proof": "artifacts/runs/studio-02/qa/verified/master1/check3.json"
+    },
+    "start-question-with-motion": {
+      "outcome": "沿用",
+      "note": "首屏一字回复与女主播并列，口播放进反常识问题。",
+      "proof": "artifacts/runs/studio-02/qa/verified/master1/first-1.jpg"
+    }
+  },
+  "batch": "20261227-qinghe-tech-01",
+  "sha256": "203df4e43a9f13238953dd0c10e32ffe545b30dbf08df9feb7e4b55e650c68a7",
+  "poster": "artifacts/runs/studio-02/qa/jaw/cross.jpg"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "beeflow.method-profile.v1",
+  "profile_id": "qinghe-hosted-infographic-v1",
+  "status": "ready",
+  "purpose": "青禾短视频，信息图为主，用户明确要求数字人辅助出镜",
+  "method_ids": [
+    "gpu-video-v1",
+    "qinghe-digital-human-v1"
+  ],
+  "visual_route": "hyperframes-first",
+  "host": {
+    "enabled": true,
+    "mode": "audio-driven-full-performance",
+    "voice_id": "qinghe-a"
+  },
+  "timeline": "narration-first",
+  "qa_profile": "short-film-with-digital-human-v1",
+  "runtime_binding": {
+    "required": true,
+    "decision_artifact": "docs/videos/<video>/agent_decision.json",
+    "required_status": "approved",
+    "required_runtime_bound": true,
+    "manifest_fields": [
+      "agent_decision_sha256",
+      "method_runtime_bound"
+    ]
+  }
+}

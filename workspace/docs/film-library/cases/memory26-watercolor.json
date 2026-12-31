@@ -1,0 +1,102 @@
+{
+  "id": "memory26-watercolor",
+  "title": "年度画卷 · 让一家人走过同一段秋冬",
+  "edition": "04 · 接听近景三版",
+  "date": "2026-12-29",
+  "status": "制作复核",
+  "basis": "用户看过前版后评价“这种画的风格挺好的”。仅对水彩绘本风格的反馈。三版 1224 帧、全轨回听与原速检查，未取得整片评价或发布数据。",
+  "movie": "artifacts/delivery/04-年度画卷/年度画卷.mp4",
+  "poster": "artifacts/runs/take01/qa/paper-film.jpg",
+  "intro": "用年夜饭、花田、秋天同行和初雪电话串起家人的挂念。画纸纹理、金色灯光与蓝雪巷相接。",
+  "refs": {
+    "逐项审片": "docs/04-逐项审片.md",
+    "制作画面": "artifacts/delivery/画卷制作对照.html",
+    "实帧": "artifacts/qa/mem04v3/index.html",
+    "切镜对照": "artifacts/runs/take01/qa/phone-v3.mp4"
+  },
+  "library_ids": [
+    "balloon-count-before-lift",
+    "single-drop-transfer",
+    "voice-qinghe-a",
+    "mark-qinghe-radio-light",
+    "post-ffmpeg",
+    "frame-media-review",
+    "memo26-paper",
+    "memo26-p05",
+    "memo26-p06",
+    "memo26-move-p11",
+    "memo26-p08"
+  ],
+  "uses": {
+    "single-drop-transfer": {
+      "outcome": "调整",
+      "note": "纸上显示的列车直接取运动段的起始帧，火车开走时纸面不残留另一辆。",
+      "proof": "artifacts/runs/take01/qa/paper-film.jpg"
+    },
+    "balloon-count-before-lift": {
+      "outcome": "调整",
+      "note": "先给同一段路的秋冬全景，再把三级台阶放大，观众看清之后才切听完的脸。",
+      "proof": "artifacts/runs/take01/qa/pclose15.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "painted-seasons-return",
+      "title": "用同一处路灯和台阶，把两季画成一家人的故事",
+      "stage": "叙事",
+      "styles": [
+        "水彩绘本",
+        "家庭故事"
+      ],
+      "tags": [
+        "水彩",
+        "纸纹",
+        "年度记忆",
+        "家庭",
+        "成长",
+        "暖光",
+        "季节",
+        "LTX",
+        "青禾"
+      ],
+      "image": "artifacts/runs/take01/qa/paper-film.jpg",
+      "seen": "秋天的金叶下三人走过台阶。初雪时女儿独自回来，路灯、栏杆和三级台阶认得出，观众才知道为什么母亲记得路滑。用户喜欢这一套画风。",
+      "use": "家庭、成长和年度回忆题材优先参考。先选一处以后会再见的地方，保留灯、台阶、衣服和头发等识别线索。以细纸纹、窗内暖灯、花田和蓝紫雪夜组织四季。让人物做一件事，动作用本地图生视频，细雪、烟火和落印分层合成。",
+      "test": "静音看两次经过能否认出同一段路，再听一句话能否把前后连起来。手机上查浅纸和夜景的双标、字幕和最后一年四个数字，分开看动作原片和合成。",
+      "limit": "喜欢画风不等同于认可某个角色、声线、选题或整条成片。其他主题仍要先查已有素材、选型和许可。",
+      "refs": {
+        "秋路": "artifacts/runs/take01/art/p05.png",
+        "雪路": "artifacts/runs/take01/art/p06.png",
+        "成片": "artifacts/runs/take01/qa/paper-film.jpg"
+      }
+    },
+    {
+      "id": "phone-listening-painted",
+      "title": "接电话的两秒钟，给听的人一个不说话的近景",
+      "stage": "动作",
+      "styles": [
+        "水彩绘本"
+      ],
+      "tags": [
+        "接电话",
+        "反应镜头",
+        "画外音",
+        "手指",
+        "目光",
+        "连续性"
+      ],
+      "image": "artifacts/runs/take01/qa/pclose15.jpg",
+      "seen": "二版远景能认出手机，听到关键提醒时看不清女孩的表情。",
+      "use": "先展示被提醒的物件，再给握手机的近景。选一次向下眨眼和嘴角变化，不给回忆中的人增加口型。带着同一句画外音接回背影。",
+      "test": "保持同段音轨，比较近远两段和前后画面。逐帧查看手机贴耳侧、拇指遮挡、眼睑和嘴角，再听一次无画面的转述。",
+      "limit": "本片只有一个人画外回忆。有两方真实对白时需要重新核对双方台词、视线与反应时间。",
+      "refs": {
+        "原段": "artifacts/runs/take01/qa/phone-v2.mp4",
+        "新段": "artifacts/runs/take01/qa/phone-v3.mp4",
+        "标注": "artifacts/runs/take01/qa/phone-coverage.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-memory-02",
+  "sha256": "473c587405933b16a83fd6531658379b6cc36bfeb37ba7db2eada0d8d9eb6b5c"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "calendar-qinghe-01",
+  "title": "旧挂历，六年后还能用吗？",
+  "edition": "26.4 秒 · 青禾 K 声线试配",
+  "status": "制作复核",
+  "basis": "重现旧试音的原始采样。新旁白和成片全文转写对稿，复听整片并核验 792 个视频包与原配乐版一致。未取得反馈，未发布。",
+  "movie": "artifacts/delivery/旧挂历，六年后还能用吗-青禾K声线-1080p.mp4",
+  "poster": "artifacts/delivery/旧挂历-首版封面.jpg",
+  "intro": "在固定的挂历动画和音乐里替换整段女声。先辨明虚拟主播与幕后解说的差别，再按新稿核对发音和时间。",
+  "refs": {
+    "选声与复核": "docs/qa-日历青禾版.md",
+    "新稿时间表": "artifacts/runs/calendar-qinghe-01/work/c/timing.json"
+  },
+  "uses": {
+    "qh-two-reads": {
+      "outcome": "调整",
+      "note": "沿用用户所指的青禾 K 讲解声线。新片只用一位解说，未复用原片台词和出镜画面。",
+      "proof": "docs/qa-日历青禾版.md"
+    },
+    "one-voice": {
+      "outcome": "沿用",
+      "note": "三段同一预设，连读 105 字，回听两个年份、调休和最后的提问。",
+      "proof": "artifacts/runs/calendar-qinghe-01/qa/encoded.json"
+    },
+    "bed-minus-narration": {
+      "outcome": "调整",
+      "note": "固定旧版音乐和拟音，改为在无损混音中减去新旁白，余下两条原分轨逐样本相符。",
+      "proof": "artifacts/runs/calendar-qinghe-01/qa/verification.json"
+    },
+    "verify-the-packet-cut": {
+      "outcome": "沿用",
+      "note": "画面和硬字幕不动，视频包及时间戳 792 处相同。",
+      "proof": "artifacts/runs/calendar-qinghe-01/source/check.py"
+    }
+  },
+  "cards": [
+    {
+      "id": "replay-selected-voice",
+      "title": "沿用虚拟主播的声线，先对照当初选中的试音",
+      "stage": "声音",
+      "styles": [
+        "虚拟主播",
+        "科普短片"
+      ],
+      "tags": [
+        "青禾",
+        "配音",
+        "音色",
+        "试音",
+        "Kokoro",
+        "换旁白"
+      ],
+      "cues": [
+        "沿用原声线",
+        "之前的配音",
+        "青禾配音"
+      ],
+      "image": "artifacts/runs/calendar-qinghe-01/qa/review.jpg",
+      "seen": "旧片同时有幕后女声和主播。K 的固定音色还配有单独的韵律条件。首遍试读虽能转写全对，但 4.375 秒附近的第二个年份开头偏快。",
+      "use": "回查用户选声记录和试音摘要，用原工程的旧音素与时值重放对照句，确认声线设置，再为新文案重排重音和停顿。先前试音 319800 个采样全部复现，第二个年份开头的“二”从 50 毫秒增至 100 毫秒。",
+      "test": "分别核对旧试音与新稿。旧句用同环境比采样，新稿用整句听审、易错字和转写核对。最后在含音乐的成片里确认时间和数字。",
+      "limit": "仅在有权使用固定音色且保留了旧工程的条件下重放。跨引擎或设备未必能逐采样一致。音色相似度和转写结果无法验证节奏和表达。",
+      "refs": {
+        "试音复现": "artifacts/runs/calendar-qinghe-01/source/perform.py",
+        "第一遍": "artifacts/runs/calendar-qinghe-01/qa/synth-a.log",
+        "改后": "artifacts/runs/calendar-qinghe-01/qa/synth-c.log"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-26",
+  "sha256": "907937e5691488f8691d50f62ad23e665e8512c49fcb50c0a703a6658b7537b2"
+}

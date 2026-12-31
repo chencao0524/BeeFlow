@@ -1,0 +1,40 @@
+{
+  "id": "kitten-grown-02",
+  "title": "小猫的毕业考 · 谁把沙发占了",
+  "date": "2026-12-29",
+  "edition": "成长审看版 02",
+  "status": "制作复核",
+  "basis": "用户认可原开头，新增年份用 AI 续写。新版未取得反馈。",
+  "movie": "artifacts/delivery/06-小猫的毕业考-成长版02/小猫的毕业考-成长版.mp4",
+  "intro": "原片的紫毯变成三年后的沙发座位",
+  "refs": {
+    "复核": "docs/cat02b/复核.md",
+    "对照": "docs/cat02b/参考与选材.md"
+  },
+  "cards": [
+    {
+      "id": "kitten-blanket-return",
+      "title": "同一条毯子和前爪让成长片首尾相接",
+      "tags": [
+        "动作",
+        "小猫的毕业考"
+      ],
+      "stage": "动作",
+      "styles": [
+        "实拍"
+      ],
+      "image": "artifacts/runs/cat02/qa/all.jpg",
+      "seen": "原开头猫犹豫跨毯，三年后仰卧占满毯子。中间空窝对纸箱，拨球后低头。",
+      "use": "原片截图做后续同猫输入，锁定耳形、蓝眼和卷毛。先写包袱，生成后按箱子真实大小改台词。",
+      "test": "核对首段解码帧、逐段爪子与物体位置、三年后紫毯回收。",
+      "limit": "后半为虚构，不能当同一只宠物真实成长记录。生成片注意尾巴遮挡。",
+      "refs": {
+        "探测": "artifacts/runs/cat02/qa/probe.json",
+        "首段": "artifacts/runs/cat02/qa/first.hash"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-wishes-01",
+  "sha256": "90f04ca49e69c67850235494b9647786708125e29c2cb1c05df0861f7170a329",
+  "poster": "artifacts/runs/cat02/qa/all.jpg"
+}

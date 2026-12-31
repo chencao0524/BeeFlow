@@ -1,0 +1,208 @@
+{
+  "id": "baietan-sleeve-cut",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "45 秒 · 身段版",
+  "status": "制作复核",
+  "basis": "按用户对手势、脸部特写和点睛身段的意见重剪。依据是本片试拍、成片回读和逐镜复核。未经用户验收或戏曲专家审定。",
+  "movie": "artifacts/delivery/白鹅潭-借一点红-身段版-45秒-蜂羽映境.mp4",
+  "poster": "artifacts/runs/kapok-title-01/qa/逐镜-01/探身.png",
+  "intro": "花旦用团扇接住笔尖的一滴红，顺势往前一送。小鱼引出江上的鱼灯，白狮睡意正浓。她低身送扇，水袖向另一侧舒开，白狮睁眼了。",
+  "refs": {
+    "主片": "artifacts/delivery/白鹅潭-借一点红-身段版-45秒-蜂羽映境.mp4",
+    "改动节选": "artifacts/runs/kapok-title-01/qa/借一点红-改动节选-原速18秒.mp4",
+    "新旧同看": "artifacts/runs/kapok-title-01/qa/借一点红-前后对照-半速32秒.mp4",
+    "剧本": "docs/scripts/借一点红-身段版.md",
+    "试拍复核": "artifacts/runs/kapok-title-01/README.md",
+    "成片复核": "docs/qa-身段版.md"
+  },
+  "uses": {
+    "first-picture-in-time": {
+      "outcome": "沿用",
+      "note": "从试剪到整片，前 575 格解码相同。片名由第一格起画，第 29 格能看清广彩盘上的空花，第一滴朱的位置不动。",
+      "proof": "artifacts/runs/kapok-title-01/qa/逐镜-01/实际首帧.png"
+    },
+    "follow-one-fan-through": {
+      "outcome": "调整",
+      "note": "去掉回腕之后，笔锋快速撤出，斜线在补帧里出现重影。接色后第 103 至 117 格保留原生连续画格，切近以后的牡丹和绣鱼承担余下的动势。",
+      "proof": "artifacts/runs/kapok-title-01/qa/笔锋-前后.jpg"
+    },
+    "lead-the-eyeline": {
+      "outcome": "沿用",
+      "note": "17 秒不再插入人物脸部特写。扇边小鱼已经让她抬眼，下一格换成江上同向游动的群灯，等观众看清鱼鳍再给题签。",
+      "proof": "artifacts/runs/kapok-title-01/qa/跟着鱼灯.jpg"
+    },
+    "fan-middle-pose": {
+      "outcome": "调整",
+      "note": "旧方法解决的是手腕和握柄。点睛时扇面还须正对镜头，朱色在上沿。保住扇面后，仍要复查空着的手、肩膀、头饰和两袖的连续运动。",
+      "proof": "artifacts/runs/kapok-title-01/qa/转肩四格.jpg"
+    },
+    "contact-on-curved-lacquer": {
+      "outcome": "调整",
+      "note": "保留上一版压朱与离扇的动作，近景只取扇缘和漆眼。把视线交给观众刚看到的人狮同框，画面边缘不再出现另一种姿态的侧脸。",
+      "proof": "artifacts/runs/kapok-title-01/qa/ink-01-1to1.png"
+    },
+    "quiet-gesture": {
+      "outcome": "调整",
+      "note": "保留探身时的斜肩。她等白狮已经睁眼才收扇，把笑意留给回望。头饰若跟着直起的上身撞到画外，宁可重排重心。",
+      "proof": "artifacts/runs/kapok-title-01/qa/逐镜-01/收扇.png"
+    },
+    "score-lock": {
+      "outcome": "沿用",
+      "note": "先固定第 661 格扇沿点眼，再由两侧安排探身和回望。四版保留原配乐，封装前后对照 AAC 包和解码波形。",
+      "proof": "artifacts/runs/kapok-title-01/qa/witness-01.json"
+    },
+    "reflection-bridge": {
+      "outcome": "调整",
+      "note": "白狮睁眼后，先在漆面里留一点红，花旦收扇时慢慢露出下一镜的花苞。沿用下一镜同一株花的运动，剪到特写时能认出花心。",
+      "proof": "artifacts/runs/kapok-title-01/qa/光到花-01.jpg"
+    },
+    "wrist-through-lantern": {
+      "outcome": "调整",
+      "note": "空手扬起时，江上的灯光透进了指尖。保住肩和持扇手，单独生成 17 格提腕，另用四个独立的原生时刻各修一次手指边缘。复查时把袖口、手背和柱前的灯一起看。",
+      "proof": "artifacts/runs/kapok-title-01/qa/提腕前后-01.jpg"
+    },
+    "master-gesture-registration": {
+      "outcome": "调整",
+      "note": "逆光下提腕最快的几格，分数帧插值让指尖多了一道残影。让 17 格原生运动对上 17 个放映时刻，再单独慢放核对。",
+      "proof": "artifacts/runs/kapok-title-01/qa/补腕测试-上段.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "shoulder-through-the-turn",
+      "title": "扇子没跳，转肩也可能少了一拍",
+      "stage": "动作",
+      "styles": [
+        "文化短片",
+        "人物表演",
+        "戏曲"
+      ],
+      "tags": [
+        "身段",
+        "粤剧",
+        "花旦",
+        "水袖",
+        "腰肩",
+        "转身",
+        "动作跳变",
+        "团扇",
+        "动作衔接",
+        "木偶感"
+      ],
+      "cues": [
+        "身段",
+        "肩膀",
+        "木偶",
+        "转肩",
+        "水袖",
+        "僵硬",
+        "跳帧"
+      ],
+      "image": "artifacts/runs/kapok-title-01/qa/转肩四格.jpg",
+      "seen": "上排第 57 格还在垂眼端扇，下一格已经探到狮眼前。扇上那点朱红始终没丢。下排加了展腕转肩，腰先侧移，肩线一点点打开，另一侧袖子随后舒展。",
+      "use": "找到原条里能用的起势。把中间的姿势画清，定出两侧肩高、脸的朝向、空手的腕位和袖口落在哪里。用早段实算动作接着生成，让身子有时间转过去，别让最后一个姿势独自承担整段距离。",
+      "test": "只在同一镜内找相邻亮度变化突然超出邻近节奏的画格。取前后四格，分别遮住道具和面部看肩线、腰带和袖口。原速回看整段，再用慢速确认疑点在原条还是变速后才出现。",
+      "limit": "画面亮度受灯火、遮挡和运镜影响，数值只用于定位。本片保留四个时序单元是这一组模型和镜位的选择。换机位要重看边缘和起势。",
+      "refs": {
+        "左右同帧原速与慢看": "artifacts/runs/kapok-title-01/qa/转肩两次试拍-原速与慢看.mp4",
+        "动作设计": "artifacts/runs/kapok-title-01/images/unfurl.png",
+        "原条定位": "artifacts/runs/kapok-title-01/qa/cadence-plum.json",
+        "续拍定位": "artifacts/runs/kapok-title-01/qa/cadence-willow.json",
+        "逐格查看脚本": "artifacts/runs/kapok-title-01/source/cadence.py",
+        "续拍参数": "artifacts/runs/kapok-title-01/work/willow-sleeve/conditioning.json",
+        "前段保留方式": "artifacts/runs/kapok-title-01/source/remount.py"
+      }
+    },
+    {
+      "id": "register-silk-inside-rim",
+      "title": "扇子转快了，怎样让观众还能看清绣花",
+      "stage": "动作",
+      "styles": [
+        "文化短片",
+        "戏曲",
+        "微距",
+        "刺绣"
+      ],
+      "tags": [
+        "团扇",
+        "绣面",
+        "旋转",
+        "图案",
+        "牡丹",
+        "扇沿",
+        "动感模糊",
+        "道具",
+        "握柄",
+        "清晰度"
+      ],
+      "cues": [
+        "扇子",
+        "飞快",
+        "发糊",
+        "花纹",
+        "握柄",
+        "接红",
+        "看不清",
+        "刺绣"
+      ],
+      "image": "artifacts/runs/kapok-title-01/qa/柄与绣面-01.jpg",
+      "seen": "收扇最快的一瞬，手还握着扇柄，牡丹却变成一团红。每两排中，上排是高清原条，下排把绣面和扇柄分别对回手腕的转动。扇子的轮廓随着角度从圆变成椭圆。",
+      "use": "先量扇沿的中心、长短轴、花心朝向和扇柄插口。只用这条动作前后的清晰绣纹补内圈，让原来的金边和朱红留在最外层。收扇时扇柄接回插口，手指盖在柄上，花纹跟着转动距离保留一点拖影。",
+      "test": "顺着扇缘那一点朱红看完全程。再遮住花心看外沿、扇柄和虎口。回放最快的三四格，查花纹会不会粘在屏幕上，指尖有没有穿到扇柄后面。",
+      "limit": "适用于有硬边、纹样清楚的团扇。能折叠的纸扇或迎风鼓起的软绸会改变形状。先看变形和遮挡，再决定怎样跟随。",
+      "refs": {
+        "送扇原片与修后": "artifacts/runs/kapok-title-01/qa/送扇-回绣-01.jpg",
+        "握柄三版": "artifacts/runs/kapok-title-01/qa/握扇-02.jpg",
+        "扇面位置": "artifacts/runs/kapok-title-01/source/advancepetal.py",
+        "送扇绣面": "artifacts/runs/kapok-title-01/source/raised.py",
+        "收扇绣面": "artifacts/runs/kapok-title-01/source/silkreturn.py",
+        "手指遮挡": "artifacts/runs/kapok-title-01/source/returngrip.py",
+        "同框逐格复查": "artifacts/runs/kapok-title-01/qa/同框底片核对-01.json"
+      }
+    },
+    {
+      "id": "mark-yuv-in-and-out",
+      "title": "慢放回看时，鱼灯怎么暗了",
+      "stage": "交付",
+      "styles": [
+        "通用"
+      ],
+      "tags": [
+        "色彩",
+        "BT.709",
+        "色差",
+        "FFmpeg",
+        "YUV",
+        "转码",
+        "回看",
+        "半速",
+        "灯光",
+        "交付"
+      ],
+      "cues": [
+        "色差",
+        "色彩",
+        "BT.709",
+        "YUV",
+        "偏色",
+        "暗了"
+      ],
+      "image": "artifacts/runs/kapok-title-01/qa/逐镜-01/校色衔接-3.jpg",
+      "seen": "鱼灯从白狮前掠过。抽第 526 格，把同一份 720p 原始 YUV 分别按默认输入和显式标注的输入编码，输出都写 BT.709。色面平均绝对差从 4.04 降到 1.04。其余九格也都下降。",
+      "use": "从源视频查明实际像素格式、色彩矩阵和范围。交给 FFmpeg 的原始帧没有容器标签，读入时就声明已确认的参数。本次在输入前写清 BT.709 和有限范围，输出也指定相同的参数。动作回看保留原始画格的次序，半速依次播放两遍每格。",
+      "test": "从同一条成片取明暗、肤色、红花和鱼灯。对每次播放的位置核实源帧号。在相同的 1280 × 720 画幅下，对解码原片与检查片逐格计算 Y、Cb、Cr 的误差。再看夜景过渡处亮度与颜色是否跳动。",
+      "limit": "这个例子使用有限范围的 SDR BT.709 和 8 位 YUV420P，数字只描述本次对照。RGB 原画、全范围素材和 HDR 需另查信号链。不要直接套用这里的参数。",
+      "refs": {
+        "十个时刻的控制试验": "artifacts/runs/kapok-title-01/qa/矩阵核对.json",
+        "复测代码": "artifacts/runs/kapok-title-01/qa/compare_label.py",
+        "原生画格转慢放": "artifacts/runs/kapok-title-01/qa/strip_locked.py",
+        "位置与画面回读": "artifacts/runs/kapok-title-01/qa/逐镜-01/校色转场回读.json",
+        "三色面回读": "artifacts/runs/kapok-title-01/qa/逐镜-01/校色色面复核.json",
+        "校正后回看": "artifacts/runs/kapok-title-01/qa/逐镜-01/转场-原速和半速-校色.mp4"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-25",
+  "sha256": "69eea880ebd32abbdeb18ed96b4b8c5bc606dd092f61f489c0e814572eda48c8"
+}

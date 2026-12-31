@@ -1,0 +1,13 @@
+workspace/batches/*/artifacts/requests/
+workspace/batches/*/artifacts/selection/
+__pycache__/
+workspace/batches/*/artifacts/chrome/
+
+# Generated media, model/runtime data and local-only caches are not source code.
+workspace/batches/
+workspace/third_party/
+workspace/assets/
+workspace/.runtime/
+workspace/.tmp/
+artifacts/
+upload03.mp4

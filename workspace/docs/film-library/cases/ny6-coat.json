@@ -1,0 +1,40 @@
+{
+  "id": "ny6-coat",
+  "title": "哪天去约会",
+  "date": "2026-12-29",
+  "edition": "审看02",
+  "status": "制作复核",
+  "basis": "导出文件解码、抽帧，观众反馈待收。",
+  "movie": "artifacts/delivery/青禾跨年六条-审看02/06-哪天去约会/哪天去约会.mp4",
+  "intro": "五套大衣封面预留头顶和票根",
+  "refs": {
+    "制作记录": "docs/剪辑实录.md"
+  },
+  "cards": [
+    {
+      "id": "ny6-coat-review",
+      "title": "五套大衣封面预留头顶和票根",
+      "tags": [
+        "跨年",
+        "镜头",
+        "哪天去约会"
+      ],
+      "stage": "动作",
+      "styles": [
+        "图文"
+      ],
+      "image": "artifacts/runs/take01/qa2/final6/grid.jpg",
+      "seen": "第一版三比四裁切会去掉模特头部，周五题签太早给出答案。",
+      "use": "上方留出明确空间放双标，五套同屏后分开看，约会信息留给票根。",
+      "test": "比较首帧、第五秒、关键转折和最后一帧，复查实际输出的时间戳。",
+      "limit": "生成造型不承担服装实物证明。",
+      "refs": {
+        "解码": "artifacts/runs/take01/qa2/final6/check.json",
+        "封面": "artifacts/delivery/青禾跨年六条-审看02/06-哪天去约会/3x4.jpg"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "f60ba1d0c6c89817e5d2d03b274e76102d86ac6427041e23c8abbbfd22724aef",
+  "poster": "artifacts/runs/take01/qa2/final6/grid.jpg"
+}

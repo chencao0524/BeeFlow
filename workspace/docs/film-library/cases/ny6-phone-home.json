@@ -1,0 +1,105 @@
+{
+  "id": "ny6-phone-home",
+  "title": "一年前的电话 · 等她把话说完",
+  "date": "2026-12-29",
+  "edition": "审看 05 · 门里与门外",
+  "status": "制作复核",
+  "basis": "从 74.29 秒的审看 05 回看关火、捂手、问女儿吃不吃面和回到电话的动作，另用相同的说话原声对照两次表演。仅为本地制作复核，尚未发布。",
+  "intro": "她在灶边才听见女儿没转正。先熄火，赶过去捂住手，再替女儿把请客这件事接过来。",
+  "refs": {
+    "第 20 至 28 句": "artifacts/runs/take05/output/home01/一年前的电话.mp4",
+    "录音选段": "docs/phone05/录音复排.md",
+    "动作依据": "docs/phone05/门里补拍.md",
+    "逐句回看": "artifacts/delivery/一年前的电话-审看05/逐句复看.html",
+    "成片复核": "artifacts/qa/five-full01/review.json"
+  },
+  "cards": [
+    {
+      "id": "ny6-phone-mom-cut",
+      "title": "两句口型都跟得上，停顿里却换了一个机位",
+      "stage": "动作",
+      "styles": [
+        "剧情短片",
+        "人物特写"
+      ],
+      "tags": [
+        "母亲",
+        "口型",
+        "人物",
+        "对白",
+        "表情",
+        "跳切",
+        "停顿",
+        "SyncNet"
+      ],
+      "image": "artifacts/runs/take05/qa/full01/mompair.jpg",
+      "seen": "上排“那今儿妈请”和“吃面，成吗”之间，母亲的脸在第 52 到 53 帧换了一个位置。取这段对白复测，SyncNet 对整个窗口给出零帧偏移。动作在她不发声的时候断了。下排没有断，最后一句的‘吗’字前能看见嘴唇合上。",
+      "use": "把挪动剪点与换表演分开判断。先放大两句之间的空当，检查背景、人物鼻尖和下巴的位置。用同一个眼神方向把对话演完，停顿也保留在这一镜。",
+      "test": "先遮住字幕看母亲换气，再听女儿的上一句。逐帧找‘妈’‘面’‘吗’三处闭唇，听完问话再看视线落在哪儿。将原声、首次输入和裁切位置一并留下。",
+      "limit": "本片把两张不同首尾图换为同一张抬眼参考，同时修改了表演指令与尾帧权重。不能由一次对比断言单独改一项就会好转。短句、闭口和停顿要靠人眼和听觉，模型读数只供定位。",
+      "refs": {
+        "第一次表演": "artifacts/runs/take05/motion/mom01/config.json",
+        "第一次对拍": "artifacts/runs/take05/qa/rushes/mom01_-4.sync.json",
+        "采用的表演": "artifacts/runs/take05/motion/mom03/config.json",
+        "对照实帧": "artifacts/runs/take05/qa/full01/mompair.json",
+        "整段表演": "artifacts/runs/take05/output/invite01/一年前的电话.mp4"
+      }
+    },
+    {
+      "id": "ny6-phone-cut-caption",
+      "title": "先看最靠近下巴的一帧，再决定能否裁掉画面里的错字",
+      "stage": "交付",
+      "styles": [
+        "剧情短片",
+        "人物特写"
+      ],
+      "tags": [
+        "人物",
+        "字幕",
+        "构图",
+        "对白",
+        "口型",
+        "画幅",
+        "误字",
+        "裁切"
+      ],
+      "image": "artifacts/runs/take05/qa/full01/staypair.jpg",
+      "seen": "上排在毛衣袖口凭空长出了“不我在呢”。下排用同一批帧，固定放大到 1.252 倍，把下沿移到假字上方。电话、下巴和衣领蓝绳都在，字幕落在胸前。反例是“你先别挂”，第 4 次表演放大到 1.4 倍去掉了假字，自己的字幕却正挡住嘴。",
+      "use": "合成前找错字出现过的最高位置。带上正式字幕和水印试一个全段固定的裁幅，检查整个表演里最低的下巴、最高的头顶、拿电话的手以及认人的衣领。只要一个字压住嘴就换表演。",
+      "test": "把裁前和裁后的同一帧并排。看完前后两个对切点，用手机画幅原速播放那四个字，沿着双唇相碰的一瞬停下。再对照下一次拍摄，确认口型清楚也看得出她是谁。",
+      "limit": "原片为 512×896，放大后细节会变软。仅适合这次错字远离人脸，画幅和清晰度都还有余地的情况。放大倍数不能沿用到别的人脸。",
+      "refs": {
+        "原镜及成片帧号": "artifacts/runs/take05/qa/full01/staypair.json",
+        "挡住嘴的第四次": "artifacts/runs/take05/qa/hold04sel0.jpg",
+        "改拍后第五次": "artifacts/runs/take05/qa/hold05sel0.jpg",
+        "接前后句": "artifacts/runs/take05/output/hold05/一年前的电话.mp4"
+      }
+    }
+  ],
+  "uses": {
+    "ny6-phone-reversed-exchange": {
+      "outcome": "沿用",
+      "note": "按实际录音起止重新对切，27 句见本人，3 句是预先设计的妈妈画外声。片尾明确留给还在听的那个人。",
+      "proof": "artifacts/runs/take05/qa/full01/coverage.json"
+    },
+    "ny6-phone-reply-mother": {
+      "outcome": "沿用",
+      "note": "母亲答“哎”后留给女儿几口气，说完“没转正”才关火去握手。对照六条厨房试声，招呼与摸手用不同的距离。",
+      "proof": "docs/phone05/录音复排.md"
+    },
+    "ny6-phone-retelling": {
+      "outcome": "沿用",
+      "note": "保留 thanks03 的整次表演。说起客气时的不自在，接到对面“都一年了”那次吸气。",
+      "proof": "artifacts/qa/five-full01/review.json"
+    },
+    "ny6-phone-silent-expression": {
+      "outcome": "调整",
+      "note": "重新用单人干声驱动整张脸。把对白复核与无台词的停顿复核分开，发现母亲在句间跳切，重拍。",
+      "proof": "artifacts/runs/take05/qa/full01/mompair.jpg"
+    }
+  },
+  "movie": "artifacts/delivery/一年前的电话-审看05/一年前的电话.mp4",
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "d430aeb6c42867ea5293dd0bc7ca54a1367855cd191decd3f6f0dd8b701608c7",
+  "poster": "artifacts/runs/take05/qa/full01/mompair.jpg"
+}

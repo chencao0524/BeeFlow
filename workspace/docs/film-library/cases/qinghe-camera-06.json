@@ -1,0 +1,63 @@
+{
+  "id": "qinghe-camera-06",
+  "title": "青禾小窗口也要看完整衣领",
+  "edition": "用 AI 问群聊里的停水通知 · A 版",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/青禾电台-五条科技科普-A版/01-同一句话问AI/青禾电台-01-同一句话问AI.mp4",
+  "basis": "同一句录音与同一张定妆参考多次生成表演。原先整句同步检测没有提示时差，审阅全幅时却看见衣服上有模型生成的字。制作端主动退回，尚无用户和平台反馈。",
+  "intro": "只抽嘴部会漏掉衣服上的一行假字幕。看完整面孔之外，也看看画面边缘、衣服和背景。",
+  "refs": {
+    "采用的表演": "artifacts/runs/blind-06/source/approved.json",
+    "对照及取舍": "artifacts/runs/blind-06/qa/repair_decisions.jsonl",
+    "交付复核": "docs/blind06/复核/01.md"
+  },
+  "cards": [
+    {
+      "id": "qinghe-full-window-check",
+      "title": "开口前后多看一眼肩膀、衣服和背景",
+      "stage": "交付",
+      "styles": [
+        "虚拟主播",
+        "科普短视频"
+      ],
+      "tags": [
+        "数字人",
+        "口型",
+        "小窗",
+        "字幕",
+        "乱码",
+        "LTX-2.5",
+        "肩部",
+        "全幅",
+        "下巴",
+        "服装",
+        "复核"
+      ],
+      "image": "artifacts/runs/blind-06/qa/full-view/n1-2.jpg",
+      "seen": "青禾讲到小区群里刷屏，口型整句估计偏移为零。打开完整构图才看到红衣服上有黑边白字，前后还换了一次词。原始表演连续第 7 至 104 帧出现强烈的小笔画特征。源镜头被退回。",
+      "use": "先把一句话送去驱动整张脸，再把相同镜头的全幅画面与面部特写放在一起看。固定字幕分层合成。遇到生成画面里带出文字，保留已定录音和参考图，换一次生成参数重拍该镜。保留两版对照，合成后重新抽小窗。",
+      "test": "取真实入点及出点，逐帧缩到同样尺寸，检查衣服一带相邻明暗笔画。把最可疑的一张加入全景接触表，和首、中、末图一起看。对已知失败片回测，并对重拍镜头复扫。再核对嘴部属于所选帧，且原声没有移位。",
+      "limit": "图示中的假字幕是被退回的素材。亮片、花纹和白领也可能触发检查，暗字和别处的字可能漏报。阈值只用于本次机位，仍须人工扫全图、耳部与开头。数字不能代替看表演和听录音。",
+      "refs": {
+        "失败片整句同步": "artifacts/runs/blind-06/qa/check/sync1/n1-2.json",
+        "检测范围": "artifacts/runs/blind-06/source/full_view.py",
+        "拦截实现": "artifacts/runs/blind-06/source/camera_gate.py",
+        "失败片回测": "artifacts/runs/blind-06/qa/full-view/failure-test.log",
+        "同句重拍": "artifacts/runs/blind-06/qa/full-view/z1-2.jpg",
+        "成片小窗": "artifacts/runs/blind-06/qa/check/final1/hosts1.jpg",
+        "原声与口型逐帧比对": "artifacts/runs/blind-06/qa/master1/matched1.json"
+      }
+    }
+  ],
+  "uses": {
+    "qinghe-record-first": {
+      "outcome": "调整",
+      "note": "整段脸部表演保留。合成前补一道全幅检查，原音与重拍表演一起验收。",
+      "proof": "artifacts/runs/blind-06/qa/full-view/z1-2.json"
+    }
+  },
+  "batch": "20261227-qinghe-tech-01",
+  "sha256": "d520be9efe8058de0c5bf3262ce077e300737c2beef0016bfd78f178d0dfd813",
+  "poster": "artifacts/runs/blind-06/qa/full-view/n1-2.jpg"
+}

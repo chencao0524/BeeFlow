@@ -1,0 +1,126 @@
+{
+  "id": "qinghe-tech-dialogue-01",
+  "title": "青禾的无声第四拍",
+  "edition": "前沿科技口播 · 互动节拍与出镜复核",
+  "date": "2026-12-27",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/青禾电台-前沿科技口播-五条/03-看见节拍/青禾电台-03-看见节拍.mp4",
+  "basis": "从导出的 MP4 解码，取灯面亮度、敲击位置、混音和出镜片段，对照听审与画面。当一个表演的口型置信度很低时，保留已选人声，改用更清楚的波形镜头。未有平台数据。",
+  "intro": "第 4 拍不亮，观众还能点准吗？把灯和鼓声放在同一个时间轴上，成片导出后再测一次。",
+  "refs": {
+    "节拍对照": "artifacts/runs/host-01/qa/beat-experiment.jpg",
+    "采样记录": "artifacts/runs/host-01/qa/master1/pulse.json",
+    "实测清单": "docs/scripts/03.md",
+    "制作说明": "docs/creative.md"
+  },
+  "cards": [
+    {
+      "id": "check-the-missing-beat",
+      "title": "把缺席的那一拍也列为验收点",
+      "stage": "声音",
+      "styles": [
+        "科普短视频",
+        "信息图"
+      ],
+      "tags": [
+        "互动实验",
+        "视听同步",
+        "节拍",
+        "留白",
+        "节奏",
+        "波形"
+      ],
+      "image": "artifacts/runs/host-01/qa/beat-experiment.jpg",
+      "seen": "观众要凭前三次脉冲猜出第四拍。只核对三次点亮没有用，背景鼓点和先出的数字都会把时刻泄露。第二个实验还要让额外的重拍比准拍响。",
+      "use": "先在人声空隙写下各个拍点的采样号。每帧 2,000 个采样，准拍隔 18 帧。游戏段关闭伴奏，灯只用前三个事件，第四个位置在约定帧显示答案。第二轮在准拍之间插入一声更响的敲击，波形取自这五声。成片回读亮度峰值出现在 164、182、200 帧，第 218 帧未亮。",
+      "test": "只看屏幕试点第四拍，另只听声音找插入的响声。回读成片灯面区域，确认没有第四次越过阈值。再量混音，确认静默区没有提前响起的提示，额外一声比两边大约高 8 dB。",
+      "limit": "只适用于明确约定间距的提示实验。灯色、区域、帧率和采样率改变后重新测，不能用固定阈值或自造分值推断真实系统采用哪一种算法。",
+      "refs": {
+        "时间轴": "artifacts/runs/host-01/work/live/timeline3.json",
+        "灯和波形": "artifacts/runs/host-01/source/beatlook.py",
+        "实际窗口": "artifacts/runs/host-01/source/pulse_test.py",
+        "解码混音": "artifacts/runs/host-01/qa/verified/master1/check3.json"
+      }
+    },
+    {
+      "id": "keep-voice-change-shot",
+      "title": "口型拿不准，先试同声换镜",
+      "stage": "动作",
+      "styles": [
+        "虚拟主播",
+        "科普短视频"
+      ],
+      "tags": [
+        "口型",
+        "主播",
+        "解说",
+        "出镜",
+        "镜头切换",
+        "重演"
+      ],
+      "image": "artifacts/runs/host-01/qa/look03/3/sheet.jpg",
+      "seen": "节拍片中青禾解说规律的短句，原出镜检测置信度仅 0.98，偏移却为 0。新声线和整段变速会破坏前后语气。这段真正要看到的是多出来的一声为什么不算拍点。",
+      "use": "人声不动。先审原片短句、视线和嘴部特写。适合留表情的反问可试同声另一种表演，比较最终混音。说明关系的句子切进证据。本次改用四个等间距标尺去对照五声真实波形，待揭晓时再回人脸。",
+      "test": "锁定一句话前后的气口和时长。把主人公近景与有新信息的全屏演示并排看。先静音辨认转折，再听是否仍是同一口气。最终 MP4 复测每个出镜段，保留替换前证据。",
+      "limit": "自动短片得分会因时长与配乐波动，偏移为零不能单独证明同步。只用已获准的角色与声音，原声、手势和字幕都要重新核实。",
+      "refs": {
+        "原出镜检测": "artifacts/runs/host-01/qa/check/native/h3-4.json",
+        "原表演": "artifacts/runs/host-01/qa/check/native/h3-4.jpg",
+        "改用演示": "artifacts/runs/host-01/source/cutaway.json",
+        "另一种表演前": "artifacts/runs/host-01/qa/check/native/h4-2.json",
+        "同声试演后": "artifacts/runs/host-01/qa/check/fit4/alt4-2.json",
+        "末次合成检测": "artifacts/runs/host-01/qa/master2/mouth4.json"
+      }
+    }
+  ],
+  "uses": {
+    "qh-cover-role": {
+      "outcome": "沿用",
+      "note": "封面五个独立动作和造型。电台演播形象保留耳机，封面五张不戴耳机。",
+      "proof": "artifacts/runs/host-01/qa/art03-3x4.jpg"
+    },
+    "qh-presenter-pose": {
+      "outcome": "调整",
+      "note": "取自已有合成动作，短句跟随新语音，不沿用旧台词。",
+      "proof": "artifacts/runs/host-01/qa/takes.json"
+    },
+    "start-question-with-motion": {
+      "outcome": "沿用",
+      "note": "先问再让观众点拍，灯在第一屏已出现。",
+      "proof": "artifacts/runs/host-01/qa/verified/master1/first-3.jpg"
+    },
+    "preserve-original-hook": {
+      "outcome": "沿用",
+      "note": "第四拍入题，保留原稿提问与末句。",
+      "proof": "docs/scripts/03.md"
+    },
+    "answer-through-last-frame": {
+      "outcome": "沿用",
+      "note": "灯没亮，答案点仍在，末句结束后留出完整余韵。",
+      "proof": "artifacts/runs/host-01/qa/verified/master1/end-3.jpg"
+    },
+    "replay-selected-voice": {
+      "outcome": "调整",
+      "note": "两次都是青禾 A，完整听后按意图选，未混入新声线。",
+      "proof": "artifacts/runs/host-01/work/live/timeline3.json"
+    },
+    "bed-minus-narration": {
+      "outcome": "调整",
+      "note": "中间两段让出声音空间。第一段刻意静默，第二段只放五声敲击。",
+      "proof": "artifacts/runs/host-01/work/sound1/3/report.json"
+    },
+    "dual-logo-visual-weight": {
+      "outcome": "沿用",
+      "note": "封面横版左右边留出品牌区，人物朝向左边题字。",
+      "proof": "artifacts/runs/host-01/qa/art03-4x3.jpg"
+    },
+    "per-episode-release": {
+      "outcome": "沿用",
+      "note": "逐条标题、独立封面、互动问题和技术边界。",
+      "proof": "docs/posts.json"
+    }
+  },
+  "batch": "20261227-qinghe-tech-01",
+  "sha256": "5af63ab18bca9546725cc930a8c1d431caa4b625cb492d2b22f3457b68ded01c",
+  "poster": "artifacts/runs/host-01/qa/beat-experiment.jpg"
+}

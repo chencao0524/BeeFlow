@@ -1,0 +1,110 @@
+{
+  "id": "pm-class-visuals",
+  "title": "媒介与传播的关系 · 三种课堂演示",
+  "edition": "pm 课件多彩版 02",
+  "date": "2026-12-30",
+  "status": "制作复核",
+  "basis": "三支 161 秒本地课程。按出镜区间逐帧比对，原速播放检查和独立听审分开记录。未验证发布效果或商用。",
+  "intro": "一份演播室讲解配合插图笔记、彩色粉笔与彩虹画报，讲清一条通知怎样传到没进群的同学手里。",
+  "movie": "artifacts/delivery/pm课件/媒介与传播的关系-A-插图笔记.mp4",
+  "poster": "artifacts/delivery/pm课件/封面/媒介与传播的关系-A-插图笔记-横版.png",
+  "library_ids": [
+    "pm",
+    "pm-plate-arrive",
+    "pm-plate-blackboard",
+    "pm-plate-campus",
+    "pm-plate-chalk",
+    "pm-plate-extras",
+    "pm-plate-media",
+    "pm-plate-notebook",
+    "pm-plate-poster",
+    "ppt-pm-native-a",
+    "ppt-pm-native-b",
+    "ppt-pm-native-c",
+    "ppt-rich-chalkboard",
+    "ppt-rich-sakura-chroma",
+    "ppt-rich-sketch-notes"
+  ],
+  "refs": {
+    "三版对照": "artifacts/delivery/pm课件/打开课件.html",
+    "实际分镜": "docs/pm-course/多彩版02/实际分镜.json",
+    "检查结论": "docs/pm-course/多彩版02/逐项检查与复核.md"
+  },
+  "cards": [
+    {
+      "id": "pm-shared-speaker-frames",
+      "title": "课件换版时，四段讲师表演只做一套",
+      "stage": "交付",
+      "image": "artifacts/runs/pm-course-01/check/play-frames0.jpg",
+      "styles": [
+        "数字人课件"
+      ],
+      "tags": [
+        "讲师出镜",
+        "换版",
+        "共用口型",
+        "数字人"
+      ],
+      "seen": "同一句提问，手账和画报用右侧方形，黑板在左侧用圆形。共 509 帧，放进三版后的讲师表情能一一对上。",
+      "use": "先定音轨和出镜区间，按目标帧号读取同一串修好的源帧。按画面独立排版，只复用表演和完整音轨。分别核对源帧顺序、声音包与时间戳，再检查每一个裁口。",
+      "test": "选含一次停顿的提问，做左圆、右方两种取景。切换版式时确认末字、眼位和字幕都保留。",
+      "limit": "只适合同一语音和同一节奏，改稿、改速、换视线或需要指向另一侧都应重审。不能用源帧一致推导成片每个像素相同。",
+      "refs": {
+        "取帧清单": "docs/pm-course/多彩版02/共用出镜.json",
+        "校验": "artifacts/runs/pm-course-01/src/check_c2b.py",
+        "本地放映": "artifacts/delivery/pm课件/打开课件.html"
+      }
+    },
+    {
+      "id": "pm-pupil-anchor",
+      "title": "修正密集眨眼时，用一个清晰眼位避免双影",
+      "stage": "动作",
+      "image": "artifacts/runs/pm-course-01/check/ring11.jpg",
+      "styles": [
+        "数字人课件"
+      ],
+      "tags": [
+        "眨眼",
+        "瞳孔",
+        "重影",
+        "面部"
+      ],
+      "seen": "末段 22d 初次在两次睁眼间淡化叠加，头已经移动，约第 78 帧附近瞳孔边缘出现重边。",
+      "use": "改选一处清楚的睁眼参考，跟随原头部位置，限制在异常时间和局部眼区。对照原版和修正后眼缘，保留两次自然眨眼。",
+      "test": "把闭眼前后各五帧排成一行，先对齐瞳孔，再看眼睑是否跳动，最后在成片取景大小回看。",
+      "limit": "只针对这版插画讲师的小范围正脸动作。大幅转头、遮挡和真实人物不直接套用。",
+      "refs": {
+        "改前": "artifacts/runs/pm-course-01/check/ring10.jpg",
+        "改后": "artifacts/runs/pm-course-01/check/ring11.jpg",
+        "参数": "docs/pm-course/多彩版02/22d-cut11.json",
+        "片段": "artifacts/runs/pm-course-01/host/22d/cut11/host.mp4"
+      }
+    },
+    {
+      "id": "pm-door-evidence",
+      "title": "让同一扇门同时交代旧地点和新去向",
+      "stage": "叙事",
+      "image": "artifacts/runs/pm-course-01/check/final01/A/frames/f0255.jpg",
+      "styles": [
+        "数字人课件"
+      ],
+      "tags": [
+        "教学案例",
+        "地点",
+        "旧门牌",
+        "收尾"
+      ],
+      "seen": "一张门上只有 B305 的纸条容易让人误以为学生已经到达。",
+      "use": "把 A201 固定在旧门牌上，白色通知另写请到 B305，再用同一黄衣背影上楼、落座。结尾的地点由动作和教室号一起交代。",
+      "test": "关掉声音，分别在第 10 秒和最后一秒问学生在哪里、准备去哪里。",
+      "limit": "门牌和变更通知须有不同的位置和外观。较小屏幕需要再检查字的高度。",
+      "refs": {
+        "排印": "artifacts/runs/pm-course-01/src/surface_v4.js",
+        "落座": "artifacts/runs/pm-course-01/check/final02/C/frames/f3863.jpg",
+        "回看": "docs/pm-course/多彩版02/逐项检查与复核.md"
+      }
+    }
+  ],
+  "batch": "20261229-multi-lecture-01",
+  "sha256": "d674badabc747c9b5ccd48e9b6d12ef75a5fb5c1c49ffc06a69eef7130d2d183"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "图片与视频逐帧技术审片"
+  short_description: "核查实帧、人物和道具连续性、音画同步及修复前后的证据"
+  default_prompt: "用 $frame-media-review 检查这批图片和成片，保留逐帧证据、问题范围、修复与待验项。"

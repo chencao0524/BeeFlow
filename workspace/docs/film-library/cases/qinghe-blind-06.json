@@ -1,0 +1,111 @@
+{
+  "id": "qinghe-blind-06",
+  "title": "手机九键盲打，遮掉字母也能试",
+  "edition": "青禾电台 · 科技科普 A 版",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/青禾电台-五条科技科普-A版/02-手机九键盲打/青禾电台-02-手机九键盲打.mp4",
+  "basis": "旧题用户明确看不懂数字，要求从手机输入法九键盲打说起，正文围绕挑战。以下证据来自制作端查看成片。用户尚未确认改版效果，也没有公开播放或留存数据。",
+  "intro": "刷到一串数字，谁知道要按哪个键？改成请观众打出一句话，再把两颗键换位，让平常顺手的动作变得有意思。",
+  "refs": {
+    "来源与范围": "docs/blind06/README.md",
+    "对应热榜": "docs/replan/douyin-2227.json",
+    "玩法观察": "docs/blind06/玩法观察.json",
+    "逐键核对": "docs/blind06/九键核对.json",
+    "成片复核": "docs/blind06/复核/02.md",
+    "只看开头": "artifacts/runs/blind-06/qa/first-picked-02/first5.mp4",
+    "交付记录": "artifacts/runs/blind-06/qa/verified/master1/check2.json"
+  },
+  "cards": [
+    {
+      "id": "qinghe-public-challenge",
+      "title": "让第一次刷到的人也能动手试一遍",
+      "stage": "叙事",
+      "styles": [
+        "科普短视频",
+        "虚拟主播"
+      ],
+      "tags": [
+        "九键盲打",
+        "大众",
+        "通俗易懂",
+        "无背景",
+        "标题",
+        "钩子",
+        "首屏",
+        "互动",
+        "热点",
+        "挑战",
+        "谜面",
+        "完播",
+        "换位"
+      ],
+      "image": "artifacts/runs/blind-06/qa/verified/master1/first-2.jpg",
+      "seen": "原稿把键盘数字放进标题、封面、首屏和口播，四处说的是同一件事，用户依然不知道要做什么。榜单原词是九键盲打挑战。新版先给要打的词和拼音，藏起字母让人试，揭晓四下，再换两颗键，最后加个“我”。",
+      "use": "先看大家做什么。请没参加过的人也能照做，把道具、目标和一个动作放进开场。题目里先不放需要后文翻译的暗号。正文按邀请、留白、揭晓、变一次条件、说明原因、回到第一轮来编排。只在观众看过问题后解释术语。",
+      "test": "分别看标题与封面、静音看第 0 帧、单独听首句，三次用家常话复述。再看前 2 秒和 5 秒，确认手指能跟着试。试完第一轮再讲原因。实际成片 24 帧每秒，三次给观众的时间为 60、32、46 帧，等待期间没有提示正确按键的高亮。",
+      "limit": "留白跟实际动作和读速走，没有固定秒数。这里按常见九键布局做全拼示例，不保证输入法第一候选。练习与键位迁移参考一般打字研究。原研究没有测试本片挑战。此法适用于邀请观众参与的题材。",
+      "refs": {
+        "旧题四处退回": "artifacts/preflight/cold-05/review.json",
+        "新版整组": "artifacts/preflight/mass-06/review.json",
+        "发布用语": "docs/blind06/posts.json",
+        "完整台词": "docs/blind06/scripts/02.md",
+        "实际开场": "artifacts/runs/blind-06/qa/master1/opening2.json",
+        "成片动作": "artifacts/runs/blind-06/qa/master1/key-test.json"
+      }
+    },
+    {
+      "id": "qinghe-key-cap-light",
+      "title": "立体键帽换位时让字跟着走，按下时让颜色看得清",
+      "stage": "造型",
+      "styles": [
+        "科普短视频",
+        "三维动画"
+      ],
+      "tags": [
+        "信息图",
+        "九键",
+        "立体按键",
+        "高光",
+        "哑光",
+        "材质",
+        "标签",
+        "透视",
+        "渲染",
+        "编码",
+        "对比",
+        "图示"
+      ],
+      "image": "artifacts/runs/blind-06/qa/master1/keyframes.jpg",
+      "seen": "第一版换位时浮在上面的字挡住了问题。调整后直接移动整块键帽。右侧两颗键受反光影响，首轮技术试片的 24 次点按里有 8 次在指定颜色范围内不够明显。换成哑光后，第二轮试片和正片上 24 次都能认出。",
+      "use": "键帽和字母保持同一立体运动。交换时给两颗键错开前后景，问题留在图外安全位置。按下的键明显下沉并改成哑光高亮，保留未按键的质感。别让高光淹没决定答案的颜色变化。",
+      "test": "分别看起点、交叉点和终点。压成实际发布编码，按四句拼音和回放、换位的顺序逐次查验。逐帧取每个格子的中央区域，按下时只有目标格应明显呈提示色，留给观众思考时全部不亮。",
+      "limit": "机位和布局在本例固定，颜色检测的区域及阈值仅用于本片。换皮肤、屏幕、镜头或光源后先重新取样。只有互动时要藏起答案，练习和复盘时要让观众看得见反馈。",
+      "refs": {
+        "旧交叉点": "artifacts/runs/blind-06/qa/spine01/2/0740.jpg",
+        "新交叉点": "artifacts/runs/blind-06/qa/spine02/2/0741.jpg",
+        "换位模型": "artifacts/runs/blind-06/source/exchange.py",
+        "点亮材质": "artifacts/runs/blind-06/source/signal_cap.py",
+        "首轮反光": "artifacts/runs/blind-06/qa/game-proof-01/key-test.json",
+        "第二轮复查": "artifacts/runs/blind-06/qa/game-proof-02/key-test.json",
+        "正片判定": "artifacts/runs/blind-06/source/blind_test.py",
+        "正片测量": "artifacts/runs/blind-06/qa/master1/key-test.json"
+      }
+    }
+  ],
+  "uses": {
+    "start-question-with-motion": {
+      "outcome": "调整",
+      "note": "把问题和动作同时摆在静音首帧，还要检查不熟悉挑战的观众能否立刻知道试什么。",
+      "proof": "artifacts/runs/blind-06/qa/verified/master1/first-2.jpg"
+    },
+    "qinghe-record-first": {
+      "outcome": "沿用",
+      "note": "选完整录音后，再从相同录音取三处发声生成整段脸和头部表演，合成后从小窗验回。",
+      "proof": "artifacts/runs/blind-06/qa/master1/matched2.json"
+    }
+  },
+  "batch": "20261227-qinghe-tech-01",
+  "sha256": "cf70316849a76ef95bc9e5aaa25e4ad2952e4b0fbefd338953d8a9cc8d0d2ff1",
+  "poster": "artifacts/runs/blind-06/qa/verified/master1/first-2.jpg"
+}

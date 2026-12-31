@@ -1,0 +1,42 @@
+{
+  "id": "ny6-mlx-sydney",
+  "title": "悉尼烟花 GPU 分词复测",
+  "edition": "单提示 seed 612",
+  "status": "制作复核",
+  "basis": "全量解码与原 GPU 输出逐帧核对，未替换审看版。",
+  "sample": "artifacts/runs/take01/qa/metal-SurLn5/harbour.mp4",
+  "intro": "验证本地分词入口是否保留原镜头并消除三条提示。",
+  "refs": {
+    "试验过程": "docs/GPU新入口复测.md"
+  },
+  "cards": [
+    {
+      "id": "ny6-native-tokenizer",
+      "title": "同一镜头换分词入口，核对警告和每帧画面",
+      "tags": [
+        "LTX",
+        "MLX",
+        "分词",
+        "GPU"
+      ],
+      "stage": "交付",
+      "styles": [
+        "实拍"
+      ],
+      "image": "artifacts/runs/take01/qa/metal-SurLn5/compare.png",
+      "seen": "旧加载器给出 PyTorch、AudioVideo 与正则三条提示。悉尼烟花在末帧已明显变暗。",
+      "use": "核对固定包哈希与十组分词摘要，在单次进程内直接读取 tokenizer.json。同图同种子完整推理后，三条提示均消失，41 帧和文件摘要与旧 GPU 样片相同。",
+      "test": "换包先复核分词和补齐符编号，再用相同输入记录完整日志、时间戳和首中尾差异。",
+      "limit": "仅限当前 Q8 包的单提示试验。烟花消退速度未改善，不能推断普遍加速。",
+      "refs": {
+        "适配器": "artifacts/runs/take01/source/ltx_native.py",
+        "日志": "artifacts/runs/take01/logs/native-A06Zz1/full.log",
+        "逐帧数据": "artifacts/runs/take01/qa/metal-SurLn5/verification.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-newyear-06",
+  "date": "2026-12-29",
+  "sha256": "58a2cf6b4451a428cc8bdf2b54fab82bf30b15731903d33e8abcc5806cde6d56",
+  "poster": "artifacts/runs/take01/qa/metal-SurLn5/compare.png"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "qinghe-edge-text-01",
+  "title": "乒乓球碰到球台，为什么还算出界？",
+  "edition": "已发版本 · 屏幕字回查",
+  "status": "制作复核",
+  "basis": "实际解码 12.750 秒，核对分镜绘图代码和交付字幕。创作者反馈可能与画面中的词有关，平台通知没有指明单词。这里验证的是检查覆盖。",
+  "sample": "artifacts/runs/category-03/qa/wording-01/04-12.750.jpg",
+  "intro": "同一画面里，说明文字可能只存在于绘图代码。把它和口播一起送进原有的文案检查。",
+  "refs": {
+    "文案回查": "artifacts/runs/category-03/qa/wording-01/audit-a.json",
+    "回归结果": "artifacts/runs/category-03/qa/wording-01/tests-all01.log"
+  },
+  "cards": [
+    {
+      "id": "check-burned-in-stage-text",
+      "stage": "交付",
+      "styles": [
+        "信息图",
+        "三维动画"
+      ],
+      "title": "查用词时别漏掉画内单独绘制的提问",
+      "tags": [
+        "屏幕字",
+        "文案检查",
+        "乒乓球",
+        "歧义",
+        "风险词"
+      ],
+      "image": "artifacts/runs/category-03/qa/wording-01/04-12.750.jpg",
+      "seen": "画面中的“擦边”由程序绘制，在口播字幕里搜不到完全相同的一句。只审文案文件会漏掉画内提问。",
+      "use": "把每一屏独立文字登记在原有方案的 screen_text。绘制前查标题、配音、话题、封面和发布稿，输出后拆帧对照。这个问题可直接问“球碰到了台面，还是只碰到了侧面？”",
+      "test": "保留干净的字幕，只在图层提问里写入需避用词，核对原预检是否提示对应位置。换成具体动作再跑，最后看交付实帧。",
+      "limit": "手工列出的文字无法涵盖未登记的图片和临时改字，现场还要看成片。未验证单词与平台处理之间的因果关系。",
+      "refs": {
+        "文字来自画面绘制程序": "artifacts/runs/category-02/source/edgelook.py"
+      }
+    }
+  ],
+  "uses": {
+    "qinghe-decoded-caption-check": {
+      "outcome": "调整",
+      "note": "在字幕与音轨核时以外，还要逐镜核对程序绘制的问题和图注。乒乓球这句只出现在画面中。",
+      "proof": "artifacts/runs/category-03/qa/wording-01/04-12.750.jpg"
+    }
+  },
+  "batch": "20261227-qinghe-shorts-09",
+  "date": "2026-12-28",
+  "sha256": "7c5b1bdd8c4a78734e996f7fe0951af73669a147d3f5b1357046d625ace4c16e",
+  "poster": "artifacts/runs/category-03/qa/wording-01/04-12.750.jpg"
+}

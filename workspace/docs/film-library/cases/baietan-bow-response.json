@@ -1,0 +1,91 @@
+{
+  "id": "baietan-bow-response",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "浪尖、倒影和压水",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 24 日，选择过江运动第七次合成。对照 720p 第二剪及本轮两条试片，逐格量吃水线，再看运动。",
+  "sample": "artifacts/runs/kapok-01/tests/stem-07.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/舟首与倒影-07.png",
+  "intro": "听不到声音，也能从压浪的强弱看出船有没有重量。上幅是最初的大浪，下幅是减到木船尺度的碎浪。",
+  "refs": {
+    "旧船与新船": "artifacts/runs/kapok-01/tests/舟首与倒影-07.png",
+    "上下对照": "artifacts/runs/kapok-01/tests/舟首与倒影-07.mp4",
+    "过江全景": "artifacts/runs/kapok-01/tests/stem-07.mp4",
+    "泡沫分水": "artifacts/runs/kapok-01/tests/stem-05-06.mp4",
+    "初次测量": "artifacts/runs/kapok-01/qa/heel-heave-look-03.json",
+    "改后测量": "artifacts/runs/kapok-01/qa/heel-stem-07.json",
+    "跟踪": "artifacts/runs/kapok-01/source/heel.py",
+    "微沫": "artifacts/runs/kapok-01/source/breakers.py",
+    "碎倒影": "artifacts/runs/kapok-01/source/contact.py",
+    "风纹": "artifacts/runs/kapok-01/source/breath.py",
+    "运动": "artifacts/runs/kapok-01/qa/stem07-motion.json"
+  },
+  "uses": {
+    "bow-in-current": {
+      "outcome": "调整",
+      "note": "船能走了，浪尖明暗却没随吃水深浅变化。加一层水面压力及脱离船身的碎泡，再从成片反查。",
+      "proof": "artifacts/runs/kapok-01/tests/stem-05-06.mp4"
+    },
+    "shoreline-heading": {
+      "outcome": "沿用",
+      "note": "量船时同时量岸，船身以九处木纹和描金追踪，裸水与船首分区看。",
+      "proof": "artifacts/runs/kapok-01/qa/stem07-motion.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "bow-foam-timing",
+      "title": "对照压水和抬升，判断船头浪是不是一条白边",
+      "stage": "动作",
+      "styles": [
+        "航拍与沿江",
+        "实景合成"
+      ],
+      "tags": [
+        "船头浪",
+        "压水",
+        "白沫",
+        "水花",
+        "流动",
+        "舟船",
+        "行船",
+        "水面倒影",
+        "夜景",
+        "江风"
+      ],
+      "media": [
+        "live",
+        "vista"
+      ],
+      "cues": [
+        "船在河面上滑",
+        "水浪不真实",
+        "船头浪的强弱不对",
+        "浪花像贴纸",
+        "船头一圈圈水纹",
+        "风在水面上"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/舟首与倒影-07.png",
+      "seen": "初试里浪头过大。减到贴船的小浪后，船头下沉时的白沫有时比抬升还暗。把镜头固定在岸上，再用船头稳定局部，能看出泡沫是一直贴在木头上，还是滑走。",
+      "use": "随当格吃水点放出微沫，离开后让水流带走。近处浪尖受船头下沉加压，抬升时逐渐削弱。把当格船漆和金纹投在水面，按近水斜率打碎。波长不同的风纹在远岸衰减。",
+      "test": "从编码后的连续帧分别跟踪岸和船，画面向下为正。在船首一小段，比较下沉组与抬升组浪尖的平均亮度，并逐格看水泡和倒影变化。本次试片上抬 0.172，下沉 0.287，跟船首同步后回到全幅看是否自然。",
+      "limit": "这组数是暗水横向小木船的试片对照。反光、白色涂装、相机跟拍、浪向都会改变结果。航向和机位变时需要重新取点，不能当成通用阈值。",
+      "refs": {
+        "旧船与新船": "artifacts/runs/kapok-01/tests/舟首与倒影-07.png",
+        "上下对照": "artifacts/runs/kapok-01/tests/舟首与倒影-07.mp4",
+        "过江全景": "artifacts/runs/kapok-01/tests/stem-07.mp4",
+        "泡沫分水": "artifacts/runs/kapok-01/tests/stem-05-06.mp4",
+        "初次测量": "artifacts/runs/kapok-01/qa/heel-heave-look-03.json",
+        "改后测量": "artifacts/runs/kapok-01/qa/heel-stem-07.json",
+        "跟踪": "artifacts/runs/kapok-01/source/heel.py",
+        "微沫": "artifacts/runs/kapok-01/source/breakers.py",
+        "碎倒影": "artifacts/runs/kapok-01/source/contact.py",
+        "风纹": "artifacts/runs/kapok-01/source/breath.py",
+        "运动": "artifacts/runs/kapok-01/qa/stem07-motion.json"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "ef2b60b7a85b23de71bfe31b8c592c41591800e83ea4d3748030a41ed46c37df"
+}

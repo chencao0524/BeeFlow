@@ -1,0 +1,38 @@
+{
+  "id": "glam-speech-29",
+  "title": "说好今年只化淡妆，猜我撑了几天？",
+  "date": "2026-12-29",
+  "edition": "审看版",
+  "status": "制作复核",
+  "basis": "本地抽帧与解码，用户评价待收。",
+  "movie": "artifacts/delivery/01-我的淡妆计划/我的淡妆计划.mp4",
+  "intro": "只化淡妆能撑几天",
+  "refs": {
+    "复核": "docs/film/01-交付复核.md"
+  },
+  "cards": [
+    {
+      "id": "glam-speech-action",
+      "title": "只化淡妆能撑几天",
+      "tags": [
+        "动作",
+        "我的淡妆计划"
+      ],
+      "stage": "动作",
+      "styles": [
+        "虚拟主播"
+      ],
+      "image": "artifacts/qa/review29-01/grid.jpg",
+      "seen": "第一秒淡妆，46 帧换成红妆，原收尾同步偏移 −3 帧。",
+      "use": "取帧修正，保留 mix03 原声。第七镜回淡妆，圈出三号。导出整句偏移为零，四窗 0、0、1、1 帧。",
+      "test": "并排核对首帧、转折与结果，再从播放器跳转末五秒看收尾。",
+      "limit": "只评实际发声段。第二镜尾部闭口，低置信音乐段不作为修剪依据。",
+      "refs": {
+        "探测": "artifacts/qa/review29-01/probe.json"
+      }
+    }
+  ],
+  "batch": "20261228-douyin-glam-01",
+  "sha256": "2d163299481c54fa47e1dca75067f32a30d26c358f372d8c8b6e6afcb2400ebf",
+  "poster": "artifacts/qa/review29-01/grid.jpg"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "phone-cinema-ruler",
+  "title": "手机里的超长电影",
+  "edition": "青禾电台 · Vibe Motion 方法试验 02 · 完整工作版",
+  "date": "2026-12-29",
+  "status": "制作复核",
+  "intro": "把假设的每天四小时手机时间剪成一部长电影，用票根、刻度尺和翻月告诉观众电影什么时候散场。",
+  "basis": "完整解码音画并核对 1327 帧的显示时间，抽看七处实帧和对应实现。仅记录当前工作版可复核的做法，保留原有验收和使用范围。未正式交付、未发布。",
+  "sample": "artifacts/BeeFlow-八条热点-20261228/看片工作版/手机里的超长电影-完整预览.mp4",
+  "sha256": "d78edec2f46ae423ed545ae8de52058682f645029057ac736a9a5bc3b002c5d1",
+  "poster": "artifacts/qa/20261229-归档/08-0000.jpg",
+  "refs": {
+    "七处实帧": "artifacts/qa/20261229-归档/08-实帧.jpg",
+    "整片核对": "artifacts/qa/20261229-归档/现存八条核对.json",
+    "方案": "docs/film/vibe/preflight.json"
+  },
+  "library_ids": [
+    "vm-ruler-progress-render",
+    "local-remotion-player",
+    "voice-qinghe-a"
+  ],
+  "cards": [
+    {
+      "id": "cinema-hours-ruler",
+      "title": "进度尺、累计小时和日历用同一个数",
+      "stage": "动作",
+      "styles": [
+        "信息图",
+        "复古影院"
+      ],
+      "tags": [
+        "刻度尺",
+        "时长换算",
+        "日历",
+        "数据联动",
+        "屏幕时间",
+        "进度条"
+      ],
+      "image": "artifacts/qa/20261229-归档/08-0789.jpg",
+      "seen": "第 672 帧 744 小时到 2 月 1 日，第 728 帧 1416 小时到 3 月 1 日，第 789 帧停在 1460 小时和 3 月 2 日晚上八点。第 1274 帧已回到影院里的两人。",
+      "use": "固定一年 365 天和每天 4 小时的假设。每一帧先求累计小时，刻度跟随连续值，日期与数字按相同取整方式显示。跨月给停顿，结尾交还给人的选择。",
+      "test": "换题先独立算一遍时间，在 0、每次月初、终值及前后各取一帧核对。让观众能说出起点、每天时长和为何到这个日期。",
+      "limit": "这是从 2026 年元旦零点连续放映的假设。换年份要重算闰年，不能宣传成人均时长。工作版的实现为 Remotion 和 Canvas。",
+      "refs": {
+        "共同时间函数": "artifacts/runs/motion-04/source/cinema.ts",
+        "逐帧绘制": "artifacts/runs/motion-04/source/Scene.tsx",
+        "独立复算": "artifacts/runs/motion-04/source/check_examples.py",
+        "换算结果": "artifacts/runs/motion-04/qa/examples.json",
+        "影院收尾": "artifacts/qa/20261229-归档/08-1274.jpg"
+      }
+    }
+  ],
+  "uses": {
+    "one-measure": {
+      "outcome": "调整",
+      "note": "先把六张四小时票拼成一整天，再用电影院日历接住全年数字。",
+      "proof": "artifacts/qa/20261229-归档/08-实帧.jpg"
+    },
+    "seekable-graphics-export": {
+      "outcome": "调整",
+      "note": "同一帧号控制画布，复核取整后的时间和刻度位置，最终对照本机完整工作版。",
+      "proof": "artifacts/qa/20261229-归档/08-实帧.jpg"
+    }
+  },
+  "batch": "20261228-douyin-craft-01"
+}

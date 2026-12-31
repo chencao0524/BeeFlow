@@ -1,0 +1,84 @@
+{
+  "id": "qinghe-making-wall-01",
+  "title": "AI帮我做了14条视频，为什么这条开头还要重剪？",
+  "edition": "青禾电台 · AI 视频制作试作 02 · 第一版",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/AI视频制作-五条仿作-第一版/02-十四条幕后/青禾电台-02-十四条幕后.mp4",
+  "poster": "artifacts/delivery/AI视频制作-五条仿作-第一版/02-十四条幕后/封面-3x4.jpg",
+  "basis": "本机查看成片和独立封面，回听完整混音并检查解码画面。参考 video-shotcraft 的遮罩与聚焦。GSAP 控制退场，另查推近最快的一帧。2.50 秒的小卡压住问题，调整后复查了前后帧。 仅为制作端复核。未收到用户对本片的评价，没有发布或受众数据。",
+  "intro": "先铺开 14 条自有作品，只推进一张九键图。7 秒听旧稿，20 秒听新版。观众能在一条视频里试着闭眼听和静音看。",
+  "refs": {
+    "逐条取舍": "docs/film/making-05/assessment36-final.json",
+    "分镜和声音": "docs/film/making-05/02-十四条幕后-制作记录.md",
+    "原作线索与公开资料": "artifacts/runs/shot-lab-01/reference/读过的技术资料.json",
+    "实际导出检查": "artifacts/runs/shot-lab-01/qa/output/cut02/2/report.json",
+    "成片接片": "artifacts/runs/shot-lab-01/qa/output/cut02/2/film.jpg",
+    "绘图程序": "artifacts/runs/shot-lab-01/source/film2.js",
+    "输出程序": "artifacts/runs/shot-lab-01/source/movie.js"
+  },
+  "cards": [
+    {
+      "id": "wall-zoom-title-band",
+      "title": "从一墙作品推近一张时，补看推得最快的几帧",
+      "stage": "转场",
+      "styles": [
+        "信息图",
+        "制作实录"
+      ],
+      "tags": [
+        "作品墙",
+        "九键",
+        "标题被挡",
+        "推近",
+        "遮罩",
+        "文字重叠",
+        "GSAP",
+        "快速缩放"
+      ],
+      "cues": [
+        "作品墙聚焦",
+        "标题压住卡片",
+        "卡片推近",
+        "开场重剪",
+        "缩放穿字"
+      ],
+      "image": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/02b.jpg",
+      "seen": "14 张来自不同自有成片的静帧铺成墙。看开场、两秒和五秒没有发现问题，2.50 秒附近缩放时，非中心卡片越过标题。题目仍有字，但背景干扰明显。",
+      "use": "在 1080 宽画面中，标题留到纵向 494 像素之前。作品墙裁到纵向 494–1404 像素。第 45 至 61 帧退掉周围卡片，只放大九键图。首尾、音效和旧版提问不变。第二剪第 60 帧题目背后已经干净。",
+      "test": "先查缩放函数斜率最大的区间，再以 24 帧每秒导出并读回第 58 至 66 帧。黑底和反白标题分别看手机实际大小。修画面后比较两次音频负载哈希。",
+      "limit": "494 像素仅适用于本片字号。长标题、竖版重排或换字体时重算范围。旧版和新版是同片两个输出，不能计成两条独立成片。",
+      "refs": {
+        "改前 60 帧": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/02a.jpg",
+        "改后 60 帧": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/02b.jpg",
+        "放大时序": "artifacts/runs/shot-lab-01/source/film2.js",
+        "14 条对应时刻": "artifacts/runs/shot-lab-01/proof/works.json",
+        "保留音频": "artifacts/runs/shot-lab-01/proof/experiments.json"
+      }
+    }
+  ],
+  "uses": {
+    "start-question-with-motion": {
+      "outcome": "沿用",
+      "note": "静音首帧直接提出「AI做了14条，为什么这条开头要重剪？」，口播以实际返工点出反差。",
+      "proof": "artifacts/runs/shot-lab-01/qa/output/cut02/2/0000.png"
+    },
+    "qinghe-decoded-caption-check": {
+      "outcome": "沿用",
+      "note": "把 24 帧时间码对回实际干声及导出文件，末句显示到第 946 帧，之后还留 17 帧画面，结束留白与人声时长分开记录。",
+      "proof": "docs/film/making-05/02-十四条幕后-制作记录.md"
+    },
+    "qinghe-key-cap-light": {
+      "outcome": "调整",
+      "note": "原片复盘需要说明旧开场和新开场的差别，手绘九键不再交换位置。字母隐藏前后保持格子不动，高亮键辅助手指定位。",
+      "proof": "artifacts/runs/shot-lab-01/qa/output/cut02/2/0579.png"
+    },
+    "repair-range": {
+      "outcome": "调整",
+      "note": "只改作品墙开场退场和裁切。源图形程序重出视频，锁定混音不变。抽取两次 AAC 数据比较，一致。",
+      "proof": "artifacts/runs/shot-lab-01/proof/experiments.json"
+    }
+  },
+  "batch": "20261228-multi-making-01",
+  "sha256": "b2171061b33c1fdf14c90629bac84212bfc4a8c80d4c77e7be0b4dd94b99427a"
+}

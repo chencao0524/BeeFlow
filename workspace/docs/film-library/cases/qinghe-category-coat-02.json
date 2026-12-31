@@ -1,0 +1,99 @@
+{
+  "id": "qinghe-category-coat-02",
+  "title": "两只狗，一件外套",
+  "edition": "按动物萌宠榜重新提问 · 青禾 A 版",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/青禾电台-宠物运动美妆九条-A版/02-狗狗穿衣/青禾电台-冬天遛狗.mp4",
+  "basis": "抖音登录态分类观察、九份首屏验证和冬天遛狗片的实际解码结果。未测标题点击或留存。分类入口和榜单口径可能变化。",
+  "intro": "看到穿搭热词，先给观众一道遛狗时会遇到的选择。再用受众能亲眼看到的动作来回答。",
+  "refs": {
+    "内容复核": "docs/category02/复核/02.md",
+    "三类选题": "docs/category02/选题与原始记录.md",
+    "分类复查": "docs/category02/话题复查.md",
+    "片段实帧": "artifacts/runs/category-02/qa/verified/master1/chapters/2/film.jpg"
+  },
+  "cards": [
+    {
+      "id": "qinghe-category-evidence",
+      "title": "先在对应分类里找话题，再出一道日常选择题",
+      "stage": "叙事",
+      "styles": [
+        "科普短视频",
+        "虚拟主播"
+      ],
+      "tags": [
+        "抖音",
+        "分类热点",
+        "热度",
+        "话题",
+        "受众",
+        "大众",
+        "开头提问",
+        "宠物",
+        "运动",
+        "美妆"
+      ],
+      "image": "artifacts/runs/category-02/qa/verified/master1/first-2.jpg",
+      "seen": "动物萌宠上升榜的词是狗狗穿搭。首帧放两只毛量不同的狗和一件橙色外套，问谁该穿。到第五秒已有同一阵风里两种反应，随后邀观众挑选。22.79 秒给短毛狗试衣，又让它走路转身，回答了怎么判断。",
+      "use": "保存实际选中的分类、时间窗、排序、原词和单位，另列一句观众会问的话。给出片中能回答的具体动作与时间。分类太宽时换同分类的细分榜或排序。像这次美妆入口归在时尚，只留妆面和美甲，放弃高播放但不相干的穿搭。再把题目、首帧与首句分开试。",
+      "test": "不看封面先看首帧，再独听首句，分别用日常语言转述。拿选中原词和一个同分类的无关高热词对照，检查前者的兴趣点在正文哪里兑现。缺出现场景或回答就重新查。提交时另查关联热点和正文话题。",
+      "limit": "话题播放量、上升榜热度、投稿推荐和作品的留存率没有换算关系。由热点引出一个新问题，不表示新问法本身上过榜。",
+      "refs": {
+        "榜单原词": "docs/category02/signals.json",
+        "对应动作": "docs/category02/relations.json",
+        "不同排序": "docs/category02/话题复查.md",
+        "开头与分镜": "docs/category02/scripts/02.md",
+        "前五秒试片": "docs/category02/pilot.json"
+      }
+    },
+    {
+      "id": "qinghe-decoded-caption-check",
+      "title": "左右不能听反，回到成片逐句对照",
+      "stage": "交付",
+      "styles": [
+        "科普短视频",
+        "信息图"
+      ],
+      "tags": [
+        "口播",
+        "字幕",
+        "时间码",
+        "中英双语",
+        "识别错误",
+        "转写",
+        "左右",
+        "复查"
+      ],
+      "image": "artifacts/runs/category-02/qa/verified/master1/chapters/2/watch-motion.jpg",
+      "seen": "自动转写把左听成了肩，把右听成了左。单独重听 13.13 至 23.44 秒，厚毛狗在左，短毛狗在右。成片发音正确。全片 30 组字幕按时间区间逐帧核对，中文和英文的最弱笔画与描边亮度差分别约 150 和 155。",
+      "use": "先查纠错是否必要。回听出错点前后完整一句并对照指向的物体，再按最终字幕时间码核实片内字形。本片保留锁定的人声。最后一行字幕显示时长按实际出点减入点计算，另记字幕消失到片尾的留白。",
+      "test": "取相邻两句直接切换的 28 个边界。原视频保持不动，只让检查表后移一帧，用上一行去比当前画面。正常中文实心字形及描边平均绝对亮度误差最大 1.75，错一帧时最小 70.45，28 处都能分辨。再回到交付文件检查字幕是否对应旁白和实物。",
+      "limit": "亮度差是本批调色、字重与编码下的读数。不能仅靠数值确认意思正确或发音准确。文字来自同一张错误底稿时，肉眼与原始依据仍需核对。",
+      "refs": {
+        "人声与转写": "artifacts/runs/category-02/qa/verified/master1/check2.json",
+        "字幕检测": "artifacts/runs/category-02/source/overlay.py",
+        "逐行结果": "artifacts/runs/category-02/qa/verified/master1/captions2.json",
+        "实际脚本": "docs/category02/scripts/02.md",
+        "音画复核": "docs/category02/复核/02.md",
+        "一帧错位对照": "artifacts/runs/category-02/qa/caption-ab.json",
+        "不改原片的试验": "artifacts/runs/category-02/source/caption_ab.py"
+      }
+    }
+  ],
+  "uses": {
+    "qinghe-public-challenge": {
+      "outcome": "调整",
+      "note": "从手机按键游戏换成两只狗选衣服。观众不需专业词汇就可以作答，揭晓后再多一步查看肩膀。",
+      "proof": "artifacts/runs/category-02/qa/verified/master1/chapters/2/film.jpg"
+    },
+    "qinghe-full-window-check": {
+      "outcome": "沿用",
+      "note": "每次接话都查看衣领、麻花辫和窗框。最终三个镜头再从主片提取，未见伪字。",
+      "proof": "artifacts/runs/category-02/qa/check/final1/hosts2.jpg"
+    }
+  },
+  "batch": "20261227-qinghe-shorts-09",
+  "sha256": "dc2870483728fa1d428ef0d5e18d949dde0dfe88dbb9502f07774b9da03674dc",
+  "poster": "artifacts/runs/category-02/qa/verified/master1/first-2.jpg"
+}

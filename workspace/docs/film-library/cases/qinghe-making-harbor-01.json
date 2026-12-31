@@ -1,0 +1,83 @@
+{
+  "id": "qinghe-making-harbor-01",
+  "title": "一句睡前故事，AI怎么把它变成会动的立体书？",
+  "edition": "青禾电台 · AI 视频制作试作 01 · 第一版",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/AI视频制作-五条仿作-第一版/01-故事立体书/青禾电台-01-故事立体书.mp4",
+  "poster": "artifacts/delivery/AI视频制作-五条仿作-第一版/01-故事立体书/封面-3x4.jpg",
+  "basis": "本机查看成片和独立封面，回听完整混音并检查解码画面。参照 papercraft 的折线与切口，Blender 从头建模。灯塔前翻会穿过浪带，改在后页向反方向立起。保留试错画面，没用原作角色。 仅为制作端复核。未收到用户对本片的评价，没有发布或受众数据。",
+  "intro": "16 秒看纸浪的层次，20 秒看折痕，27 秒看灯亮后小船才转弯。让动作之间有理由，故事才会落在最后一句轻声的「到家了」。",
+  "refs": {
+    "逐条取舍": "docs/film/making-05/assessment36-final.json",
+    "分镜和声音": "docs/film/making-05/01-故事立体书-制作记录.md",
+    "原作线索与公开资料": "artifacts/runs/shot-lab-01/reference/读过的技术资料.json",
+    "实际导出检查": "artifacts/runs/shot-lab-01/qa/output/cut01/1/report.json",
+    "成片接片": "artifacts/runs/shot-lab-01/qa/output/cut01/1/film.jpg",
+    "绘图程序": "artifacts/runs/shot-lab-01/source/film1.js",
+    "输出程序": "artifacts/runs/shot-lab-01/source/movie.js"
+  },
+  "cards": [
+    {
+      "id": "paper-hinge-behind-wave",
+      "title": "折起立体纸景前，先留出纸塔经过的空间",
+      "stage": "动作",
+      "styles": [
+        "纸艺",
+        "三维动画",
+        "微缩实景"
+      ],
+      "tags": [
+        "立体书",
+        "绘本",
+        "纸艺",
+        "灯塔",
+        "铰链",
+        "浪带",
+        "折痕",
+        "穿模",
+        "Blender",
+        "运动路径"
+      ],
+      "cues": [
+        "翻书时立起",
+        "灯塔翻起",
+        "纸雕翻过来",
+        "立体书穿模",
+        "纸浪"
+      ],
+      "image": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/01b.png",
+      "seen": "单独看摊平和站立两端还能认出灯塔，初版折起的中途，塔身穿进了分层海浪。局部第 14 帧里灯顶卡在海面。",
+      "use": "把灯塔放到海浪后侧的书页上，让它沿底部折线反向起立。远处的天幕和房屋错开抬起时机。近景先展示底部折痕，书中景物站定后再点灯、转舵，让故事的先后次序也能读懂。",
+      "test": "先做低采样模型，对照同一局部帧的折叠方向，再查翻到一半、完全站直和船进港。对照可见边和影子，防止调了机位却仍有交叉。",
+      "limit": "两版折向、远景出场和机位一起调整，只能说明本片可见的穿插消除。近摄纸景是可控的三维动画，未验证能否裁纸装订成实物。",
+      "refs": {
+        "向前折的初试": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/01a.png",
+        "后页起立": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/01b.png",
+        "三维布置": "artifacts/runs/shot-lab-01/source/harbor.py",
+        "基础材质": "artifacts/runs/shot-lab-01/source/atelier.py",
+        "逐帧投影": "artifacts/runs/shot-lab-01/proof/geometry-1.json",
+        "镜头选择": "artifacts/runs/shot-lab-01/source/film1.js"
+      }
+    }
+  ],
+  "uses": {
+    "start-question-with-motion": {
+      "outcome": "沿用",
+      "note": "静音首帧直接提出「一句睡前故事，AI怎么变出立体书？」，第一句语音和镜头同时进入问题。",
+      "proof": "artifacts/runs/shot-lab-01/qa/output/cut01/1/0000.png"
+    },
+    "qinghe-decoded-caption-check": {
+      "outcome": "沿用",
+      "note": "把 24 帧时间码对回实际干声及导出文件，末句显示到第 952 帧，之后还留 21 帧画面，结束留白与人声时长分开记录。",
+      "proof": "docs/film/making-05/01-故事立体书-制作记录.md"
+    },
+    "page-turn-ring-depth": {
+      "outcome": "调整",
+      "note": "纸艺近景同样要检查前后遮挡。旧案例用投影裁掉装订环，新片的实心纸塔需要挪动折痕和调整翻起方向，不能只在合成时遮盖。",
+      "proof": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/01b.png"
+    }
+  },
+  "batch": "20261228-multi-making-01",
+  "sha256": "639ff978a74e30531a9dfc4c5c40c523827420a99d3ec79dbfd1933ac35138b5"
+}

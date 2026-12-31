@@ -1,0 +1,38 @@
+{
+  "id": "desk-calendar-29",
+  "title": "和老同桌见面，毕业后十年才抵得上当年一个月？",
+  "date": "2026-12-29",
+  "edition": "审看版",
+  "status": "制作复核",
+  "basis": "本地抽帧与解码，用户评价待收。",
+  "movie": "artifacts/delivery/03-和同桌见面/和同桌见面.mp4",
+  "intro": "十年见面天数能否等于一个上学月",
+  "refs": {
+    "复核": "docs/film/03-交付复核.md"
+  },
+  "cards": [
+    {
+      "id": "desk-calendar-action",
+      "title": "十年见面天数能否等于一个上学月",
+      "tags": [
+        "动作",
+        "和同桌见面"
+      ],
+      "stage": "动作",
+      "styles": [
+        "信息图"
+      ],
+      "image": "artifacts/qa/review29-03/grid.jpg",
+      "seen": "两张桌子靠拢，每年两天的十张卡片填满二十个上课日。",
+      "use": "把同样数量的圆点排成月历，最后把改天见换成周六下午三点，收到回复。",
+      "test": "并排核对首帧、转折与结果，再从播放器跳转末五秒看收尾。",
+      "limit": "虚构假设，不能按天数推断感情深浅。",
+      "refs": {
+        "探测": "artifacts/qa/review29-03/probe.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-time-01",
+  "sha256": "88b99b2eb273767afe8063ecbdeed8f91bcb0c1a84997e852a7df8ed490f34e9",
+  "poster": "artifacts/qa/review29-03/grid.jpg"
+}

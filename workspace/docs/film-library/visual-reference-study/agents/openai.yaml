@@ -1,0 +1,4 @@
+interface:
+  display_name: "视觉参考与逐帧拆片"
+  short_description: "分视觉类型找高互动作品，拆动作并验证原创镜头，回填经验库"
+  default_prompt: "使用 $visual-reference-study 为本片各类视觉体验分别找参考并记录逐帧观察和试片结果。"

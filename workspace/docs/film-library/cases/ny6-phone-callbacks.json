@@ -1,0 +1,226 @@
+{
+  "id": "ny6-phone-callbacks",
+  "title": "一年前的电话 · 从求助到关心",
+  "edition": "审看 05 至 06a · 声音与表演复盘",
+  "date": "2026-12-29",
+  "status": "制作复核",
+  "basis": "用户反馈聚焦首句的年龄感、两端易混、母亲像念稿和结尾仓促。逐版核对 05、06、06a 的复核记录，回听首句、挂机和早餐，比较末镜原画。06a 供内部审看，未发布，观众效果待验。",
+  "intro": "她先求对方别挂，后来却是她说了“我先挂啦”。四组原片和试音记录了这场变化怎么拍出来。",
+  "movie": "artifacts/delivery/一年前的电话-审看06a/一年前的电话.mp4",
+  "sha256": "90b1908f8bd89ed6194053c1bd2660ac71f8267b9fd64b317be052cdba713e5c",
+  "poster": "artifacts/runs/take07/qa/marked06a.jpg",
+  "refs": {
+    "四组对照与复用方法": "docs/phone07/经验归档/index.html",
+    "片内逐句复看": "artifacts/delivery/一年前的电话-审看06a/逐句复看.html",
+    "实剪与原声": "docs/phone07/实剪与原声06a.md",
+    "逐镜复核": "docs/phone07/复核06a.md",
+    "修订经过": "artifacts/runs/take07/qa/repair_decisions.jsonl",
+    "归档核验": "docs/phone07/经验归档/核验.json",
+    "来源与许可": "docs/phone07/素材来源与署名.md"
+  },
+  "cards": [
+    {
+      "id": "ny6-phone-quiet-hello",
+      "title": "小声问一句，怎么听起来像喘不上气",
+      "stage": "声音",
+      "styles": [
+        "剧情短片",
+        "人物特写"
+      ],
+      "tags": [
+        "首句",
+        "气声",
+        "失业",
+        "年龄感",
+        "开头像老人",
+        "喘气",
+        "重读",
+        "气口",
+        "电话",
+        "声线",
+        "表演"
+      ],
+      "cues": [
+        "开头喘",
+        "首句气声",
+        "像老人",
+        "气声过重",
+        "声音显老",
+        "小声打电话",
+        "第一句太喘"
+      ],
+      "image": "artifacts/runs/take07/output/lookB/first.png",
+      "seen": "05 的“喂”刚收尾就能听见吸气，“明年这会儿”后又断开。用户听出了重病老人的感觉。只压低两处气声，嗓音和停顿还在。06a 让她轻声确认电话通了，一口气问完。迟疑留给 5.09 秒的“那我……还得找多久啊？”",
+      "use": "先说清她为什么小声。她怕家里人听见，得赶在开门前问清楚。保留原词，另找同一角色说家常话时的状态作参照。把听筒那端的回答和下一次追问都接上，听出哪一次停顿才缘于害怕。",
+      "test": "按原声、只收气声、整句重读三遍只听声音。每遍听到第二轮回答再停。确认年龄感、称呼和气息能接上，才按新录音重拍第一镜。首镜从 86 帧变为 71 帧，后面接原回答，检查嘴唇和接话位置。",
+      "limit": "这是对角色状态的听感。s04 同时改了参考组合、提示、标点和随机种子。不能归因于某个词或把 15 帧设成固定改量。仅本片内部对听，其他角色需另核声音授权。",
+      "refs": {
+        "05 开场": "artifacts/runs/take06/试听/原版开头.m4a",
+        "只收气声": "artifacts/runs/take06/work/start01/edited05.wav",
+        "整句重读": "artifacts/runs/take06/试听/首句重读.m4a",
+        "旧表演配置": "artifacts/runs/take05/voice/e01d.json",
+        "重读配置": "artifacts/runs/take06/voice/s04.json",
+        "首镜配置": "artifacts/runs/take07/motion/open07b/config.json",
+        "试音记录": "docs/phone06/听后记录.md"
+      }
+    },
+    {
+      "id": "ny6-phone-own-goodbye",
+      "title": "谁说“你先别挂”，谁来挂这通电话",
+      "stage": "叙事",
+      "styles": [
+        "剧情短片",
+        "人物特写"
+      ],
+      "tags": [
+        "跨时空",
+        "同一人",
+        "电话",
+        "反打",
+        "挂断",
+        "自己做决定",
+        "关心",
+        "收尾",
+        "呼应",
+        "对白"
+      ],
+      "cues": [
+        "你先别挂",
+        "我先挂",
+        "挂电话",
+        "电话挂断",
+        "结束通话",
+        "谁先挂"
+      ],
+      "image": "artifacts/runs/take07/qa/eatreply.jpg",
+      "seen": "05 到 74.29 秒结束时，手机还贴在一年后的她耳边。06a 在 40.82 秒先让当晚的她说“你先别挂”。分完蛋，她自己说“我先挂啦”，还想起对方说过“刚下班呢”，多叮嘱了一句“你也早点吃啊”。说完，给听者留了 18 帧反应，再切回手机落在钥匙旁。",
+      "use": "把这场戏开头最不敢做的事找出来。条件发生变化后，让同一个人亲口作决定。给她一句对另一端具体处境的回应，再让对方听完。最后拍清电话放下，观众就能跟着她回到桌边。",
+      "test": "先看 05 分完蛋后的最后两秒。再听 06a 的第 18、19 句和第 31 至 35 句，遮住字幕看右耳与左耳、灰毛衣与蓝挂绳。片中 77.04 至 77.79 秒留给听者，第 1867 帧切到放手机，79.50 秒再转向妈妈。",
+      "limit": "这通电话一直没断，第二声“喂”是在确认对方还在。“妈在呢”在这个情境下可能听成不方便再聊。保留另外两种试读作对照。十八帧是本片听者的动作长度。",
+      "refs": {
+        "05 结束处": "artifacts/delivery/一年前的电话-审看05/一年前的电话.mp4",
+        "挂机三稿对听": "artifacts/runs/take06/试听/对听.html",
+        "返修七镜": "artifacts/runs/take07/output/phoneClearB/一年前的电话.mp4",
+        "说话人与镜头": "artifacts/runs/take07/qa/full02/coverage.json",
+        "当晚与一年后": "artifacts/runs/take07/qa/full02/player-cues.json",
+        "旧镜沿用": "artifacts/runs/take07/qa/full02/kept.json"
+      }
+    },
+    {
+      "id": "ny6-phone-smile-order",
+      "title": "母女同框，女儿先等妈妈尝一口",
+      "stage": "动作",
+      "styles": [
+        "人物特写",
+        "剧情短片"
+      ],
+      "tags": [
+        "双人同框",
+        "先后",
+        "微表情",
+        "笑容",
+        "尾图",
+        "视线",
+        "点头",
+        "回弹",
+        "表演",
+        "母女"
+      ],
+      "cues": [
+        "等她点头",
+        "两人同时笑",
+        "两人对视",
+        "母女对视",
+        "相视而笑",
+        "双人反应",
+        "笑容同步"
+      ],
+      "image": "artifacts/runs/take07/qa/twoFacesB.jpg",
+      "seen": "同一张早餐参考图。both01 里女儿先笑，两人一起低头，原画快结束时又抬回起初的姿势，光也亮了。both02 先让妈妈咀嚼、压一下下巴，女儿等到她眼角有笑意才笑。剪到第 2387 帧，筷子已经放低。",
+      "use": "把两个人的动作写成一问一答。一个人等结果，另一个人用眼神或动作回答。让听到回答的人晚一点松下来。尾图牵回开头姿势时，另试一条只给起始图的短动作，比较结尾能不能停在新的状态。",
+      "test": "静音看完整两条原画。盯住妈妈的下巴、女儿的嘴角、最后的筷尖和窗光，再看 06a 的 95.17 秒到末帧。把检测漏掉的侧脸单列检查。记录谁先动，谁看见后才动。",
+      "limit": "第一次 113 帧，尾图权重 0.18，种子 7651。第二次 105 帧，未加尾图，种子 7849，表演指令也换了。属于两次选片，不能据此判断只有尾图影响结果。双脸漏检要直接看画面。",
+      "refs": {
+        "第一条原画": "artifacts/runs/take07/motion/both01/film.mp4",
+        "第一条配置": "artifacts/runs/take07/motion/both01/config.json",
+        "入选原画": "artifacts/runs/take07/motion/both02/film.mp4",
+        "入选配置": "artifacts/runs/take07/motion/both02/config.json",
+        "两人低头": "artifacts/runs/take07/qa/twoFacesA.jpg",
+        "侧脸回查": "artifacts/runs/take07/qa/full02/two-profiles.jpg",
+        "漏检范围": "artifacts/runs/take07/qa/full02/profile-check.json"
+      }
+    },
+    {
+      "id": "ny6-phone-sound-cause",
+      "title": "咬完煎蛋，哪儿来的一滴水",
+      "stage": "声音",
+      "styles": [
+        "剧情短片",
+        "生活近景"
+      ],
+      "tags": [
+        "动作拟音",
+        "多余音效",
+        "煎蛋",
+        "碗筷",
+        "环境声",
+        "咬合",
+        "晨光",
+        "声音收尾",
+        "鸟鸣"
+      ],
+      "cues": [
+        "收筷",
+        "碗筷声",
+        "筷子碰碗",
+        "咬到脆边",
+        "多出一声",
+        "多余的水声",
+        "结尾太空",
+        "无对白早餐"
+      ],
+      "image": "artifacts/runs/take07/qa/promise-full02.jpg",
+      "seen": "C 稿咬合后还有一下短响，听着像滴水。回看时没有对应动作。D 稿去掉原本为收筷截取的那一小段，碗沿声等到筷尖真的放低。D 和 E 的前 94.26 秒混音逐样本一致。E 稿再从这里引入远处鸟声，落碗仍然听得清。",
+      "use": "先闭眼数听到几件事。给每一声找画面里的动作或稳定的环境来源。咬合、收筷、碰碗分开定时，没发生的动作先去掉拟音。想留清晨的安静，选一个来自窗外的细声，让人继续看表情。",
+      "test": "从 91.30 秒依次听 C、D、E。看 93.54 秒附近妈妈咬到薄边的时刻和 98.63 秒附近筷尖碰碗的时刻。关掉循环看至末帧。对听 D 与 E 的末段，确认加上鸟鸣后还能否听清最后一声。",
+      "limit": "C 与 D 还改了全长、盘声和末镜，不能只根据整段响度比较。混音表的开始时间与听见主响的时刻有差别。音效仅供本片内部审看，跨片需重新选材和核验许可。",
+      "refs": {
+        "C 稿混音": "artifacts/runs/take07/work/cutC/mix.json",
+        "D 稿混音": "artifacts/runs/take07/work/cutD/mix.json",
+        "E 稿混音": "artifacts/runs/take07/work/cutE/mix.json",
+        "晨间试片": "artifacts/runs/take07/output/dayLookD/一年前的电话.mp4",
+        "声画落点": "docs/phone07/配音与水印.md",
+        "实听记录": "artifacts/runs/take07/qa/full02/heard.json",
+        "声效来源": "artifacts/runs/take07/assets/courtyard.json"
+      }
+    }
+  ],
+  "uses": {
+    "repair-range": {
+      "outcome": "调整",
+      "note": "06a 从交付文件查点头模糊，只替换 1778 至 1818 的 41 帧。核对别处 2347 帧的素材与源帧号，另核 AAC 数据、音频包时间和字幕。整片重编码后不声称其余视频像素相同。",
+      "proof": "artifacts/runs/take07/qa/full02/delta.json"
+    },
+    "keep-voice-change-shot": {
+      "outcome": "沿用",
+      "note": "首镜确定 s04 后才比较三次表演。open07a 出现错字，open07c 视线抬得过高，open07b 低眼问完。换表演时没有再改已定的这句问话。",
+      "proof": "artifacts/runs/take07/qa/repair_decisions.jsonl"
+    },
+    "ny6-phone-reversed-exchange": {
+      "outcome": "调整",
+      "note": "两端都进入暖色厨房后，冷暖已经分不开两个时期。第 24 至 29 镜保留两侧耳朵、发型和蓝挂绳的区分。第 35 句由当晚的她说完再给听者反应。",
+      "proof": "artifacts/runs/take07/qa/eatreply.jpg"
+    },
+    "answer-through-last-frame": {
+      "outcome": "沿用",
+      "note": "从妈妈要脆边煎蛋开始连看到片尾，分别检查电话是否放下、请饭有没有做到、碗声有没有落定。06a 静音与有声均到第 2387 帧。",
+      "proof": "artifacts/runs/take07/output/full02/playback.json"
+    },
+    "ny6-native-tokenizer": {
+      "outcome": "沿用",
+      "note": "从悉尼短样换到剧情片，逐次核对 19 个已完成原画的入口文件摘要、解码帧数和三项旧警告。三项均为 0。换了素材和驱动，不据此推断新旧画面逐帧相同。",
+      "proof": "artifacts/runs/take07/qa/full02/release1.json"
+    }
+  },
+  "batch": "20261229-douyin-newyear-06"
+}

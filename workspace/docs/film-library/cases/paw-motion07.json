@@ -1,0 +1,26 @@
+{
+  "id": "paw-motion07",
+  "title": "小猫的毕业考 · 落点版07",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "旧版反馈、导出帧与音轨。效果未发布验证。",
+  "movie": "artifacts/delivery/06-小猫的毕业考-落点版07/小猫的毕业考.mp4",
+  "intro": "逐帧保留地砖四处和坐垫一处落点，按砖面与织物特征追踪，撤掉无接触证据的印子。27 秒改为骤起的强烈女声惊叫。",
+  "poster": "artifacts/runs/cat07/final/grid.jpg",
+  "refs": {
+    "探测": "artifacts/runs/cat07/final/probe.json",
+    "复核": "docs/cat07/技术审片.md",
+    "轨迹": "artifacts/runs/cat07/qa/anchors.json"
+  },
+  "uses": {
+    "kitten-line-action": {
+      "outcome": "调整",
+      "note": "逐帧保留地砖四处和坐垫一处落点，按砖面与织物特征追踪，撤掉无接触证据的印子。27 秒改为骤起的强烈女声惊叫。",
+      "proof": "artifacts/runs/cat07/final/grid.jpg"
+    }
+  },
+  "batch": "20261229-douyin-wishes-01",
+  "cards": [],
+  "sha256": "db71281a39500371d3df209dedf2d9609c360124ded80b8d35cb89bf31291184"
+}

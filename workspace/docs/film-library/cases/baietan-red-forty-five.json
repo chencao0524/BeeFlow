@@ -1,0 +1,166 @@
+{
+  "id": "baietan-red-forty-five",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "45 秒 · 扶扇回望",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 25 日。本机完整解码四版，核对同一条音轨和两种标识。以原速、半速和同帧近看复核眼神、握扇、红船与接花。成片尚待用户观看。",
+  "sample": "artifacts/delivery/白鹅潭-借一点红-45秒-蜂羽映境.mp4",
+  "poster": "artifacts/runs/kapok-01/qa/封面.png",
+  "intro": "花旦向广彩盘借了一点朱红，点醒白狮。白狮还她一朵木棉，广彩盘上最后的留白才有了颜色。",
+  "refs": {
+    "主片": "artifacts/delivery/白鹅潭-借一点红-45秒-蜂羽映境.mp4",
+    "同一秒看两次表演": "artifacts/runs/kapok-01/qa/看狮-两种演法.mp4",
+    "接花回望": "artifacts/runs/kapok-01/qa/接花回眸-同格比较.mp4",
+    "原尺寸跟看": "artifacts/runs/kapok-01/qa/看片.html",
+    "母片解码记录": "artifacts/runs/kapok-01/qa/master-02-check.json",
+    "表演逐格核对": "artifacts/runs/kapok-01/qa/镜头回读-02.json",
+    "交付复核": "docs/qa-45.md",
+    "镜头与表演": "docs/花旦表演.md",
+    "同一艘船": "artifacts/runs/kapok-01/qa/同一艘船.jpg",
+    "角色参照": "artifacts/runs/kapok-01/images/dan-views.png",
+    "七处题签": "artifacts/runs/kapok-01/qa/七处题签.jpg",
+    "生成参数": "artifacts/runs/kapok-01/output/master-02/sources.json",
+    "机位和处理": "artifacts/runs/kapok-01/source/decision.json",
+    "修订记录": "artifacts/runs/kapok-01/qa/repair_decisions.jsonl",
+    "角标与题签留边": "artifacts/runs/kapok-01/qa/题签留边-02.png"
+  },
+  "uses": {
+    "quiet-gesture": {
+      "outcome": "沿用",
+      "note": "保留低眉、松手和回看三个先后分明的动作。俏皮留在想好办法、给白狮点睛的那一刻。用户指出轻佻的隔扇 06 仅在对照的左边。",
+      "proof": "artifacts/runs/kapok-01/qa/看狮-两种演法.mp4"
+    },
+    "gaze-then-smile": {
+      "outcome": "沿用",
+      "note": "木棉落稳时低眉，抬眼向白狮致谢，眼神停住再闭唇浅笑，中景保持同样的分寸。",
+      "proof": "artifacts/runs/kapok-01/qa/接花回眸-同格比较.mp4"
+    },
+    "moving-portrait-detail": {
+      "outcome": "调整",
+      "note": "第 578、601、626 格同一时刻比较三个版本，采用运动中的局部细节。转头时保持快门模糊，落眼后睫毛和反光重新清晰。",
+      "proof": "artifacts/runs/kapok-01/tests/compare-decide-life-a.png"
+    },
+    "master-gesture-registration": {
+      "outcome": "调整",
+      "note": "指尖与扇柄发生穿插时先回看高清原拍。只在静稳处调整速度即可避开断指，不必重新画手。",
+      "proof": "artifacts/runs/kapok-01/tests/fan-hd-contact-02.png"
+    },
+    "bow-foam-timing": {
+      "outcome": "沿用",
+      "note": "用船头相对岸线的运动复看来水、撞浪和后退的泡沫，同时看红带及袖口有没有跟着风动。",
+      "proof": "artifacts/runs/kapok-01/qa/同一艘船.jpg"
+    },
+    "craft-label": {
+      "outcome": "沿用",
+      "note": "七处题签在旁边报出文化名称，避免解释观众看得懂的动作。广彩瓷指向技艺，沙湾鱼灯标番禺民俗，木棉标广州市花。",
+      "proof": "artifacts/runs/kapok-01/qa/七处题签.jpg"
+    },
+    "two-prints": {
+      "outcome": "调整",
+      "note": "同次计算分四路。题签与水印可以分别保留或去掉，字幕间隔和音轨保持同步。",
+      "proof": "artifacts/runs/kapok-01/qa/交付回读-02.json"
+    },
+    "same-frame-review": {
+      "outcome": "调整",
+      "note": "以用户实际看到的剪辑作左侧参考，用完整片直接解码右侧。扶扇必须同时看手指和眉眼，窗口包含整个上身。接花选择同一时刻看眼白与唇角。",
+      "proof": "artifacts/runs/kapok-01/qa/镜头回读-02.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "hand-release-order",
+      "title": "松开道具的几格，先看连续原帧",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "真人表演",
+        "国风叙事"
+      ],
+      "tags": [
+        "手指",
+        "扇柄",
+        "握扇",
+        "道具",
+        "接触",
+        "运动模糊",
+        "调速",
+        "补帧",
+        "手部",
+        "松手"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "指尖离开道具时缺了一块",
+        "手指和扇柄粘在一起",
+        "推拉变速后手变形",
+        "拿起放下有残影",
+        "抬眼太急，松手像跳帧"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/fan-hd-contact-02.png",
+      "seen": "原拍里下方的一只手慢慢松开，指尖划过扇柄底端。为了赶上回望，第一遍在这里调速，几格补出的画面把黑色柄尖拖进了指腹。",
+      "use": "先对照原拍与调速后同一动作的开始、分开和脱离。原拍完整时，把时间的余量放到手还停稳的片头。从手指接触处到抬眼完成，逐一选用连续原画。保留手腕、袖口和耳坠的余势。",
+      "test": "放大看手离开前后是否能分清指尖、柄端和后面透出的袖子。原速看人为什么放开手，半速检查有没有撕裂、复影和突然加速。再看后一镜，确认手上仍拿着同一件东西，音乐落点没有变。",
+      "limit": "普通的快门模糊可以保留。只有原拍结构完整才适合这样处理。若原画本身少了手指、握错道具或方向相反，应换成另一条合格表演，或重拍接触动作。",
+      "refs": {
+        "失真的指尖": "artifacts/runs/kapok-01/tests/fan-hd-contact-01.png",
+        "原拍的连续十二格": "artifacts/runs/kapok-01/tests/release-finger-01.png",
+        "松手经过扇柄": "artifacts/runs/kapok-01/tests/fan-hd-contact-02.png",
+        "前后两场": "artifacts/runs/kapok-01/tests/still-water-hd-04.mp4",
+        "看两种演法": "artifacts/runs/kapok-01/qa/看狮-两种演法.mp4",
+        "第一次取样": "artifacts/runs/kapok-01/tests/still-water-hd-01-plan.json",
+        "最终取样": "artifacts/runs/kapok-01/source/decision.json",
+        "成片核验": "artifacts/runs/kapok-01/qa/镜头回读-02.json"
+      }
+    },
+    {
+      "id": "title-safe-vignette",
+      "title": "题签和水印分版时，把柔光也算进范围",
+      "stage": "交付",
+      "styles": [
+        "文化短片",
+        "国风叙事",
+        "品牌署名"
+      ],
+      "tags": [
+        "水印",
+        "题签",
+        "分版",
+        "角标",
+        "阴影",
+        "柔光",
+        "亮度",
+        "可读性",
+        "多个版本"
+      ],
+      "media": [
+        "live"
+      ],
+      "cues": [
+        "题签和水印没有碰在一起但画面变暗",
+        "同帧切换水印亮度变化",
+        "品牌区像素校验失败",
+        "无字版和有字版的天空不一样"
+      ],
+      "image": "artifacts/runs/kapok-01/qa/题签留边-02.png",
+      "seen": "第 271 格，白鹅潭的大字和角标明显分开，题签柔光底色却改变了角落的 9274 个像素。相邻的粤剧题签也伸到了角落。",
+      "use": "先在画面坐标里圈出含阴影的角标范围。分别检查字、线、纸、字形投影和环境底色。用实际画面试一次淡入、一次满亮和一次淡出。只把越界的底色在空白处平顺收住，所有带题签的版本共用。",
+      "test": "同一画格分别写出原片、仅水印、仅题签和两者都有。编码前逐像素比较角标内和角标外是否各自独立。压缩后再回读四个版本，核对图层形状、亮度和声音同步。",
+      "limit": "柔光留边的高度由实际位置决定。字形或长笔画已经进入角标区域时应重新排版。不同压缩上下文会产生细微色差，编码后独立测量。",
+      "refs": {
+        "原帧对照": "artifacts/runs/kapok-01/qa/题签留边-02.png",
+        "四个取样": "artifacts/runs/kapok-01/qa/题签留边-02.json",
+        "排版说明": "docs/题签.md",
+        "题签层": "artifacts/runs/kapok-01/source/inscription.py",
+        "四路输出": "artifacts/runs/kapok-01/source/folio.py",
+        "叠印后逐格记录": "artifacts/runs/kapok-01/qa/corner-with-labels-02.json",
+        "仅水印与原片": "artifacts/runs/kapok-01/qa/corner-without-labels-02.json"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-25",
+  "sha256": "cde0566aaba9ce051cf177e176690fccfb40f38464580bb5529ffba90538f72a"
+}

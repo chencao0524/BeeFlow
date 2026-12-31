@@ -1,0 +1,39 @@
+{
+  "id": "ny6-album",
+  "title": "第十二张照片",
+  "date": "2026-12-29",
+  "edition": "审看02",
+  "status": "制作复核",
+  "basis": "导出文件解码、抽帧，观众反馈待收。",
+  "movie": "artifacts/delivery/青禾跨年六条-审看02/02-第十二张照片/第十二张照片.mp4",
+  "intro": "相册里的歪照片与倾斜合影",
+  "refs": {
+    "制作记录": "docs/剪辑实录.md"
+  },
+  "cards": [
+    {
+      "id": "ny6-album-review",
+      "title": "相册里的歪照片与倾斜合影",
+      "tags": [
+        "跨年",
+        "镜头",
+        "第十二张照片"
+      ],
+      "stage": "动作",
+      "styles": [
+        "图文"
+      ],
+      "image": "artifacts/runs/take01/qa2/final2/grid.jpg",
+      "seen": "前十一张俯拍相似，右下角一张歪斜。",
+      "use": "以相册为叙述，回头时加快门声并在合影恢复相同倾斜方向。",
+      "test": "比较首帧、第五秒、关键转折和最后一帧，复查实际输出的时间戳。",
+      "limit": "面馆情景演绎，插镜不是同一碗。",
+      "refs": {
+        "解码": "artifacts/runs/take01/qa2/final2/check.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "8a072e864d25324e29296d4c84d846edca4dbbb6076839051a854abd235d0557",
+  "poster": "artifacts/runs/take01/qa2/final2/grid.jpg"
+}

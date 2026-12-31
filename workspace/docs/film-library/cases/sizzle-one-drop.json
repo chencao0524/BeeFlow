@@ -1,0 +1,51 @@
+{
+  "id": "sizzle-one-drop",
+  "title": "煎鸡蛋时，锅里噼里啪啦，到底谁在响？",
+  "edition": "Remotion 4.0.552 · 青禾 A",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "basis": "本机 1054 帧逐帧绘制，保留插入的试听空隙。声音为自制拟音，物理过程与质量比例为示意。",
+  "poster": "artifacts/delivery/02-Remotion/02-煎蛋的声音/封面-9x16.jpg",
+  "intro": "鸡蛋边沿的气泡先后破开。把蛋白里的水挑出来，经过热油中的振动，再回到耳朵听得到的声音。",
+  "refs": {
+    "交付复核": "artifacts/delivery/02-Remotion/02-煎蛋的声音/制片复核.md",
+    "成片解码": "artifacts/runs/motion-02/qa/qc01/2-result.json",
+    "前五秒": "docs/film/remotion/pilot.json",
+    "技术复盘": "docs/film/remotion/制作复盘.md"
+  },
+  "library_ids": [
+    "local-remotion-player",
+    "voice-qinghe-a"
+  ],
+  "cards": [
+    {
+      "id": "play-back-after-bubble",
+      "title": "把声音的答案再放一次，留出能听见的空隙",
+      "stage": "声音",
+      "styles": [
+        "美食微距",
+        "物理示意"
+      ],
+      "tags": [
+        "煎蛋",
+        "噼啪",
+        "气泡",
+        "拟音",
+        "解说停顿"
+      ],
+      "seen": "第一次观众只听噼啪声，第二次已有水汽、振动和破裂的画面印象。若直接接下一句就听不清。",
+      "use": "把关键声响和破裂动作放在同一帧表。录音停顿处加 32 帧，音乐退下，响声单独出现，再由主播收句。",
+      "test": "核对第 6 和第 19 帧。听第 918 到 951 帧，确认气泡声可分辨，结束没有演示用尾句。",
+      "limit": "合成声只说明过程。不能当具体食品的实录、测量或根据声响判定温度。",
+      "image": "artifacts/runs/motion-02/qa/qc01/2-board-2.jpg",
+      "refs": {
+        "同一帧表": "artifacts/runs/motion-02/source/pops.json",
+        "声轨": "artifacts/runs/motion-02/source/sound.py",
+        "视觉": "artifacts/runs/motion-02/source/fry.ts"
+      }
+    }
+  ],
+  "movie": "artifacts/delivery/02-Remotion/02-煎蛋的声音/煎蛋的声音.mp4",
+  "batch": "20261228-douyin-craft-01",
+  "sha256": "45d26b0b7a46a81cf4cdc7295200396b01dfa2a7879ebce8a819aaadfe48dec7"
+}

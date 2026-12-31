@@ -1,0 +1,268 @@
+{
+  "id": "baietan-fish-on-silk",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "45 秒 · 绣鱼版",
+  "date": "2026-12-25",
+  "status": "制作复核",
+  "basis": "依据用户提出的扇面、出鱼、提腕和眼角红斑问题，核对身段版、试合与绣鱼版第二次合成的同帧证据。尚未经过用户验收和戏曲专家审定。",
+  "movie": "artifacts/delivery/白鹅潭-借一点红-绣鱼版-45秒-蜂羽映境.mp4",
+  "poster": "artifacts/runs/kapok-fins-01/qa/逐镜-02/出扇.png",
+  "intro": "花旦抢在画师落笔前，借走扇沿的一点朱红。绣鱼先带观众游进扇中，又从船上的扇面跃出，化作一尾鱼灯。空下的金线陪那点红一路走到醒狮眼前。",
+  "refs": {
+    "四版看片": "artifacts/runs/kapok-fins-01/qa/看片.html",
+    "原速节选": "artifacts/runs/kapok-fins-01/qa/借一点红-改动节选-原速18秒.mp4",
+    "七处前后对照": "artifacts/runs/kapok-fins-01/qa/借一点红-前后对照-半速32秒.mp4",
+    "分镜": "docs/scripts/借一点红-绣鱼版.md",
+    "制作记录": "artifacts/runs/kapok-fins-01/README.md",
+    "成片复核": "docs/qa-绣鱼版.md",
+    "材料与参数": "artifacts/runs/kapok-fins-01/output/master-02/sources.json"
+  },
+  "uses": {
+    "first-picture-in-time": {
+      "outcome": "沿用",
+      "note": "第一帧用点睛时的题画，头 48 格与身段版相同。第二秒直接见扇入画。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/首帧.png"
+    },
+    "register-silk-inside-rim": {
+      "outcome": "调整",
+      "note": "只稳住内部图案还会留下波浪形旧边。入画时从没有扇的活动底片重新计算同一圈金线、鱼纹和投影。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/逐镜-02/入扇同位.jpg"
+    },
+    "shoulder-through-the-turn": {
+      "outcome": "调整",
+      "note": "保留腰肩和原持扇手，只换空手提起的一段。红绸从腰带同一点出发，随转身稍迟落下。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/逐镜-02/腰肩与水袖.jpg"
+    },
+    "wrist-through-lantern": {
+      "outcome": "调整",
+      "note": "转向最急的两格局部校正指尖。手腕越过后，衣袖与金线由不同的前后层负责。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/提腕袖口两次合成.jpg"
+    },
+    "contact-on-curved-lacquer": {
+      "outcome": "沿用",
+      "note": "保留第 661 格从珠变印的时位。重算金圈后单独查看红印从边缘露出的几格。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/逐镜-02/朱红接触.jpg"
+    },
+    "lead-the-eyeline": {
+      "outcome": "沿用",
+      "note": "团扇先亮出来，鱼越过圈后花旦才抬起目光。接鱼灯的大景后保留前版的游向。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/逐镜-02/扇到灯.jpg"
+    },
+    "silk-glint": {
+      "outcome": "调整",
+      "note": "轻微的丝线反光沿鱼身向后移动，鱼尾离绢时缩短留在绢面上的阴影。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/逐镜-02/离绢逐格.jpg"
+    },
+    "same-shape-cut": {
+      "outcome": "沿用",
+      "note": "原来的海水纹保留到舟行一镜，金线向上接到船舷和岸灯。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/逐镜-02/04.jpg"
+    },
+    "sleeve-reflection": {
+      "outcome": "调整",
+      "note": "快速挥扇带出了两道亮边，先用同一镜头稍后的水面补齐，再把袖、扇和朱红依次还原。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/扇扫水面-03.jpg"
+    },
+    "reflection-bridge": {
+      "outcome": "调整",
+      "note": "狮眼只借同帧邻近的金边，沿两根亮弧补去红斑，原有的木棉和灯影保持不动。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/逐镜-02/眼角同位.jpg"
+    },
+    "score-lock": {
+      "outcome": "沿用",
+      "note": "四版仍保留原来的 AAC 包，回读解码音轨和 45 秒长度。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/witness-02.json"
+    },
+    "mark-yuv-in-and-out": {
+      "outcome": "沿用",
+      "note": "25 处内部回看片里，裸画面输入和输出同时写明 BT.709 和有限范围。亮度偏差通过同一阈值复测。",
+      "proof": "artifacts/runs/kapok-fins-01/qa/逐镜-02/节奏检验.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "follow-the-gold-fillet",
+      "title": "用同一帧的金边补回狮眼反光",
+      "stage": "造型",
+      "styles": [
+        "文化短片",
+        "微距",
+        "戏曲"
+      ],
+      "tags": [
+        "狮眼",
+        "红斑",
+        "醒狮",
+        "金边",
+        "眼珠",
+        "反光",
+        "多余色块",
+        "漆面",
+        "木棉",
+        "细节修复",
+        "光斑"
+      ],
+      "cues": [
+        "狮眼",
+        "漆面反光",
+        "眼珠特写",
+        "眼角红斑",
+        "金边反光"
+      ],
+      "image": "artifacts/runs/kapok-fins-01/qa/逐镜-02/眼角同位.jpg",
+      "seen": "眼珠中间的木棉才开始绽放，右上角另一块朱红已经压住两根金线。只在全画面里筛红色，容易误删花蕊、扇上朱红和岸灯。",
+      "use": "用一小块稳定的漆面追踪弧线，分别记录沿着金线和离开金线的距离。顺着同一帧金边找一段干净纹理，把亮边、旁边的暗槽和第二根细光一起补回。只在缺口前后调亮度，保留中央花朵。",
+      "test": "首帧、转动最快的一帧、最后一帧都要看两条弧。修补前后逐帧比较禁止改动的花心。导出后再量原斑块附近连成一片的红色区域，看有没有落单的闪点。",
+      "limit": "适用于相邻位置材质相同、能追住的硬质轮廓。倒影中有人移动、灯光经过或者有真实纹样时，先判明反光来源。这里的色彩筛选值只对本片局部有效。",
+      "refs": {
+        "近景及前后镜": "artifacts/runs/kapok-fins-01/qa/逐镜-02/狮眼与木棉.jpg",
+        "补弧脚本": "artifacts/runs/kapok-fins-01/source/onyx.py",
+        "金边追踪": "artifacts/runs/kapok-fins-01/work/lacquer-01.json",
+        "原画检验": "artifacts/runs/kapok-fins-01/qa/lacquer-02.json",
+        "成片测量": "artifacts/runs/kapok-fins-01/qa/细节检验-02.json"
+      }
+    },
+    {
+      "id": "fish-leaves-the-stitches",
+      "title": "让观众看见鱼从针脚里游出来",
+      "stage": "动作",
+      "styles": [
+        "文化短片",
+        "刺绣",
+        "戏曲"
+      ],
+      "tags": [
+        "出鱼",
+        "鱼灯",
+        "刺绣",
+        "游鱼",
+        "扇面",
+        "团扇",
+        "脱离",
+        "道具变形",
+        "尾鳍",
+        "双影",
+        "影子",
+        "广绣"
+      ],
+      "cues": [
+        "绣鱼",
+        "鱼游出来",
+        "跃出扇面",
+        "鱼灯",
+        "跃出",
+        "越过扇缘"
+      ],
+      "image": "artifacts/runs/kapok-fins-01/qa/逐镜-02/出扇.png",
+      "seen": "如果绣鱼在扇子送到镜头前才出现，观众很难分辨它从哪里来。重做后，在笔尖下就能看见鱼。它先随绢面一起移动，鱼须率先越过金线，鱼尾慢一步，绢面上还留着投影。",
+      "use": "先把鱼眼、牡丹和浪尖钉在同一块绢面上。头部先抬起，再沿脊背向尾鳍传递弯曲，影子落回原来的绢面。第一次跟鱼进入绣景，回到船上仍保留绣鱼。第二次让它整条离开并化灯，原位只剩浅线。朱红单独跟踪。",
+      "test": "遮住下一镜，只看越圈前后十二格，能否指出鱼从哪一针开始动。再看相邻景别，查鱼头朝向、须和圈的前后关系、拖尾是否还有第二条实鱼、鱼离开后扇面还剩什么。",
+      "limit": "底线是这次故事的选择。若角色第一次就离开原物，后镜不得无故再出现完整图案。微距取景的鱼身尺度和投影需按实际镜头重测。",
+      "refs": {
+        "入画对照": "artifacts/runs/kapok-fins-01/qa/逐镜-02/入扇同位.jpg",
+        "第一次游起": "artifacts/runs/kapok-fins-01/qa/逐镜-02/离绢逐格.jpg",
+        "第二次起跃": "artifacts/runs/kapok-fins-01/qa/逐镜-02/鱼灯逐格.jpg",
+        "离绢动作": "artifacts/runs/kapok-fins-01/source/trespass.py",
+        "绣线运动": "artifacts/runs/kapok-fins-01/source/gilt.cpp",
+        "化灯接片": "artifacts/runs/kapok-fins-01/source/lanternlift.py",
+        "扇面材料": "artifacts/runs/kapok-fins-01/prompts/silk-water.txt",
+        "首次试合": "artifacts/runs/kapok-fins-01/qa/首跃-01.jpg"
+      }
+    },
+    {
+      "id": "one-rim-one-exposure",
+      "title": "快挥团扇时，金边只留一道",
+      "stage": "转场",
+      "styles": [
+        "文化短片",
+        "戏曲",
+        "刺绣"
+      ],
+      "tags": [
+        "扇子",
+        "圆弧",
+        "团扇",
+        "扇子模糊",
+        "扇沿",
+        "双边",
+        "过渡",
+        "重影",
+        "运动模糊",
+        "倒影",
+        "快门"
+      ],
+      "cues": [
+        "扇沿",
+        "挥扇",
+        "扇缘",
+        "团扇侧转",
+        "亮扇",
+        "扇面"
+      ],
+      "image": "artifacts/runs/kapok-fins-01/qa/逐镜-02/入扇同位.jpg",
+      "seen": "旧扇的金边随绢面扭动。只盖上新的圆扇，在高速侧转时还是会露出旧扇的一条浅边。第 349、350 格的江面倒影最容易暴露它。",
+      "use": "先找一段没有旧道具遮挡的背景。瓷面可以关掉原扇层，江面借用同镜第 354、355 格的空水面，按倒影对准。将一整圈金边、绢面和手柄按同一透视投影。只在同一镜内积算曝光，镜头切换时重新采样。慢下来的过程保住鱼眼，快挥时保留适量方向性模糊。",
+      "test": "把第一个露边的时刻和扇子放平的时刻都放大。沿外圈逐段找第二道亮边，留意金圈在扇柄、朱红和水袖交界处是否截断。用同位裁切检验圆扇近景和斜拍时的椭圆轮廓。",
+      "limit": "第 354、355 格的水面只适合本片这一次扫扇。船位变化、倒影不稳或有人经过时需要另找底片。椭圆偏差只帮助定位，不能据此要求斜拍的扇面呈正圆。",
+      "refs": {
+        "侧转前": "artifacts/runs/kapok-fins-01/qa/扇扫水面-01.jpg",
+        "侧转后": "artifacts/runs/kapok-fins-01/qa/扇扫水面-03.jpg",
+        "点睛金边": "artifacts/runs/kapok-fins-01/qa/逐镜-02/扇缘同位.jpg",
+        "江面处理": "artifacts/runs/kapok-fins-01/source/riverwash.py",
+        "扇圈与绢面": "artifacts/runs/kapok-fins-01/source/hoop.cpp",
+        "实片量测": "artifacts/runs/kapok-fins-01/qa/细节检验-02.json"
+      }
+    },
+    {
+      "id": "open-wrist-lift-cuff",
+      "title": "翻腕先看空手，再看被它挡住的袖口",
+      "stage": "动作",
+      "styles": [
+        "人物表演",
+        "戏曲",
+        "文化短片"
+      ],
+      "tags": [
+        "左手",
+        "空手",
+        "手指变长",
+        "翻腕方向",
+        "水袖",
+        "身段",
+        "金线穿帮",
+        "遮挡",
+        "衣袖",
+        "珠穗",
+        "飘带",
+        "兰花指"
+      ],
+      "cues": [
+        "提腕",
+        "转腕",
+        "侧掌",
+        "翻腕",
+        "空手",
+        "兰花指",
+        "提袖"
+      ],
+      "image": "artifacts/runs/kapok-fins-01/qa/逐镜-02/提腕同位.jpg",
+      "seen": "起势时手指垂得过长，随后腕部转向和收势相冲。第一遍换手后，原来被遮住的金线透到了裸腕上。成片还需复查手腕经过肩线的中间几格。",
+      "use": "在腰际、提肘、侧掌和舒指时各留一张定位画格。从两条连续试拍里选择起手和收势，保留两端的手掌方向与腕宽。把前臂和第一层白袖作为同一前景。手臂抬高后，才让同镜其他时候拍到的肩头绣纹露出来。腰后的绸带跟着束点走，带尾稍后才落下。",
+      "test": "先遮住持扇手，看空手的手背、指根和小臂是否朝同一方向展开。再只看腕下的袖口，检查肩部金线、原指尖和江灯有无残影。逐格查过 605、606 格，还要连着看回到 623 格的速度。",
+      "limit": "侧掌会遮住一部分手指。不要为了逐帧看齐五个指尖去拉长手指。这次手势用于短片表演，粤剧教学还需专业演员核对。",
+      "refs": {
+        "初合与再合": "artifacts/runs/kapok-fins-01/qa/提腕袖口两次合成.jpg",
+        "翻腕逐格": "artifacts/runs/kapok-fins-01/qa/逐镜-02/翻腕逐格.jpg",
+        "整段动作": "artifacts/runs/kapok-fins-01/qa/逐镜-02/09.mp4",
+        "动作提示": "artifacts/runs/kapok-fins-01/prompts/orchid-lift.txt",
+        "起手参数": "artifacts/runs/kapok-fins-01/work/lift-lotus-hi/config.json",
+        "收势参数": "artifacts/runs/kapok-fins-01/work/lift-arc-hi/config.json",
+        "指尖与腕线": "artifacts/runs/kapok-fins-01/source/softturn.py",
+        "前后遮挡": "artifacts/runs/kapok-fins-01/source/selvage.py",
+        "衣绦": "artifacts/runs/kapok-fins-01/source/ribbons.py"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "sha256": "2267508b4c706724d6e68dba96f4cc15ab10f5d52dcbc6be96496b49c7e0ddee"
+}

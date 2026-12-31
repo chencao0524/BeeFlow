@@ -1,0 +1,128 @@
+{
+  "id": "baietan-kapok-banks",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "真实岸线与回望沙面",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 24 日，第一遍实景合成试段共 189 帧，已解码复核。核实了 2 张白天实景和 7 张夜景。用于指导新镜头构图及遮挡，未代表用户或对外使用验收。",
+  "sample": "artifacts/runs/kapok-01/tests/two-banks-01.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/two-banks-film01.png",
+  "intro": "一条江两面看。蓝调时刻让建筑只出现一次，镜头转向花旦时，换到沙面的灯光。抬眼之前，手腕先穿过一盏灯。",
+  "refs": {
+    "两岸实拍与试光对照": "artifacts/runs/kapok-01/qa/取景核对.html",
+    "摄影与许可说明": "docs/沿江取景.md",
+    "实景合成试剪": "artifacts/runs/kapok-01/tests/two-banks-01.mp4",
+    "完整动作抽帧": "artifacts/runs/kapok-01/tests/two-banks-film01.png",
+    "半速看接片": "artifacts/runs/kapok-01/tests/shores-half-01.mp4",
+    "实际分层": "artifacts/runs/kapok-01/tests/hold-bank-a.jpg",
+    "手与水袖": "artifacts/runs/kapok-01/tests/hands-fixed.jpg",
+    "镜头检查": "artifacts/runs/kapok-01/qa/pre-quay-01.json"
+  },
+  "uses": {
+    "shoreline-heading": {
+      "outcome": "调整",
+      "note": "保留已测出左移 179.34 的真实运动轨迹，换成按实拍布置的完整远岸。新岸线须单独查方向。",
+      "proof": "artifacts/runs/kapok-01/qa/crossing-heading.json"
+    },
+    "occluder-order": {
+      "outcome": "调整",
+      "note": "自动分层漏掉扬袖中段的手腕，修正前景次序后按原动作逐格核对。",
+      "proof": "artifacts/runs/kapok-01/tests/hands-fixed.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "river-sightline",
+      "title": "真实地点拍正反打，先把两岸分开",
+      "stage": "造型",
+      "styles": [
+        "城市风光",
+        "国风叙事",
+        "微缩实景"
+      ],
+      "tags": [
+        "城市地标",
+        "实景底图",
+        "夜景",
+        "实拍",
+        "反打",
+        "沿江",
+        "河流",
+        "地点还原",
+        "日转夜"
+      ],
+      "media": [
+        "vista",
+        "live"
+      ],
+      "cues": [
+        "不像当地",
+        "沿江景色不对",
+        "地标重复",
+        "反打还是同一栋楼",
+        "城市夜景",
+        "实景底色"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/quay-joined-02.jpg",
+      "seen": "原镜把多栋临水高楼省成两栋，又把沙面对岸画成连排骑楼。对照同年的远景和游船夜照可见，折面、椭圆开口、背后高楼的相对关系稳定，投影颜色却随日子变化。",
+      "use": "先按镜头方向分开两岸。选能还原建筑轮廓、距离和水线的一张实景作远景底片，再找同方向夜景定亮度、光色和倒影。把拍摄日期、报道日期和许可分开记。保留正片的船头浪和表演，按人物遮挡重算远岸和远水，在光线接到近水前衰减。",
+      "test": "第一张先对上屋角、轮廓最高点和水线。拖动日景和试光的分界，看主体是否漂移。查每次回拍和非主镜头的窗外景，最后抽整片跟踪地标，回看未匹配的角度。",
+      "limit": "一张正面图只能校准近似机位。环绕、低飞或大视差要补机位，不能把同一张底片翻面。新闻照片可作内部勘景线索，不直接推定可商用，档案另记许可边界。",
+      "refs": {
+        "两岸实拍与试光对照": "artifacts/runs/kapok-01/qa/取景核对.html",
+        "摄影与许可说明": "docs/沿江取景.md",
+        "实景合成试剪": "artifacts/runs/kapok-01/tests/two-banks-01.mp4",
+        "完整动作抽帧": "artifacts/runs/kapok-01/tests/two-banks-film01.png",
+        "半速看接片": "artifacts/runs/kapok-01/tests/shores-half-01.mp4",
+        "实际分层": "artifacts/runs/kapok-01/tests/hold-bank-a.jpg",
+        "手与水袖": "artifacts/runs/kapok-01/tests/hands-fixed.jpg",
+        "镜头检查": "artifacts/runs/kapok-01/qa/pre-quay-01.json"
+      }
+    },
+    {
+      "id": "wrist-through-lantern",
+      "title": "拂袖越过灯笼，保住短暂露出的手腕",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "微缩实景",
+        "城市风光"
+      ],
+      "tags": [
+        "水袖",
+        "手指",
+        "遮挡",
+        "漏手",
+        "纱",
+        "分层",
+        "灯笼",
+        "人物边缘",
+        "蒙版"
+      ],
+      "media": [
+        "live",
+        "life"
+      ],
+      "cues": [
+        "抠图丢了手",
+        "袖口破洞",
+        "手突然消失",
+        "灯笼穿过手",
+        "半透明的袖子"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/hands-fixed.jpg",
+      "seen": "只圈人、扇、衣袖和灯笼，分层在动作中段会丢掉快速向上的手，最明显的是 369 和 371 格。静看前后两个姿势都发现不了。",
+      "use": "先量手腕在原片经过的路径，标出它第一次离袖、穿灯和重新收回的时刻。只在该小范围，以暖肤色与背景的差异补前景，给白纱和掌心不同的透光量。",
+      "test": "对照源动作、第一轮和修复后同一串帧。手掌挡灯时灯要退后，手穿出袖时能看清皮肤，饰物和灯穗不能一起粘回。",
+      "limit": "当肤色与灯、木构或背景同色，须以单独手部轨迹和遮挡边界为主。原视频缺手、指节本已错位时，回到源动作重拍。",
+      "refs": {
+        "同帧可见问题": "artifacts/runs/kapok-01/tests/quay-eyeline-01.jpg",
+        "原始轨迹": "artifacts/runs/kapok-01/tests/hand-raw.png",
+        "修正连续动作": "artifacts/runs/kapok-01/tests/hands-fixed.jpg",
+        "试段": "artifacts/runs/kapok-01/tests/two-banks-01.mp4"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "dbddc6fdae1bbf0de1b4897ceee0c45d6d98bbe1a173bf7620901b8e2f5f4ad9"
+}

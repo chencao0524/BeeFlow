@@ -1,0 +1,42 @@
+{
+  "id": "qinghe-category-blush-08",
+  "title": "腮红落点与脸颊的视觉变化",
+  "edition": "青禾 A 版 · 三段出镜重拍",
+  "status": "制作复核",
+  "basis": "按最终交付的 1240 帧实测。以原有头像和录音摘要、逐段画面、出镜窗口的最终解码、完整播放和字幕对照为证。未引用用户评价或播放效果。",
+  "movie": "artifacts/delivery/青禾电台-宠物运动美妆九条-A版/08-同色腮红/青禾电台-腮红落点.mp4",
+  "poster": "artifacts/runs/category-02/qa/recheck/p8-2-vs-r8-2-1/compare.jpg",
+  "intro": "第一、二段初拍有声、头部活动，嘴几乎不动。第三段本来能对上声，但衣服出现了不该有的字。用同一段干声截取对应时刻比较。",
+  "refs": {
+    "上排初拍与下排成片": "artifacts/runs/category-02/qa/recheck/p8-2-vs-r8-2-1/compare.jpg",
+    "第一段口型": "artifacts/runs/category-02/qa/recheck/p8-1-vs-r8-1-1/compare.jpg",
+    "第三段全窗": "artifacts/runs/category-02/qa/recheck/p8-3-vs-r8-3-1/compare.jpg",
+    "原衣服上的伪字": "artifacts/runs/category-02/qa/full-view/p8-3-trigger.jpg",
+    "重拍衣服和眉眼": "artifacts/runs/category-02/qa/full-view/r8-3.jpg",
+    "对照方法": "artifacts/runs/category-02/source/same_talk.py",
+    "原音与时间范围": "artifacts/runs/category-02/work/live/timeline8.json",
+    "成片全窗匹配": "artifacts/runs/category-02/qa/master1/matched8.json",
+    "段落复核": "docs/category02/复核/08.md"
+  },
+  "uses": {
+    "qinghe-silent-take": {
+      "outcome": "沿用",
+      "note": "原声不变时，首段开口幅度从 0.01210 到 0.13486，第二段从 0.00179 到 0.18353。量的是原始初拍和成片解码的内唇距离第 95 与第 5 百分位之差，以双眼外角距离归一。结合“把”“拍”闭唇检查，两段整句偏移均为 0，分窗最大 1 帧。",
+      "proof": "artifacts/runs/category-02/qa/recheck/p8-2-vs-r8-2-1/compare.json"
+    },
+    "qinghe-full-window-check": {
+      "outcome": "沿用",
+      "note": "第三段原衣服持续出现伪字。整段重拍后审查了落在成片里的 97 帧，粉衣没有多余笔画，微笑停顿与结尾保留。",
+      "proof": "artifacts/runs/category-02/qa/full-view/r8-3.jpg"
+    },
+    "qinghe-record-first": {
+      "outcome": "沿用",
+      "note": "同一段录音、头像摘要和出镜时段相同才比较。各段按干声的六个连续时间区间取响度峰值所在帧，同一位置并排看，避免挑帧。",
+      "proof": "artifacts/runs/category-02/qa/recheck/p8-1-vs-r8-1-1/compare.json"
+    }
+  },
+  "batch": "20261227-qinghe-shorts-09",
+  "date": "2026-12-28",
+  "cards": [],
+  "sha256": "33ee8b830bd0cb8b16bfe39ac228367361c32f7158e9823a31fb66ec081aa00e"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kitten-line-29",
+  "title": "小猫的毕业考，能走出这条毯子吗？",
+  "date": "2026-12-29",
+  "edition": "审看版",
+  "status": "制作复核",
+  "basis": "本地抽帧与解码，用户评价待收。",
+  "movie": "artifacts/delivery/06-小猫的毕业考/小猫的毕业考.mp4",
+  "intro": "小猫能走出毛毯吗",
+  "refs": {
+    "复核": "docs/film/06-交付复核.md"
+  },
+  "cards": [
+    {
+      "id": "kitten-line-action",
+      "title": "小猫能走出毛毯吗",
+      "tags": [
+        "动作",
+        "小猫的毕业考"
+      ],
+      "stage": "动作",
+      "styles": [
+        "实拍"
+      ],
+      "image": "artifacts/qa/review29-06/grid.jpg",
+      "seen": "猫先探头再站起，靠近镜头时短暂失焦。",
+      "use": "保留同一连续镜头，跨过毯边后再盖章，印章靠左避开脸。",
+      "test": "并排核对首帧、转折与结果，再从播放器跳转末五秒看收尾。",
+      "limit": "素材演绎，不声称是这只猫生平第一次。",
+      "refs": {
+        "探测": "artifacts/qa/review29-06/probe.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-wishes-01",
+  "sha256": "25160b90f6db2365225b76b498f3bf9b6176d5e4b266764b97737eb1fbe76f00",
+  "poster": "artifacts/qa/review29-06/grid.jpg"
+}

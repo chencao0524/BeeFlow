@@ -1,0 +1,195 @@
+{
+  "id": "science-duet-01",
+  "title": "原来如此 · 五条科普双女声对听",
+  "edition": "原题与原开场 · 56 秒开场和结尾对照",
+  "status": "制作复核",
+  "basis": "五题各两版共 9302 帧，十条成片逐条复听。比较片 1684 帧。用户选择与发布反馈待验。",
+  "movie": "artifacts/delivery/原来如此-五条双配音对比/先听这条-双女声对比56秒.mp4",
+  "poster": "artifacts/delivery/原来如此-五条双配音对比/01-日历/封面-3x4.jpg",
+  "intro": "青禾 K 和 Serena 各讲五个原稿故事。先比三个开场，再比两个结尾，单题可在离线页隐藏音色、切换成片与纯人声。",
+  "refs": {
+    "双女声对听": "artifacts/delivery/原来如此-五条双配音对比/双女声对听.html",
+    "逐条复核": "docs/qa-原来如此双女声.md",
+    "工程": "artifacts/runs/calendar-qinghe-03/README.md",
+    "采集与来源": "artifacts/runs/calendar-qinghe-03/refs/README.md",
+    "五题开场": "artifacts/runs/calendar-qinghe-03/qa/final/opening.jpg",
+    "音乐与人声": "artifacts/runs/calendar-qinghe-03/qa/final/audit.json",
+    "快听切点": "artifacts/runs/calendar-qinghe-03/qa/final/sampler.json",
+    "手机预览": "artifacts/runs/calendar-qinghe-03/qa/final/screen-mobile.jpg",
+    "五题发布材料": "artifacts/delivery/原来如此-五条双配音对比/五条抖音发布文案.txt"
+  },
+  "uses": {
+    "replay-selected-voice": {
+      "outcome": "调整",
+      "note": "用既定合成试音和同声线的旧干声引导整段重读，青禾与对照女声分别保存条件与读法。",
+      "proof": "artifacts/runs/calendar-return-01/配音与水印.md"
+    },
+    "presenter-question-reveal": {
+      "outcome": "调整",
+      "note": "日历给猜年份留出一拍，27.83 秒出现 2038。闪存的备份提醒采用另一种收尾。",
+      "proof": "artifacts/runs/calendar-return-01/配音与水印.md"
+    },
+    "qh-two-reads": {
+      "outcome": "调整",
+      "note": "先听每题的同一句，再保留完整干声和混音各一对，核对连续讲解时的声线和自然气口。",
+      "proof": "artifacts/delivery/原来如此-五条双配音对比/双女声对听.html"
+    },
+    "qh-track-matrix": {
+      "outcome": "调整",
+      "note": "五题各两版，同一题的视频流与音乐、拟音分别一致，人声不同。回读十个片子的轨道和音画起点。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/audit.json"
+    },
+    "bed-minus-narration": {
+      "outcome": "调整",
+      "note": "本次以分轨摘要校验背景完全一致，编码后用 204 个窗口比对人声位置。",
+      "proof": "artifacts/runs/calendar-qinghe-03/source/audit.py"
+    },
+    "one-measure": {
+      "outcome": "调整",
+      "note": "把前两秒、五秒作为看片位置。先给具体场景和第一处线索，不按秒数重写原句。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/opening.jpg"
+    },
+    "vertical-logo-phone-width": {
+      "outcome": "沿用",
+      "note": "按 312 像素宽放置标识，纸页划过亮区再查描边和可读性。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/calendar-logo.png"
+    },
+    "calendar-register-grid": {
+      "outcome": "沿用",
+      "note": "两页只保留一套清晰日期，对齐月份和生日，另查农历与假期。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/story1.jpg"
+    },
+    "page-turn-ring-depth": {
+      "outcome": "调整",
+      "note": "换抽屉和纸张背景，装订环遮挡仍按翻页方向处理。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/seq1.jpg"
+    },
+    "wave-arrival-clock": {
+      "outcome": "调整",
+      "note": "重读改变节拍，同一时钟上依次是纵波抵站、近屋横波、消息送达、远屋横波。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/physics.json"
+    },
+    "integrated-train-stop": {
+      "outcome": "沿用",
+      "note": "停车示意段第 576 到 599 帧，速度积分不变，列车保持停止。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/physics.json"
+    },
+    "hoop-orthographic-opening": {
+      "outcome": "调整",
+      "note": "保留约 24 厘米的球，用 30、45、60 度三个入筐方向依次对照。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/story4.jpg"
+    },
+    "restore-ball-in-shot": {
+      "outcome": "沿用",
+      "note": "用接近、变换视角和过网的连帧检查球体与篮圈的相对位置。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/seq4.jpg"
+    },
+    "flash-photo-readback": {
+      "outcome": "调整",
+      "note": "开头见热气球照片，走进芯片后拿一个颜色分量做示例，结尾拼回同一张图。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/story5.jpg"
+    },
+    "per-episode-release": {
+      "outcome": "调整",
+      "note": "把每题的两版成片、两条纯人声、两张封面和发布字段由同一记录联动。",
+      "proof": "artifacts/runs/calendar-qinghe-03/qa/final/pack.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "equal-bed-voice-audition",
+      "title": "两位女声读同一篇稿，听清语气差异前先校平响度",
+      "stage": "声音",
+      "styles": [
+        "科普短片",
+        "信息图"
+      ],
+      "tags": [
+        "双女声",
+        "同稿",
+        "主播",
+        "连读",
+        "气口",
+        "盲听",
+        "配音",
+        "响度",
+        "音色",
+        "机械感",
+        "真人感"
+      ],
+      "cues": [
+        "女声",
+        "对听",
+        "比较音色",
+        "青禾",
+        "播音腔",
+        "讲解配音",
+        "自然语气",
+        "注意停连"
+      ],
+      "image": "artifacts/runs/calendar-qinghe-03/qa/final/screen-desktop.jpg",
+      "seen": "早期用户反馈配音像机器，结尾听起来太平。对同稿的两次自然演绎逐字卡点，容易切断连读。若一版更响，听者还容易把音量和表现力混在一起。",
+      "use": "先定听众和说话意图，各自完整演绎，整段听完再取舍。共用同一视频流、音乐和拟音，只在低能量的句间调留白，保留说话人自己的连读和重音。五对成片的综合响度相差最多 0.1 LU。短片按题先放 A 再放 B，另备隐藏顺序、原位切换和只听人声的对听页。",
+      "test": "先关画面，按原速听开头、转折和收尾，复核长数字、问答之间的等待和尾音。再看混音，注意提示音、配乐和答案的先后。逐对比视频和背景分轨摘要，回读编码后的响度与总时长，再换一种顺序盲听。差距过大就重演一句，前后连着复听。",
+      "limit": "同一组只比较同文案的两种演绎。音色和表演会同时变化，用户偏好留待听审。响度、转写和音高都无法给真人感打分。若台词时长差太大，先重读，别用变速硬塞。声线使用范围按各自来源核定。",
+      "refs": {
+        "对听和盲选": "artifacts/delivery/原来如此-五条双配音对比/双女声对听.html",
+        "A 日历原声": "artifacts/delivery/原来如此-五条双配音对比/01-日历/A-青禾-日历-纯人声.m4a",
+        "B 日历原声": "artifacts/delivery/原来如此-五条双配音对比/01-日历/B-轻快女声-日历-纯人声.m4a",
+        "演绎和气口": "artifacts/runs/calendar-return-01/配音与水印.md",
+        "句间剪点": "artifacts/runs/calendar-qinghe-03/source/b_side.py",
+        "混音": "artifacts/runs/calendar-qinghe-03/source/faders.py",
+        "回读": "artifacts/runs/calendar-qinghe-03/qa/final/audit.json",
+        "宽窄屏播放": "artifacts/runs/calendar-qinghe-03/qa/final/ui-mobile.json"
+      }
+    },
+    {
+      "id": "preserve-original-hook",
+      "title": "让画面先提问，给原稿的第一句话留出时间",
+      "stage": "叙事",
+      "styles": [
+        "科普短片",
+        "信息图"
+      ],
+      "tags": [
+        "原稿",
+        "黄金前三秒",
+        "首句",
+        "标题",
+        "脚本",
+        "悬念",
+        "前两秒",
+        "五秒完播率",
+        "开场",
+        "信息图"
+      ],
+      "cues": [
+        "黄金前三秒",
+        "原稿",
+        "开场",
+        "改稿",
+        "前两秒",
+        "抓停留",
+        "标题",
+        "脚本"
+      ],
+      "image": "artifacts/runs/calendar-qinghe-03/qa/final/opening.jpg",
+      "seen": "原提案把翻到旧挂历写成一个小惊喜。上一版改成简短的概括句，用户更喜欢原话。若为赶两秒把“恭喜你”拿掉，语句里的情感也跟着消失了。",
+      "use": "把原题、原句和与它对应的动作写在一起。对照图上排是 1 秒，下排约 4.73 秒。日历先让人看见旧年份再摞上新页，地铁先出速度和里程再给心算结果。第一句保持口语节奏，允许画面先把问题递给观众。",
+      "test": "用同一份原稿先试开场，静音看第 1 秒能否说出现在好奇什么，再看第 5 秒附近有没有一个新线索。按原速闭眼听一遍，核对原句中的情境、轻重和转折是否还在。首句未讲完时，先调镜头和题字，再决定是否需要改词。",
+      "limit": "这项检查只验证表达和动作。需要更正事实或提醒风险时及时说明并记录。用户对旧稿的评价不能当作本版认可，真实的跳出、完播和转发只看发布后的数据。",
+      "refs": {
+        "原题和首句": "docs/原来如此-改版记录.md",
+        "逐秒脚本": "docs/scripts/C1-return.md",
+        "日历成片": "artifacts/delivery/原来如此-五条双配音对比/01-日历/A-青禾-日历.mp4",
+        "心算成片": "artifacts/delivery/原来如此-五条双配音对比/03-地铁/A-青禾-地铁.mp4",
+        "旧版首句": "docs/scripts/日历-首版.md",
+        "逐项复核": "docs/qa-原来如此双女声.md",
+        "取帧": "artifacts/runs/calendar-qinghe-03/source/learn_return.py"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "sha256": "dfef8cad8cbd70990337d29c9596e3557cd859d6ee8c56e6163bc6030222fd43"
+}

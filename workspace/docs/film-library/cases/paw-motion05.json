@@ -1,0 +1,26 @@
+{
+  "id": "paw-motion05",
+  "title": "小猫的毕业考 · 闯祸版05",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "原版定格用户反馈，修订版逐帧缩图、首尾实帧与解码，听感待验。",
+  "movie": "artifacts/delivery/06-小猫的毕业考-闯祸版05/小猫的毕业考.mp4",
+  "intro": "保留前17秒跨毯，改用连续实动。原有猜题卡导致动作中断，删除题卡，把年份叠进画面。枕头视角开眼六帧，猫已站在胸前，尖叫与后撤紧接，最后反切摊睡。快节奏效果尚无发布数据。",
+  "poster": "artifacts/runs/cat05/final/grid.jpg",
+  "refs": {
+    "探测": "artifacts/runs/cat05/final/probe.json",
+    "复核": "docs/cat05/技术审片.md",
+    "睁眼": "artifacts/runs/cat05/qa/eye.jpg"
+  },
+  "uses": {
+    "kitten-line-action": {
+      "outcome": "调整",
+      "note": "保留前17秒跨毯，改用连续实动。原有猜题卡导致动作中断，删除题卡，把年份叠进画面。枕头视角开眼六帧，猫已站在胸前，尖叫与后撤紧接，最后反切摊睡。快节奏效果尚无发布数据。",
+      "proof": "artifacts/runs/cat05/final/grid.jpg"
+    }
+  },
+  "batch": "20261229-douyin-wishes-01",
+  "cards": [],
+  "sha256": "23ab6c82a72ee219725cef2136b8afdbe17d2647b68389b5c9612bf834393fc3"
+}

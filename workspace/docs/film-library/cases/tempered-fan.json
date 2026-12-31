@@ -1,0 +1,89 @@
+{
+  "id": "tempered-fan",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "从隔扇探狮改为扶扇回望",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 25 日用户复看高清 06，明确认为动作轻佻。改用同一人物的另一段表演，按前后镜头原速复核了 720p 试剪。尚未取得用户对新表演的反馈。",
+  "sample": "artifacts/runs/kapok-01/tests/still-water-01.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/still-response-01.png",
+  "intro": "白狮在打盹。她低头看了看扇上的红，悄悄有了主意。",
+  "refs": {
+    "用户指出轻佻的旧版": "artifacts/runs/kapok-01/tests/over-fan-hd-06.mp4",
+    "新表演原速": "artifacts/runs/kapok-01/tests/still-water-01.mp4",
+    "狮、手、扇": "artifacts/runs/kapok-01/tests/still-response-01.png",
+    "低眉到回望": "artifacts/runs/kapok-01/tests/still-water-01-face.png",
+    "原剪辑": "artifacts/runs/kapok-01/source/history/before-tempered-fan.json",
+    "新取样": "artifacts/runs/kapok-01/tests/still-water-01-plan.json",
+    "表演的动机": "docs/花旦表演.md"
+  },
+  "uses": {
+    "fan-and-gaze": {
+      "outcome": "不适用",
+      "note": "用户复看后撤回。含蓄温婉的花旦用歪头、提指、扇后眨眼和掩笑同时示意俏皮，表演轻佻。这一段先看狮，再垂眼看朱，松开一只手，笑意留给回望。",
+      "proof": "artifacts/runs/kapok-01/tests/over-fan-hd-06.mp4"
+    },
+    "fan-motif-in-motion": {
+      "outcome": "调整",
+      "note": "前版仍可验证针脚与朱珠分别跟随的处理，不能据此采纳整条表演。新镜头持扇稳定，另核扇面和握扇的手。",
+      "proof": "artifacts/runs/kapok-01/tests/still-response-01.png"
+    },
+    "gaze-then-smile": {
+      "outcome": "调整",
+      "note": "接花是答谢，点睛前是刚有了主意。两次都先让目光有所着落。点睛前再加上松开扇柄的动作，让下一镜出扇有准备。",
+      "proof": "artifacts/runs/kapok-01/tests/still-water-01-face.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "quiet-gesture",
+      "title": "含蓄的俏皮，留在人物想到办法的一刻",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "真人表演",
+        "国风叙事"
+      ],
+      "tags": [
+        "花旦",
+        "眼神",
+        "道具",
+        "团扇",
+        "身段",
+        "温婉",
+        "表情",
+        "含蓄",
+        "俏皮",
+        "轻佻",
+        "粤剧"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "花旦的动作轻佻",
+        "掩嘴歪头像在逗观众",
+        "动作很灵动却不温婉",
+        "微笑太早，表情抢戏",
+        "戏曲人物需要含蓄一点"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/still-response-01.png",
+      "seen": "两秒多同时安排歪头、提袖、抬指、提扇、眨眼和遮笑。局部的眉眼、头饰、针脚都修过，原速接在白狮闭眼以后，动作依然让用户觉得轻佻。",
+      "use": "给人物一个用动作解答的问题。她看见睡狮，低眉看扇上的朱色，一只手松开，再抬眼。观众从这次回望和下一镜的点睛读出她的小心思。先从备选表演中选身段，再挑时机，最后才校正画面细节。",
+      "test": "带着前因和下一步动作原速看。遮掉下半张脸，检查眼神与手指能否交代她的想法。恢复全幅，看下一镜出扇是否顺势，笑是否来得过早。对照近景和手机尺寸。",
+      "limit": "适用于以温婉为先、把俏皮留给情节的角色。有明确喜剧意图或舞台夸张程式时应按角色另选。旧版的跟踪和补边只留作技术案例。",
+      "refs": {
+        "用户指出轻佻的旧版": "artifacts/runs/kapok-01/tests/over-fan-hd-06.mp4",
+        "新表演原速": "artifacts/runs/kapok-01/tests/still-water-01.mp4",
+        "狮、手、扇": "artifacts/runs/kapok-01/tests/still-response-01.png",
+        "低眉到回望": "artifacts/runs/kapok-01/tests/still-water-01-face.png",
+        "原剪辑": "artifacts/runs/kapok-01/source/history/before-tempered-fan.json",
+        "新取样": "artifacts/runs/kapok-01/tests/still-water-01-plan.json",
+        "表演的动机": "docs/花旦表演.md"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-25",
+  "sha256": "4c33c6c09c53c2e67cebb576630a61b19ea7258c9bc427886c98edecc0555db6"
+}

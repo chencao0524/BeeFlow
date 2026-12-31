@@ -1,0 +1,1489 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 8,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_non_transform_motion",
+        "severity": "error",
+        "message": "GSAP tween on \"#curtain-black\" uses motion that snaps to integer device pixels: left. Layout and text-reflow properties snap during browser layout; roundProps rounds the tween value. Slow motion or an ease-out tail then stutters under the seek-by-frame capture engine. Animate transforms (x/y/scale/opacity) instead.",
+        "selector": "#curtain-black",
+        "dataAttributes": {},
+        "sourceFile": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "replace left with the transform equivalent (x), e.g. tl.fromTo(\"#curtain-black\", { x: -1300 }, { x: 0, ...yourAnimation }). Transforms interpolate sub-pixel and stay smooth at any speed."
+      },
+      {
+        "code": "gsap_non_transform_motion",
+        "severity": "error",
+        "message": "GSAP tween on \"#curtain-red\" uses motion that snaps to integer device pixels: left. Layout and text-reflow properties snap during browser layout; roundProps rounds the tween value. Slow motion or an ease-out tail then stutters under the seek-by-frame capture engine. Animate transforms (x/y/scale/opacity) instead.",
+        "selector": "#curtain-red",
+        "dataAttributes": {},
+        "sourceFile": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "replace left with the transform equivalent (x), e.g. tl.fromTo(\"#curtain-red\", { x: -1300 }, { x: 0, ...yourAnimation }). Transforms interpolate sub-pixel and stay smooth at any speed."
+      },
+      {
+        "code": "invalid_data_duration",
+        "severity": "error",
+        "message": "<div id=\"main-composition\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+        "selector": "#main-composition",
+        "dataAttributes": {},
+        "sourceFile": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\"."
+      },
+      {
+        "code": "invalid_data_duration",
+        "severity": "error",
+        "message": "<div id=\"overlays-comp\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+        "selector": "#overlays-comp",
+        "dataAttributes": {},
+        "sourceFile": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\"."
+      },
+      {
+        "code": "invalid_data_duration",
+        "severity": "error",
+        "message": "<div id=\"captions-comp\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+        "selector": "#captions-comp",
+        "dataAttributes": {},
+        "sourceFile": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\"."
+      },
+      {
+        "code": "invalid_data_duration",
+        "severity": "error",
+        "message": "<video id=\"a-roll\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+        "selector": "#a-roll",
+        "dataAttributes": {},
+        "sourceFile": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\"."
+      },
+      {
+        "code": "invalid_data_duration",
+        "severity": "error",
+        "message": "<audio id=\"a-roll-audio\"> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+        "selector": "#a-roll-audio",
+        "dataAttributes": {},
+        "sourceFile": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\"."
+      },
+      {
+        "code": "caption_track_kind_missing",
+        "severity": "warning",
+        "message": "<div id=\"captions-comp\"> looks like captions but is not marked as such, so the timeline cannot group it on the caption track.",
+        "selector": "#captions-comp",
+        "dataAttributes": {},
+        "sourceFile": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add data-track-kind=\"captions\" to <div id=\"captions-comp\">."
+      },
+      {
+        "code": "invalid_data_duration",
+        "severity": "error",
+        "message": "<div> has data-duration=\"__VIDEO_DURATION__\", which is not a valid number of seconds. The clip gets a different duration than written.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use a plain number of seconds for data-duration, e.g. data-duration=\"2\"."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 5,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading __VIDEO_SRC__",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main-comp",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-start": "0",
+          "data-duration": "__VIDEO_DURATION__"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:60526/__VIDEO_SRC__"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading __VIDEO_SRC__",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main-comp",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-start": "0",
+          "data-duration": "__VIDEO_DURATION__"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:60526/__VIDEO_SRC__"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading __VIDEO_SRC__",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main-comp",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-start": "0",
+          "data-duration": "__VIDEO_DURATION__"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:60526/__VIDEO_SRC__"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading __VIDEO_SRC__",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main-comp",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-start": "0",
+          "data-duration": "__VIDEO_DURATION__"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:60526/__VIDEO_SRC__"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading __VIDEO_SRC__",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main-comp",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-start": "0",
+          "data-duration": "__VIDEO_DURATION__"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:60526/__VIDEO_SRC__"
+      },
+      {
+        "code": "gsap_tween_tail",
+        "severity": "warning",
+        "message": "In timeline \"captions\", a tween on opacity, y of #group-11 ends at 9.679 s, 0.060 s after a later tween on opacity, y ends at 9.619 s. For that tail the earlier tween takes opacity, y back and leaves its own end value on screen, so the later tween's end never shows. End the earlier tween by 9.319 s, or add overwrite: \"auto\" to the later tween.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main-comp",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-start": "0",
+          "data-duration": "__VIDEO_DURATION__"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 9.619000000000002
+      }
+    ]
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 2,
+    "warningCount": 12,
+    "infoCount": 10,
+    "findings": [
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5.382,
+        "selector": "div.large-number",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 90,
+          "top": 611,
+          "right": 1006.09,
+          "bottom": 1095,
+          "width": 916.09,
+          "height": 484
+        },
+        "containerSelector": "div.red-accent",
+        "text": "62%",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.11,
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 90,
+          "y": 611,
+          "width": 916.09,
+          "height": 484
+        },
+        "firstSeen": 5.382,
+        "lastSeen": 6.92,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.382,
+          6.92
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 5.382,
+        "selector": "div.large-label",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 90,
+          "top": 1033,
+          "right": 488.17,
+          "bottom": 1227,
+          "width": 398.17,
+          "height": 194
+        },
+        "containerSelector": "#group-5 > span:nth-of-type(1)",
+        "text": "STATIC CONTENT",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 90,
+          "y": 1033,
+          "width": 398.17,
+          "height": 194
+        },
+        "firstSeen": 4.738,
+        "lastSeen": 6.982,
+        "occurrences": 17,
+        "heldMs": 2244,
+        "times": [
+          4.738,
+          4.863,
+          4.987,
+          5.112,
+          5.237,
+          5.361,
+          5.382,
+          5.735,
+          5.86,
+          5.985,
+          6.11,
+          6.484,
+          6.608,
+          6.733,
+          6.858,
+          6.92,
+          6.982
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 0.769,
+        "selector": "#stat-47",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -540,
+          "top": 1480,
+          "right": 0,
+          "bottom": 1720,
+          "width": 540,
+          "height": 240
+        },
+        "containerSelector": "#overlays-comp > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 540
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": -540,
+          "y": 1480,
+          "width": 540,
+          "height": 240
+        },
+        "firstSeen": 0.769,
+        "lastSeen": 13.807,
+        "occurrences": 9,
+        "heldMs": 736.0000000000007,
+        "times": [
+          0.769,
+          3.844,
+          5.382,
+          6.92,
+          8.458,
+          9.996,
+          11.533,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 0.769,
+        "selector": "#stat-3-4",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1000,
+          "top": 400,
+          "right": 1440,
+          "bottom": 655.98,
+          "width": 440,
+          "height": 255.98
+        },
+        "containerSelector": "#overlays-comp > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 360
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 1000,
+          "y": 400,
+          "width": 440,
+          "height": 255.98
+        },
+        "firstSeen": 0.769,
+        "lastSeen": 13.807,
+        "occurrences": 7,
+        "heldMs": 736.0000000000007,
+        "times": [
+          0.769,
+          2.307,
+          3.844,
+          5.382,
+          6.92,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "warning",
+        "time": 0.769,
+        "selector": "#stat-3-4",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 1000,
+          "top": 400,
+          "right": 1440,
+          "bottom": 655.98,
+          "width": 440,
+          "height": 255.98
+        },
+        "containerSelector": "#overlays-comp > div:nth-of-type(1)",
+        "text": "3 out of 4 lack editing skills",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 1000,
+          "y": 400,
+          "width": 440,
+          "height": 255.98
+        },
+        "firstSeen": 0.769,
+        "lastSeen": 13.807,
+        "occurrences": 7,
+        "heldMs": 736.0000000000007,
+        "times": [
+          0.769,
+          2.307,
+          3.844,
+          5.382,
+          6.92,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 8.458,
+        "selector": "#stat-62",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1080,
+          "top": 0,
+          "right": 0,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "containerSelector": "#overlays-comp > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": -1080,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 6.92,
+        "lastSeen": 13.807,
+        "occurrences": 6,
+        "heldMs": 736.0000000000007,
+        "times": [
+          6.92,
+          8.458,
+          9.996,
+          11.533,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "warning",
+        "time": 8.458,
+        "selector": "div.red-accent",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -163.91,
+          "top": 0,
+          "right": 16.09,
+          "bottom": 1920,
+          "width": 180,
+          "height": 1920
+        },
+        "containerSelector": "#main-composition",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 163.91
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": -163.91,
+          "y": 0,
+          "width": 180,
+          "height": 1920
+        },
+        "firstSeen": 8.458,
+        "lastSeen": 13.807,
+        "occurrences": 5,
+        "heldMs": 736.0000000000007,
+        "times": [
+          8.458,
+          9.996,
+          11.533,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "selector": "div.number",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 60,
+          "y": 1502.5,
+          "width": 274.91,
+          "height": 145
+        },
+        "time": 2.307,
+        "rect": {
+          "left": 60,
+          "top": 1502.5,
+          "right": 334.91,
+          "bottom": 1647.5,
+          "width": 274.91,
+          "height": 145
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "47%",
+        "message": "<div> \"47%\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.307,
+        "lastSeen": 2.307,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.307
+        ]
+      },
+      {
+        "selector": "div.label",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 60,
+          "y": 1645.5,
+          "width": 307.59,
+          "height": 39
+        },
+        "time": 2.307,
+        "rect": {
+          "left": 60,
+          "top": 1645.5,
+          "right": 367.59,
+          "bottom": 1684.5,
+          "width": 307.59,
+          "height": 39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Motion Graphics",
+        "message": "<div> \"Motion Graphics\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.307,
+        "lastSeen": 2.307,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.307
+        ]
+      },
+      {
+        "selector": "#captions-comp",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-height": "1920",
+          "data-width": "1080",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-track-index": "3",
+          "data-hf-authored-duration": "__VIDEO_DURATION__"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 252.34,
+          "y": 1159.07,
+          "width": 575.16,
+          "height": 77
+        },
+        "time": 2.307,
+        "rect": {
+          "left": 252.34,
+          "top": 1159.07,
+          "right": 827.5,
+          "bottom": 1236.07,
+          "width": 575.16,
+          "height": 77
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "you said motion",
+        "message": "<div> \"you said motion\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.307,
+        "lastSeen": 13.071,
+        "occurrences": 7,
+        "heldMs": 0,
+        "times": [
+          2.307,
+          3.844,
+          5.382,
+          6.92,
+          8.458,
+          9.996,
+          13.071
+        ]
+      },
+      {
+        "selector": "div.large-number",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 90,
+          "y": 611,
+          "width": 916.09,
+          "height": 484
+        },
+        "time": 5.382,
+        "rect": {
+          "left": 90,
+          "top": 611,
+          "right": 1006.09,
+          "bottom": 1095,
+          "width": 916.09,
+          "height": 484
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "62%",
+        "message": "<div> \"62%\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.382,
+        "lastSeen": 6.92,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.382,
+          6.92
+        ]
+      },
+      {
+        "selector": "div.large-label",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 90,
+          "y": 1033,
+          "width": 398.17,
+          "height": 194
+        },
+        "time": 5.382,
+        "rect": {
+          "left": 90,
+          "top": 1033,
+          "right": 488.17,
+          "bottom": 1227,
+          "width": 398.17,
+          "height": 194
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Static Content",
+        "message": "<div> \"Static Content\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.382,
+        "lastSeen": 6.92,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.382,
+          6.92
+        ]
+      },
+      {
+        "selector": "div.text-block",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 739.88,
+          "y": 436,
+          "width": 300.12,
+          "height": 182.19
+        },
+        "time": 8.458,
+        "rect": {
+          "left": 739.88,
+          "top": 436,
+          "right": 1040,
+          "bottom": 618.19,
+          "width": 300.12,
+          "height": 182.19
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3 out of 4 lack editing skills",
+        "message": "<div> \"3 out of 4 lack editing skills\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.458,
+        "lastSeen": 11.533,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          8.458,
+          9.996,
+          11.533
+        ]
+      },
+      {
+        "selector": "div.logo-text",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 237.19,
+          "y": 1726.35,
+          "width": 605.62,
+          "height": 77
+        },
+        "time": 13.071,
+        "rect": {
+          "left": 237.19,
+          "top": 1726.35,
+          "right": 842.81,
+          "bottom": 1803.35,
+          "width": 605.62,
+          "height": 77
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "HYPERFRAMES",
+        "message": "<div> \"HYPERFRAMES\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.071,
+        "lastSeen": 13.807,
+        "occurrences": 2,
+        "heldMs": 736.0000000000007,
+        "times": [
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 0.769,
+        "selector": "div.number",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -480,
+          "top": 1502.5,
+          "right": -205.09,
+          "bottom": 1647.5,
+          "width": 274.91,
+          "height": 145
+        },
+        "containerSelector": "#main-composition",
+        "text": "47%",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 480
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": -480,
+          "y": 1502.5,
+          "width": 274.91,
+          "height": 145
+        },
+        "firstSeen": 0.769,
+        "lastSeen": 13.807,
+        "occurrences": 9,
+        "heldMs": 736.0000000000007,
+        "times": [
+          0.769,
+          3.844,
+          5.382,
+          6.92,
+          8.458,
+          9.996,
+          11.533,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 0.769,
+        "selector": "div.label",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -480,
+          "top": 1645.5,
+          "right": -172.41,
+          "bottom": 1684.5,
+          "width": 307.59,
+          "height": 39
+        },
+        "containerSelector": "#main-composition",
+        "text": "Motion Graphics",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 480
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": -480,
+          "y": 1645.5,
+          "width": 307.59,
+          "height": 39
+        },
+        "firstSeen": 0.769,
+        "lastSeen": 13.807,
+        "occurrences": 9,
+        "heldMs": 736.0000000000007,
+        "times": [
+          0.769,
+          3.844,
+          5.382,
+          6.92,
+          8.458,
+          9.996,
+          11.533,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 0.769,
+        "selector": "div.text-block",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1129.02,
+          "top": 506.39,
+          "right": 1400,
+          "bottom": 618.19,
+          "width": 270.98,
+          "height": 111.8
+        },
+        "containerSelector": "#main-composition",
+        "text": "lack editing skills",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 320
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 1129.02,
+          "y": 506.39,
+          "width": 270.98,
+          "height": 111.8
+        },
+        "firstSeen": 0.769,
+        "lastSeen": 13.807,
+        "occurrences": 7,
+        "heldMs": 736.0000000000007,
+        "times": [
+          0.769,
+          2.307,
+          3.844,
+          5.382,
+          6.92,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 0.769,
+        "selector": "span.highlight",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1099.88,
+          "top": 436,
+          "right": 1400,
+          "bottom": 513,
+          "width": 300.12,
+          "height": 77
+        },
+        "containerSelector": "#main-composition",
+        "text": "3 out of 4",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 320
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 1099.88,
+          "y": 436,
+          "width": 300.12,
+          "height": 77
+        },
+        "firstSeen": 0.769,
+        "lastSeen": 13.807,
+        "occurrences": 7,
+        "heldMs": 736.0000000000007,
+        "times": [
+          0.769,
+          2.307,
+          3.844,
+          5.382,
+          6.92,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "info",
+        "time": 3.844,
+        "selector": "#group-4 > span:nth-of-type(1)",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 80,
+          "top": 1139.61,
+          "right": 1000,
+          "bottom": 1248,
+          "width": 920,
+          "height": 108.39
+        },
+        "text": "GRAPHICS, SIXTY-TWO PERCENT",
+        "fixHint": "Text is 920px x 108px inside 920px x 108px and overflows by up to 181px; widen the text box to at least ~1101px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "right": 181
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 80,
+          "y": 1139.61,
+          "width": 920,
+          "height": 108.39
+        },
+        "firstSeen": 3.844,
+        "lastSeen": 3.844,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.844
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 3.844,
+        "selector": "#group-4 > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 110,
+          "top": 1158.61,
+          "right": 1150.98,
+          "bottom": 1235.61,
+          "width": 1040.98,
+          "height": 77
+        },
+        "containerSelector": "#main-composition",
+        "text": "graphics, sixty-two percent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 70.98
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 110,
+          "y": 1158.61,
+          "width": 1040.98,
+          "height": 77
+        },
+        "firstSeen": 3.844,
+        "lastSeen": 3.844,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.844
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 3.844,
+        "selector": "div.bg-charcoal",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 803.31,
+          "top": 0,
+          "right": 1883.31,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "containerSelector": "#stat-62",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 803.31,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 3.844,
+        "lastSeen": 3.844,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.844
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 6.92,
+        "selector": "div.large-label",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 64.39,
+          "top": 1033,
+          "right": 462.56,
+          "bottom": 1227,
+          "width": 398.17,
+          "height": 194
+        },
+        "containerSelector": "#group-7 > span:nth-of-type(1)",
+        "text": "Static Content",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.39,
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 64.39,
+          "y": 1033,
+          "width": 398.17,
+          "height": 194
+        },
+        "firstSeen": 6.92,
+        "lastSeen": 6.92,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.92
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 8.458,
+        "selector": "div.large-number",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -990,
+          "top": 611,
+          "right": -73.91,
+          "bottom": 1095,
+          "width": 916.09,
+          "height": 484
+        },
+        "containerSelector": "#main-composition",
+        "text": "62%",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 990
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": -990,
+          "y": 611,
+          "width": 916.09,
+          "height": 484
+        },
+        "firstSeen": 8.458,
+        "lastSeen": 13.807,
+        "occurrences": 5,
+        "heldMs": 736.0000000000007,
+        "times": [
+          8.458,
+          9.996,
+          11.533,
+          13.071,
+          13.807
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 8.458,
+        "selector": "div.large-label",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -990,
+          "top": 1033,
+          "right": -591.83,
+          "bottom": 1227,
+          "width": 398.17,
+          "height": 194
+        },
+        "containerSelector": "#main-composition",
+        "text": "Static Content",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 990
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": -990,
+          "y": 1033,
+          "width": 398.17,
+          "height": 194
+        },
+        "firstSeen": 8.458,
+        "lastSeen": 13.807,
+        "occurrences": 5,
+        "heldMs": 736.0000000000007,
+        "times": [
+          8.458,
+          9.996,
+          11.533,
+          13.071,
+          13.807
+        ]
+      }
+    ],
+    "duration": 13.84,
+    "samples": [
+      0.769,
+      2.307,
+      3.844,
+      5.382,
+      6.92,
+      8.458,
+      9.996,
+      11.533,
+      13.071,
+      13.807
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 24,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.769,
+      3.844,
+      6.92,
+      9.996,
+      13.071
+    ],
+    "checked": 10,
+    "passed": 10
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"HYPERFRAMES\" (1 word) is on screen 0.94 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "HYPERFRAMES",
+        "selector": "div.logo-text",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlays.html",
+        "bbox": {
+          "x": 237.19,
+          "y": 1729.67,
+          "width": 605.6199999999999,
+          "height": 77
+        },
+        "time": 12.905,
+        "words": 1,
+        "seconds": 0.939,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 12.593,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.718,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.843,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.967,
+            "opacity": 0.77,
+            "heightPx": 77
+          },
+          {
+            "time": 13.092,
+            "opacity": 0.93,
+            "heightPx": 77
+          },
+          {
+            "time": 13.217,
+            "opacity": 0.99,
+            "heightPx": 77
+          },
+          {
+            "time": 13.341,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.466,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.591,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.715,
+            "opacity": 1,
+            "heightPx": 77
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 111
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "2bb3b9b4-5942-4230-94fa-96d813fd328a",
+    "revision": null,
+    "report": "/Users/chencao/Developer/BeeFlow/workspace/third_party/hyperframes-templates/20261230/localized/templates/frame-vignelli/.hyperframes/artifacts/checks/2bb3b9b4-5942-4230-94fa-96d813fd328a.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.79",
+    "latestVersion": "0.10.82",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-30T13:57:14.098Z"
+  }
+}

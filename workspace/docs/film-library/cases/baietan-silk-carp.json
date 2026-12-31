@@ -1,0 +1,127 @@
+{
+  "id": "baietan-silk-carp",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "绣鲤入水 · 收针处掀出江面",
+  "status": "制作复核",
+  "basis": "11.67 秒试接。原速、半速及高分辨率绣鱼局部已看。此处红船为初试清晰度，节拍和头饰位置以最终剪辑为准。",
+  "sample": "artifacts/runs/kapok-01/tests/waterways-01.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/silk/showred.png",
+  "intro": "绣品里的一条鲤鱼想跳进水里。让鱼游动时每片鳞都跟得上，再让同一条金边掀起真正会动的江水。",
+  "refs": {
+    "三维丝线的做法": "artifacts/runs/kapok-01/source/silk/README.md",
+    "入水和展江原速": "artifacts/runs/kapok-01/tests/waterways-01.mp4",
+    "半速接片": "artifacts/runs/kapok-01/tests/waterways-half.mp4",
+    "不采用的重影": "artifacts/runs/kapok-01/tests/couch-gold-overview.png",
+    "转弯细节": "artifacts/runs/kapok-01/tests/silk-rehearsal-detail.png",
+    "分帧曝光": "artifacts/runs/kapok-01/source/silk_roll.py",
+    "下缘覆盖": "artifacts/runs/kapok-01/source/canvas.py"
+  },
+  "uses": {
+    "silk-glint": {
+      "outcome": "调整",
+      "note": "底绢、叶子与牡丹保留。给鱼身另建空间结构，让鳞片和细丝跟着转肩，高光只在绣线和金边上变化。",
+      "proof": "artifacts/runs/kapok-01/tests/silk-rehearsal-detail.png"
+    },
+    "occluder-order": {
+      "outcome": "沿用",
+      "note": "先查嘴、尾在浪里消失的顺序，再查最后一排金边是否按船头、人物、岸线的顺序移开。",
+      "proof": "artifacts/runs/kapok-01/tests/transfer-sampling-01.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "swimming-silk",
+      "stage": "动作",
+      "title": "会摆尾的绣鱼怎样保住鳞片和丝线",
+      "styles": [
+        "刺绣",
+        "国风叙事",
+        "微缩实景"
+      ],
+      "media": [
+        "silk"
+      ],
+      "tags": [
+        "游鱼",
+        "广绣",
+        "摆尾",
+        "金线",
+        "鱼鳞",
+        "长尾",
+        "手工艺",
+        "微距",
+        "提线",
+        "重影"
+      ],
+      "cues": [
+        "绣鱼游动",
+        "动起来有两条鱼",
+        "线变成一团",
+        "游动时尾巴糊",
+        "绣面起伏",
+        "刺绣转身"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/silk/showred.png",
+      "seen": "直接让成鱼、转身、入水三个姿势连续变化，中间同时有两道身影。另算一根有长度的脊线后，尾丝在身体已经转向时仍朝原来方向，颈侧鳞片也没有散。",
+      "use": "把花叶和布面同游动的主体分开。沿空间脊线给鳞片排截面，把眼和须固定到头部，鳍与尾丝依次延迟。给每股丝线以真实宽度和高度，连同随起伏改变的投影一起计算。",
+      "test": "转头、尾丝反向、头触水和最后一股尾丝沉下时，各取一段相邻帧。先看一眼能否认出一条鱼，再看相同一列鳞、最亮的鳍和投影有没有分家。",
+      "limit": "适合有连续骨架、可以单独构造几何形体的绣物。静物保留原针脚即可。艺术化绣面不当作非遗工序的实录。",
+      "refs": {
+        "三维丝线的做法": "artifacts/runs/kapok-01/source/silk/README.md",
+        "入水和展江原速": "artifacts/runs/kapok-01/tests/waterways-01.mp4",
+        "半速接片": "artifacts/runs/kapok-01/tests/waterways-half.mp4",
+        "不采用的重影": "artifacts/runs/kapok-01/tests/couch-gold-overview.png",
+        "转弯细节": "artifacts/runs/kapok-01/tests/silk-rehearsal-detail.png",
+        "分帧曝光": "artifacts/runs/kapok-01/source/silk_roll.py",
+        "下缘覆盖": "artifacts/runs/kapok-01/source/canvas.py"
+      }
+    },
+    {
+      "id": "hem-to-water",
+      "stage": "转场",
+      "title": "金线翻起来，下一镜在绣浪后面露出来",
+      "styles": [
+        "刺绣",
+        "国风叙事",
+        "微缩实景"
+      ],
+      "media": [
+        "silk",
+        "live"
+      ],
+      "tags": [
+        "过江",
+        "切换场景",
+        "遮挡转场",
+        "丝线",
+        "针脚",
+        "金边",
+        "水面"
+      ],
+      "cues": [
+        "绣浪变江水",
+        "织物带出实景",
+        "水纹转场",
+        "纹样接实物",
+        "两个画面重叠"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/transfer-sampling-01.png",
+      "seen": "过渡的 12 帧里，最下面的金丝先露船舷，紧接着是持扇人的背影，低音落下时露出弧窗。天色和绣线上没有重叠的人。",
+      "use": "先在同一架相机内让主体沉进有厚度的波纹。让最后一排丝绒的实际边缘带出另一条同步运动的画面，保留沿边缘的薄阴影。根据亮部首次出现的位置对乐句。",
+      "test": "沿金边前后逐格看。下方先露什么取决于前景的速度、形状和站位。查背景在露出前有没有穿孔，最亮金线有没有突然消失，最后半秒是否还在同一方向运动。",
+      "limit": "适合从下方有明确物件可接，主体可以短暂退场的镜头。大脸、关键手势或对白不能被切成两层。按新镜头方向重新安排露出顺序。",
+      "refs": {
+        "三维丝线的做法": "artifacts/runs/kapok-01/source/silk/README.md",
+        "入水和展江原速": "artifacts/runs/kapok-01/tests/waterways-01.mp4",
+        "半速接片": "artifacts/runs/kapok-01/tests/waterways-half.mp4",
+        "不采用的重影": "artifacts/runs/kapok-01/tests/couch-gold-overview.png",
+        "转弯细节": "artifacts/runs/kapok-01/tests/silk-rehearsal-detail.png",
+        "分帧曝光": "artifacts/runs/kapok-01/source/silk_roll.py",
+        "下缘覆盖": "artifacts/runs/kapok-01/source/canvas.py"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "15d07cba8b107a68df318ba39be91425fdbb8717409a26c80050b3d75be7460d"
+}

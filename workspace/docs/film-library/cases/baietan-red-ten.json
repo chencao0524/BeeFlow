@@ -1,0 +1,244 @@
+{
+  "id": "baietan-red-ten",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "十秒样片 · 牡丹团扇与醒狮",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 24 日完成本机交付，解码 240 帧。四镜的造型、动作及三处转场均有采用记录。已复听成片音乐。尚待用户看片。",
+  "movie": "artifacts/delivery/白鹅潭-借一点红-10秒样片.mp4",
+  "poster": "artifacts/runs/rouge-01/qa/封面.png",
+  "intro": "花旦从广彩笔尖借了一滴朱红。抬扇，白鹅潭在绢面上亮起来。她带这一点红乘船过江，点醒一只白狮。它睁眼，眼里又是一江灯火。",
+  "refs": {
+    "逐帧看片": "artifacts/runs/rouge-01/qa/看片.html",
+    "四镜脚本": "docs/scripts/借一点红-十秒.md",
+    "声画复核": "docs/qa.md",
+    "制作与复用": "artifacts/runs/rouge-01/README.md",
+    "原始音乐": "artifacts/runs/rouge-01/score/借一点红-十秒器乐原声.wav"
+  },
+  "uses": {
+    "one-hard-shot": {
+      "outcome": "沿用",
+      "note": "先做接朱和递扇的小样，辨清手、柄和扇缘后才让选定的动作进入高清精修。",
+      "proof": "artifacts/runs/rouge-01/qa/递扇中段对照.png"
+    },
+    "shoreline-heading": {
+      "outcome": "沿用",
+      "note": "用建筑岸线扣除机位移动。精修完整源段每 12 格复查，结果始终向左。成片先让观众认出岸上的白色折面，再让衣袖引导视线回船。",
+      "proof": "artifacts/runs/rouge-01/qa/过江.png"
+    },
+    "occluder-order": {
+      "outcome": "沿用",
+      "note": "船柱先遮旧位置再露出新位置。第 144 帧柱子两边没有同时出现花旦。",
+      "proof": "artifacts/runs/rouge-01/qa/借灯换景.png"
+    },
+    "real-contact": {
+      "outcome": "调整",
+      "note": "在白狮眼前检查双脚和船舷。过江远景另查握扇的手，水光盖住扇柄时只修那一小块。",
+      "proof": "artifacts/runs/rouge-01/qa/点睛.png"
+    },
+    "same-shape-cut": {
+      "outcome": "调整",
+      "note": "保留扇的金边，绢面内先见江景，镜头再穿过去。用扇边限定透射区域，避免竖条。",
+      "proof": "artifacts/runs/rouge-01/qa/扇中见江.png"
+    },
+    "prop-response": {
+      "outcome": "调整",
+      "note": "朱珠先碰扇、手腕再抬。第二次接触先压实，再让眼皮带着朱珠抬起，最后收扇。",
+      "proof": "artifacts/runs/rouge-01/qa/点睛近看.png"
+    },
+    "repair-range": {
+      "outcome": "沿用",
+      "note": "提前染红只出现在部分扇缘，沿金边做局部恢复，保留同一条素材的演员和水袖。",
+      "proof": "artifacts/runs/rouge-01/qa/落扇前后.png"
+    },
+    "score-lock": {
+      "outcome": "调整",
+      "note": "本片先生成独立新乐，冻结起点。用原声起音排动作，再从最终 AAC 核对。",
+      "proof": "artifacts/runs/rouge-01/qa/随鼓起落.png"
+    },
+    "same-frame-review": {
+      "outcome": "沿用",
+      "note": "初剪换机位后眼底变黑，修订后同一帧仍能辨认灯影。两次均在 512 宽试剪观察。",
+      "proof": "artifacts/runs/rouge-01/qa/漆眼推近对照.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "fan-middle-pose",
+      "title": "递扇时，先看手腕转到一半的那一格",
+      "stage": "动作",
+      "styles": [
+        "微缩实景",
+        "戏曲",
+        "国风叙事"
+      ],
+      "tags": [
+        "花旦",
+        "团扇",
+        "演员",
+        "手腕",
+        "递物",
+        "中间姿势",
+        "身段",
+        "扇柄",
+        "水袖",
+        "形变"
+      ],
+      "media": [
+        "live",
+        "life"
+      ],
+      "cues": [
+        "扇子变形",
+        "手里东西消失",
+        "角色崩坏",
+        "手断开",
+        "中间帧"
+      ],
+      "image": "artifacts/runs/rouge-01/qa/递扇中段对照.png",
+      "seen": "上排起点和终点都能看到扇面，中间却先从画面下方丢扇，接着连脸也变了。下排的新动作四个时位，手、柄、金边都能顺着找。",
+      "use": "在人物递出前找一个手腕向前、道具朝镜头、脸不被遮住的姿势，写进真正导入模型的帧位。将大幅靠近留给相机，让水袖落后于手。",
+      "test": "取两次运动同一组帧号，单独停在动作中点和遮脸前后，再半速连看。新生成动作即便改了时长，也要重看边缘朝镜头的一刻。",
+      "limit": "两次的随机种子和提示也变了。证据支持复核中间姿势，不能证明只加一帧就一定能修复。",
+      "refs": {
+        "半速对照": "artifacts/runs/rouge-01/qa/递扇中段对照-半速.mp4",
+        "中间姿势": "artifacts/source/fan-present.png",
+        "实际提示": "artifacts/runs/rouge-01/prompts/scoop-c.txt",
+        "时位和种子": "artifacts/runs/rouge-01/source/camera.json"
+      }
+    },
+    {
+      "id": "single-drop-transfer",
+      "title": "朱点换了地方，上一处的红要退干净",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "微缩实景",
+        "手作特写"
+      ],
+      "tags": [
+        "液滴",
+        "朱砂",
+        "笔尖",
+        "漆珠",
+        "金边",
+        "重复道具",
+        "点睛",
+        "转移",
+        "特效",
+        "受力"
+      ],
+      "media": [
+        "live",
+        "life"
+      ],
+      "cues": [
+        "两个红点",
+        "提前出现",
+        "重复",
+        "物体悬空",
+        "从手中拿到"
+      ],
+      "image": "artifacts/runs/rouge-01/qa/落扇前后.png",
+      "seen": "上排中，珠子还没离开笔锋，扇沿早已染上朱红。下排直到第 22 格才落扇。第二次递扇也曾因补了一颗珠子，和原有朱色分成两点。",
+      "use": "标出每个时刻朱点属于哪里。优先保留原动作里已经跟稳的部分。需要接手绘制时，先匹配运动中的边缘和高光，再让原位置恢复成相邻材料，留一点形变交代重量。",
+      "test": "看落点前六格和后六格。先在真正接收点旁边找提前漏出的同色点，再看一滴珠子能否从出发点连到接收点。把高清版重新放大检查。",
+      "limit": "只适用于同一物体的单次转交。原设计有拖尾、染色和飞溅时应保留相应痕迹。勿按全图色相消掉服饰上的同色装饰。",
+      "refs": {
+        "亮扇落点": "artifacts/runs/rouge-01/qa/落点近看.png",
+        "点睛落点": "artifacts/runs/rouge-01/qa/点睛近看.png",
+        "扇缘修订": "artifacts/runs/rouge-01/source/trim.py",
+        "第二次交接": "artifacts/runs/rouge-01/source/transfer.py"
+      }
+    },
+    {
+      "id": "drum-response",
+      "title": "两记鼓，第一记触眼，第二记收扇",
+      "stage": "声音",
+      "styles": [
+        "国风叙事",
+        "戏曲",
+        "微缩实景"
+      ],
+      "tags": [
+        "器乐",
+        "鼓点",
+        "醒狮",
+        "眨眼",
+        "抬眉",
+        "动作重音",
+        "落点",
+        "新配乐"
+      ],
+      "media": [
+        "live",
+        "life"
+      ],
+      "cues": [
+        "声画同步",
+        "音乐落点",
+        "点睛",
+        "打击乐",
+        "动作节奏"
+      ],
+      "image": "artifacts/runs/rouge-01/qa/随鼓起落.png",
+      "seen": "十秒新乐里，第一记鼓约 7.46 秒起，第二记约 7.73 秒起。第一拍触眼，狮眼随即张开。第二拍再抬眉、收扇。两次鼓间保留了让朱点换位置的时间。",
+      "use": "把动作用力的瞬间和结果拆开。取新乐真实的起音、强音区间和尾音长度，给接触预留准备动作，给反应留时间。压缩角色停滞的一段，保留收势。",
+      "test": "分别看第 22、180、187 格的前一格、本格和后一格。复听导出的音轨，检查起点、两次重音和余音。换曲后重测这些数值。",
+      "limit": "没有明确节拍的环境声和长音，不能按能量峰生搬瞬时接触。器乐诉求不等于音频中已经鉴定出每件乐器。",
+      "refs": {
+        "创作意图": "artifacts/runs/rouge-01/score/brief.json",
+        "动作时位": "artifacts/runs/rouge-01/score/cues.json",
+        "声画回读": "artifacts/runs/rouge-01/qa/delivery.json",
+        "点睛局部": "artifacts/runs/rouge-01/qa/点睛近看.png"
+      }
+    },
+    {
+      "id": "reflection-bridge",
+      "title": "推进到眼睛时，眼里的楼也得接上",
+      "stage": "转场",
+      "styles": [
+        "微缩实景",
+        "城市风光",
+        "奇幻写实"
+      ],
+      "tags": [
+        "曲面",
+        "反射",
+        "临江建筑",
+        "弧窗",
+        "微距",
+        "醒狮",
+        "变焦",
+        "高光",
+        "收尾",
+        "特写"
+      ],
+      "media": [
+        "live",
+        "vista"
+      ],
+      "cues": [
+        "换景闪黑",
+        "倒影消失",
+        "推近",
+        "漆眼",
+        "画面呼应"
+      ],
+      "image": "artifacts/runs/rouge-01/qa/漆眼推近对照.png",
+      "seen": "初剪第 204 至 205 格眼里一块小窗的灰度从 70.47 变成 13.28，楼突然消失。下排试剪在同一时位为 73.39 和 72.94。终剪让白色折面在推进中就能看见。",
+      "use": "先把远景拍清。换近景时跟住眼圈、朱点和高光，沿曲面投进同一段动态江岸。让下一机位里的真实动态反光逐渐接管，远处人物退焦，等建筑落在焦内再收尾。",
+      "test": "在上一个机位的末三格和新机位的前三格找同一处灯。看亮度、方向、反光的位置和前景遮挡，再用半速检查整个推进。",
+      "limit": "小窗的坐标与灰度仅用于这条片的稳定段。旋转、眨眼或光源被遮住时，合理的明暗变化不应全部抹平。",
+      "refs": {
+        "试剪半速": "artifacts/runs/rouge-01/qa/漆眼推近对照-半速.mp4",
+        "实测": "artifacts/runs/rouge-01/qa/comparison.json",
+        "终剪": "artifacts/runs/rouge-01/qa/抬眉与反光.png",
+        "焦点对照": "artifacts/runs/rouge-01/tests/glass-02-cmp.png",
+        "曲面反射": "artifacts/runs/rouge-01/source/relay.cpp"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "a321a11c53b1499ce92e0e2827151e3e7b26d41c03607cb71b7af3b256a897e0"
+}

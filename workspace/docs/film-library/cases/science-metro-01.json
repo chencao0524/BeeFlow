@@ -1,0 +1,86 @@
+{
+  "id": "science-metro-01",
+  "title": "北京地铁22号线，半小时能跑完吗？",
+  "edition": "29.1 秒 · 青禾讲解第一版",
+  "status": "制作复核",
+  "basis": "873 帧本机解码，6 镜与 5 个连接点，完成正常速度听审。用户观感和平台数据待验。",
+  "movie": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/03-地铁时速/03-地铁时速-青禾-1080p.mp4",
+  "poster": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/03-地铁时速/03-地铁时速-封面-3x4.jpg",
+  "intro": "高架轨道压暗字幕区域。区段对比用同尺度条。进站刹车、停车、提速从同一速度函数得到位移和曲线，678–702 帧车头位置为 776，速度为零。实片镜头未当作实测运行图。",
+  "refs": {
+    "逐项验收": "docs/qa-科普五条.md",
+    "逐句回听": "artifacts/runs/metro-01/配音与水印.md",
+    "分镜": "artifacts/runs/metro-01/board.md",
+    "接片": "artifacts/runs/metro-01/qa/check-m1/README.md",
+    "双封面与文案": "artifacts/runs/metro-01/封面与发布.md",
+    "真实帧号": "artifacts/runs/science-studio-01/qa/m1/lesson-frames.json"
+  },
+  "uses": {
+    "replay-selected-voice": {
+      "outcome": "沿用",
+      "note": "本批沿用青禾 K 的声线计划器，保留本条发音与节奏参数。",
+      "proof": "artifacts/runs/science-studio-01/voice/test02/timing3.json"
+    },
+    "presenter-question-reveal": {
+      "outcome": "调整",
+      "note": "把“这就能赶上了”改成“真有这么快吗”，回到速度的问题。两处表示“需要”的“得”读 děi，末句把“平均”说清。整片识别和数字回听一致。",
+      "proof": "artifacts/runs/metro-01/配音与水印.md"
+    },
+    "one-measure": {
+      "outcome": "调整",
+      "note": "0–2 秒高架列车掠过，给 78 公里和半小时。第 3 秒把 78 ÷ 160 和匀速不停的前提写在一起。8.57 秒反问，切到区段限速和进站，再反推平均速度。置顶题只多加三次停站。",
+      "proof": "artifacts/runs/science-studio-01/qa/m1/lesson3.jpg"
+    },
+    "vertical-logo-phone-width": {
+      "outcome": "沿用",
+      "note": "同一双语母版按 312 像素宽导出，暗底和高亮运动中核对。",
+      "proof": "artifacts/runs/science-studio-01/qa/m1/joins3.jpg"
+    },
+    "one-hard-shot": {
+      "outcome": "沿用",
+      "note": "先试关键关系和难点动作，再合成长片。",
+      "proof": "artifacts/runs/science-studio-01/qa/boards/r3.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "integrated-train-stop",
+      "title": "列车刹停时，速度曲线、车轮和车身同时静止",
+      "stage": "动作",
+      "styles": [
+        "信息图",
+        "微缩摄影"
+      ],
+      "tags": [
+        "地铁",
+        "进站",
+        "速度曲线",
+        "积分",
+        "漂移",
+        "视觉比例",
+        "刹车"
+      ],
+      "cues": [
+        "列车进站",
+        "车速",
+        "速度曲线",
+        "停车阶段",
+        "停站"
+      ],
+      "image": "artifacts/runs/science-studio-01/qa/m1/lesson3.jpg",
+      "seen": "速度曲线贴到零以后，如果图形和车辆各自补间，车头仍有可能掠过立柱。只看单帧不能识别这种滑动。",
+      "use": "固定站台和柱子。用相同的缓入缓出函数取瞬时速度，积分给车身位移，按行程更新轮子。第 678 至 702 帧，图上时间继续走，曲线保持零值，车辆参考点固定在 776 像素。",
+      "test": "先单独试减速、停车和再启动。把停车段逐帧的位置作相等校验，抽头中尾三帧比对同一根立柱。读图时留出停车时间的长度。",
+      "limit": "这是运动示意。若声称重现真实车次，就需要真实里程、速度和停站数据。镜头跟车时要在场景坐标系验证位置。",
+      "refs": {
+        "动作试拍": "artifacts/runs/science-studio-01/work/metro-stop.mp4",
+        "位移与曲线": "artifacts/runs/science-studio-01/source/commute.py",
+        "停车帧": "artifacts/runs/science-studio-01/qa/m1/physics.json",
+        "修正轨道亮度": "artifacts/runs/science-studio-01/qa/boards/r3.jpg"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "sha256": "01b11c363ef2ec1228027dd3d9ec3df204e07d4284effdc866d81a3d19cfb057"
+}

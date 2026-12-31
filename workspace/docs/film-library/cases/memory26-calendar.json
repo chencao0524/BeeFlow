@@ -1,0 +1,64 @@
+{
+  "id": "memory26-calendar",
+  "title": "热梗日历 · 十二个月猜完再排回去",
+  "edition": "03 · 成片一版",
+  "date": "2026-12-29",
+  "status": "制作复核",
+  "basis": "成片 1176 帧、16 组局部核对和原速播放。观众效果待发布验证。",
+  "movie": "artifacts/delivery/03-热梗日历/热梗日历.mp4",
+  "poster": "artifacts/runs/take01/qa/calendar-film.jpg",
+  "intro": "一匹撇嘴小马两次入题，第一次讲表情，第二次讲手艺。十二个动作最后排回同一张年历。",
+  "refs": {
+    "逐项审片": "docs/03-逐项审片.md",
+    "选材": "docs/素材采用.md",
+    "月份依据": "docs/来源与取舍.md",
+    "逐帧": "artifacts/qa/mem03v1/index.html"
+  },
+  "library_ids": [
+    "calendar-register-grid",
+    "voice-qinghe-a",
+    "mark-qinghe-radio-light",
+    "post-ffmpeg",
+    "frame-media-review",
+    "memo26-beat",
+    "memo26-move-c09b",
+    "memo26-move-c12"
+  ],
+  "uses": {
+    "calendar-register-grid": {
+      "outcome": "调整",
+      "note": "每个格子从同一套月份和镜号自动排，防止排序后答案和镜头错位。题目可以打乱，末页只剩一套按月排的答案。",
+      "proof": "artifacts/runs/take01/qa/tailproof.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "calendar-motion-recap",
+      "title": "把打乱的题按月份排回去，复用每一镜选中的动作",
+      "stage": "动作",
+      "styles": [
+        "生活喜剧",
+        "动效日历"
+      ],
+      "tags": [
+        "热梗",
+        "猜月份",
+        "剪辑",
+        "动态拼图",
+        "复看",
+        "同一角色"
+      ],
+      "image": "artifacts/runs/take01/qa/tail-grid.jpg",
+      "seen": "原来的捧花镜头有一个红发夹滑向脸。如果结尾按最早的文件名直接取片，正片换掉的问题会在小格里重现。",
+      "use": "逐题保存选片编号、首尾帧和答案。先按播放次序剪主片，再按月份从选片表读同一批源。按小格单独选构图，给问题和年月留空。",
+      "test": "先查十二个月互不重复，再看每格首中尾。发夹、笑脸和毛线嘴要与放大的镜头对上。尾页按 24 帧取整，衔接到最后一个画面。",
+      "limit": "本片选的是传播节点。不能从单个作品的发布时间推出首次走红或全月排名。缩略画面不能取代前面每题的完整答案。",
+      "refs": {
+        "尾页生成": "artifacts/runs/take01/source/tail02.py",
+        "采用镜头": "artifacts/runs/take01/work/tail.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-memory-02",
+  "sha256": "7b93c8f5d26145824a65fe5002463fd2dc3f7b28469bd7db97efc2380ea79a49"
+}

@@ -1,0 +1,85 @@
+{
+  "run": "20261230-215712",
+  "checks": [
+    {
+      "id": "hfgh-decision-tree",
+      "exit": 1,
+      "ok": false,
+      "lintErrors": 1,
+      "runtimeErrors": 0,
+      "layoutErrors": 11,
+      "craftWarnings": 7,
+      "report": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-decision-tree.json"
+    },
+    {
+      "id": "hfgh-electric-studio",
+      "exit": 1,
+      "ok": false,
+      "lintErrors": 3,
+      "runtimeErrors": 0,
+      "layoutErrors": 0,
+      "craftWarnings": 0,
+      "report": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-electric-studio.json"
+    },
+    {
+      "id": "hfgh-glitch-title",
+      "exit": 1,
+      "ok": false,
+      "lintErrors": 3,
+      "runtimeErrors": 0,
+      "layoutErrors": 0,
+      "craftWarnings": 0,
+      "report": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-glitch-title.json"
+    },
+    {
+      "id": "hfgh-nyt-chart",
+      "exit": 1,
+      "ok": false,
+      "lintErrors": 3,
+      "runtimeErrors": 0,
+      "layoutErrors": 0,
+      "craftWarnings": 0,
+      "report": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-nyt-chart.json"
+    },
+    {
+      "id": "hfgh-vignelli",
+      "exit": 1,
+      "ok": false,
+      "lintErrors": 8,
+      "runtimeErrors": 5,
+      "layoutErrors": 2,
+      "craftWarnings": 1,
+      "report": "docs/film-library/validation/20261230/rerun-20261230-215712/hfgh-vignelli.json"
+    },
+    {
+      "id": "hf-balloon",
+      "exit": 0,
+      "ok": true,
+      "lintErrors": 0,
+      "runtimeErrors": 0,
+      "layoutErrors": 0,
+      "craftWarnings": 0,
+      "report": "docs/film-library/validation/20261230/rerun-20261230-215712/hf-balloon.json"
+    },
+    {
+      "id": "hf-trains",
+      "exit": 0,
+      "ok": true,
+      "lintErrors": 0,
+      "runtimeErrors": 0,
+      "layoutErrors": 0,
+      "craftWarnings": 0,
+      "report": "docs/film-library/validation/20261230/rerun-20261230-215712/hf-trains.json"
+    },
+    {
+      "id": "hf-wall",
+      "exit": 0,
+      "ok": true,
+      "lintErrors": 0,
+      "runtimeErrors": 0,
+      "layoutErrors": 0,
+      "craftWarnings": 0,
+      "report": "docs/film-library/validation/20261230/rerun-20261230-215712/hf-wall.json"
+    }
+  ]
+}

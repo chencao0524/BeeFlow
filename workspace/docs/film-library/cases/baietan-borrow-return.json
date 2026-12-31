@@ -1,0 +1,200 @@
+{
+  "id": "baietan-borrow-return",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "45 秒 · 借朱还花",
+  "status": "制作复核",
+  "basis": "根据原片反馈重剪。核对无字节选、完整时间线和同帧对照。可见动作和反应以成片为准，未做观众盲测，尚待用户观看。",
+  "movie": "artifacts/delivery/白鹅潭-借一点红-修订版-45秒-蜂羽映境.mp4",
+  "poster": "artifacts/runs/kapok-02/qa/逐镜-03/白狮衔花.png",
+  "intro": "广彩盘边，一把团扇抢先接住画师将落的朱红。她让白狮睁了眼。白狮送回一朵木棉，她把它还到那朵未画完的金线花上。",
+  "refs": {
+    "看修订全片": "artifacts/delivery/白鹅潭-借一点红-修订版-45秒-蜂羽映境.mp4",
+    "无字看故事": "artifacts/runs/kapok-02/qa/借一点红-无字看故事-24秒.mp4",
+    "打开看片页": "artifacts/runs/kapok-02/qa/看片.html",
+    "左前版右修订": "artifacts/runs/kapok-02/qa/借一点红-四处新旧对照-半速.mp4",
+    "分镜思路": "docs/scripts/借一点红-借与还.md",
+    "成片复核": "docs/qa-借与还.md",
+    "实际取样": "artifacts/runs/kapok-02/output/master-03/sources.json",
+    "修改取舍": "artifacts/runs/kapok-02/qa/repair_decisions.jsonl",
+    "四版回读": "artifacts/runs/kapok-02/qa/release-03.json"
+  },
+  "uses": {
+    "thread-story": {
+      "outcome": "调整",
+      "note": "把原有的一条线换成一滴借来的颜色。开头明示金线空花，结尾把同一个空位画完。",
+      "proof": "artifacts/runs/kapok-02/qa/逐镜-03/借和还.jpg"
+    },
+    "single-drop-transfer": {
+      "outcome": "调整",
+      "note": "原片虽只有一滴，珠形跟着眼皮上升仍显悬空。这次让扇沿遮住压扁的一刻，红痕留在黑漆上。",
+      "proof": "artifacts/runs/kapok-02/qa/逐镜-03/朱红接触.jpg"
+    },
+    "drum-response": {
+      "outcome": "沿用",
+      "note": "第一下鼓触眼，第二下鼓落在抬眉与收扇。全片音轨不变。",
+      "proof": "artifacts/runs/kapok-02/qa/逐镜-03/10.mp4"
+    },
+    "fan-motif-in-motion": {
+      "outcome": "调整",
+      "note": "转腕时投影同一把绢扇在相邻镜头的活动绣纹。供纹画面上的旧珠排除在外，以免收扇时重生。",
+      "proof": "artifacts/runs/kapok-02/qa/扇缘-07.jpg"
+    },
+    "quiet-gesture": {
+      "outcome": "沿用",
+      "note": "先看睡着的狮，再看扇缘，最后把眼神送回去。保留扶扇松指的动作，只收一点头肩比例。",
+      "proof": "artifacts/runs/kapok-02/qa/逐镜-03/09.mp4"
+    },
+    "gaze-then-smile": {
+      "outcome": "调整",
+      "note": "眼珠斜挑和嘴角同步用力会抢走谢意。低眉轻颔后向狮头看，切回中景仍然闭唇。",
+      "proof": "artifacts/runs/kapok-02/qa/旧新-谢礼.jpg"
+    },
+    "title-safe-vignette": {
+      "outcome": "沿用",
+      "note": "将广彩和粤剧题签提前收起，留出接朱和望灯的动作区。分别比较开关题签和水印后的解码结果。",
+      "proof": "artifacts/runs/kapok-02/qa/逐镜-03/七处题签.jpg"
+    },
+    "same-frame-review": {
+      "outcome": "沿用",
+      "note": "保留前版，做左右同格对照并映射回主片时间线。",
+      "proof": "artifacts/runs/kapok-02/qa/借一点红-四处新旧对照-半速.mp4"
+    },
+    "score-lock": {
+      "outcome": "沿用",
+      "note": "保留混音和时间基准，逐版核对 AAC 内容与九段偏移。",
+      "proof": "artifacts/runs/kapok-02/qa/release-03.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "story-in-the-missing-piece",
+      "title": "先让观众看见缺口，结尾亲手补上",
+      "stage": "叙事",
+      "styles": [
+        "文化短片",
+        "国风叙事",
+        "无对白短片"
+      ],
+      "tags": [
+        "无字",
+        "因果",
+        "借还",
+        "还礼",
+        "首尾呼应",
+        "留白",
+        "点睛",
+        "回盘"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "剧本成立但观众看不出来",
+        "开头结尾只有颜色相同",
+        "一串漂亮的画面不成故事",
+        "关掉字幕就看不懂"
+      ],
+      "image": "artifacts/runs/kapok-02/qa/逐镜-03/借和还.jpg",
+      "seen": "旧片里笔尖已经划过金色花蕊。到下一机位，笔又凝出红珠。观众难以知道有一笔被借走。新剪第 77 格同时看得见笔、扇和空花，第 78 格才让人看清执扇的是谁。",
+      "use": "先让观众看清一件尚未完成的事。在结果发生前，让主角伸手改变它。保留缺口和两个邻近标记。下一次见到同一处时，安排主角把手中物件送回，留足一步让观众看见完成后的状态。",
+      "test": "先剪掉旅行与背景知识，按原速留起因、接触、反应、归位。关闭声音和文字。让第一次看的人说出缺什么、谁拿走、用在哪里、谁还给谁。再把支线放回原片复看。",
+      "limit": "画面能核对物件是否出现。是否看懂仍需第一次看的观众回答。节选不能代替长版节奏测试。",
+      "refs": {
+        "无文字节选": "artifacts/runs/kapok-02/qa/借一点红-无字看故事-24秒.mp4",
+        "物件与方位": "artifacts/runs/kapok-02/qa/回环读数-03.json",
+        "开头": "artifacts/runs/kapok-02/qa/逐镜-03/01.mp4",
+        "收尾": "artifacts/runs/kapok-02/qa/逐镜-03/15.mp4",
+        "实剪": "docs/scripts/借一点红-借与还.md"
+      }
+    },
+    {
+      "id": "contact-on-curved-lacquer",
+      "title": "朱红碰上漆眼时，从珠变成印",
+      "stage": "动作",
+      "styles": [
+        "近景合成",
+        "国风叙事"
+      ],
+      "tags": [
+        "朱红",
+        "颜色转移",
+        "漆眼",
+        "浮空",
+        "遮挡",
+        "接触",
+        "反射",
+        "压扁",
+        "点睛"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "水滴浮在眼球上",
+        "触碰后像玻璃珠贴在表面",
+        "收回道具还多出来一滴",
+        "眼皮提前动"
+      ],
+      "image": "artifacts/runs/kapok-02/qa/逐镜-03/朱红接触.jpg",
+      "seen": "第 659 格眼睑在扇沿后方，661 格朱珠被压扁，662 格起漆眼只有薄印，稍后露出弯曲的红色倒影。旧版的珠形跟着眼皮上升。",
+      "use": "先画出移动的近物边缘和承接面。近物先挡住交点。软质传递物在接触中变薄，离手后随承接面反光，原持有物走空。让接受者在接触后响应。",
+      "test": "连续看贴近、压住、离开和下一次遮挡。暂停检查最窄的一刻，再看原速，确认动作读作一次触碰。复核扇子背面有无旧颜色跟回来。",
+      "limit": "弧面漆光只适用于类似材质。纸和织物应看染开、纤维或吸收。首触与抬眼的帧数随动作和音乐重新定。",
+      "refs": {
+        "近景": "artifacts/runs/kapok-02/qa/逐镜-03/10.mp4",
+        "运动接触": "artifacts/runs/kapok-02/source/point.py",
+        "绢面倾角": "artifacts/runs/kapok-02/source/peony.py",
+        "收扇": "artifacts/runs/kapok-02/source/withdraw.py",
+        "旧新": "artifacts/runs/kapok-02/qa/借一点红-四处新旧对照-半速.mp4"
+      }
+    },
+    {
+      "id": "lead-the-eyeline",
+      "title": "先让人看见她在看什么",
+      "stage": "转场",
+      "styles": [
+        "戏曲人物",
+        "文化短片",
+        "含蓄表演"
+      ],
+      "tags": [
+        "眼神",
+        "花旦",
+        "鱼灯",
+        "克制",
+        "眨眼",
+        "望灯",
+        "视线方向",
+        "近景",
+        "表情"
+      ],
+      "media": [
+        "live",
+        "lantern"
+      ],
+      "cues": [
+        "光斑擦过眼睛像异物",
+        "抬眼显得轻佻",
+        "突然瞪眼咧嘴",
+        "切近后不知道在看谁"
+      ],
+      "image": "artifacts/runs/kapok-02/qa/逐镜-03/眼神与回礼.jpg",
+      "seen": "旧片第 400 至 402 格有一道金光横穿眉眼，随后人物向右急转，下一机位灯鱼却向左游。新剪先交代鱼灯从扇后抬起，花旦继续望向左方，再见鱼群。",
+      "use": "在前一景先露出目标的轮廓和方向。给视线一个稳定落点。近景只留一次轻眨或颔首，眉、头和嘴角避免同时用力。回到中景接住同一侧视线。",
+      "test": "先看人物与目标同框的尾帧，再看特写进入、眨眼中段、定睛和反打的首帧。把画面缩小后看一遍，确认轮廓够清楚。回到原尺寸检查睫毛、眼白、嘴角和额头。",
+      "limit": "这是一场克制的谢意与好奇。喜剧或台口亮相有意放大的眼神应按剧情另判。",
+      "refs": {
+        "前后连续": "artifacts/runs/kapok-02/tests/light-hd-01.mp4",
+        "望灯新旧": "artifacts/runs/kapok-02/qa/旧新-望灯.jpg",
+        "低眉还礼": "artifacts/runs/kapok-02/qa/旧新-谢礼.jpg",
+        "新拍提示": "artifacts/runs/kapok-02/prompts/reading-sky.txt",
+        "遮挡顺序": "artifacts/runs/kapok-02/source/guidelight.py"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-25",
+  "sha256": "25132fc7ddce43d613802d5edb23f9d08a04b64b23e977b4617466711742b01c"
+}

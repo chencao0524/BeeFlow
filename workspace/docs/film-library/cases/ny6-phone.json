@@ -1,0 +1,39 @@
+{
+  "id": "ny6-phone",
+  "title": "一年前的电话",
+  "date": "2026-12-29",
+  "edition": "审看02",
+  "status": "制作复核",
+  "basis": "导出文件解码、抽帧，观众反馈待收。",
+  "movie": "artifacts/delivery/青禾跨年六条-审看02/05-一年前的电话/一年前的电话.mp4",
+  "intro": "同一人隔年通话用明暗与上下画幅区分",
+  "refs": {
+    "制作记录": "docs/剪辑实录.md"
+  },
+  "cards": [
+    {
+      "id": "ny6-phone-review",
+      "title": "同一人隔年通话用明暗与上下画幅区分",
+      "tags": [
+        "跨年",
+        "镜头",
+        "一年前的电话"
+      ],
+      "stage": "动作",
+      "styles": [
+        "图文"
+      ],
+      "image": "artifacts/runs/take01/qa2/final5/grid.jpg",
+      "seen": "楼梯和厨房人物相同，首屏文字容易与脸重叠。",
+      "use": "把标题压在上画面下沿，日期分别随冷暖画面，听筒端限频。",
+      "test": "比较首帧、第五秒、关键转折和最后一帧，复查实际输出的时间戳。",
+      "limit": "相册式对白，无实时嘴型。",
+      "refs": {
+        "解码": "artifacts/runs/take01/qa2/final5/check.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "815fa892b281cee4c491c2c9852564dd73e3216eb072e0e4c9143f88ca135f6d",
+  "poster": "artifacts/runs/take01/qa2/final5/grid.jpg"
+}

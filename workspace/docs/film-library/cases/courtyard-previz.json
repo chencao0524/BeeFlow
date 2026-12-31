@@ -1,0 +1,367 @@
+{
+  "id": "courtyard-previz",
+  "title": "掩笑与花窗",
+  "edition": "三维预演、首图、重绘和前景保护",
+  "status": "制作复核",
+  "basis": "两段 33 格镜头，实际跑过 12 次本地 LTX 2.5。扇法用已有演员底片叠三维道具，花窗从三维场景起步。每段一个种子。核过运动、颜色、机位和静音片。没有比较其他引擎、完整片成本或观众反馈。",
+  "sample": "artifacts/runs/courtyard-01/qa/pair-02-fan.jpg",
+  "poster": "artifacts/runs/courtyard-01/qa/visible-petals.jpg",
+  "intro": "让手腕先沉后抬，扇沿掩口露眼。另一镜让右侧屏风先开，木棉从门后显露。尝试把动作、颜色和精确轮廓分别交给适合的环节。",
+  "refs": {
+    "同步看片": "artifacts/delivery/预演对照.html",
+    "同条件试验": "docs/试验结果.md",
+    "来源及六段观察": "docs/insights.md",
+    "复核记录": "docs/qa.md",
+    "逐条取舍": "artifacts/runs/courtyard-01/qa/repair_decisions.jsonl",
+    "核对输入与回读": "artifacts/runs/courtyard-01/qa/integrity.json",
+    "原创花窗直出": "artifacts/delivery/木棉花窗-三维直出-1080p.mp4"
+  },
+  "cards": [
+    {
+      "id": "camera-horizon-proof",
+      "title": "相机只准横移时，拿一帧多余的竖偏做反例",
+      "stage": "造型",
+      "styles": [
+        "三维预演"
+      ],
+      "tags": [
+        "Blender",
+        "横移",
+        "机位",
+        "镜头参数",
+        "镜头跳动",
+        "投影",
+        "相机副本"
+      ],
+      "cues": [
+        "机位横移",
+        "相机横移",
+        "垂直偏移",
+        "镜头偏移"
+      ],
+      "image": "artifacts/runs/courtyard-01/qa/lens-proof.jpg",
+      "seen": "复制三维扇面相机后做 33 格横移，再故意只在第 695 格加 0.02 垂直偏移。记录和图像都找到了该帧，扇心多移约 10.26 像素。",
+      "use": "保留原相机和动画曲线。副本只开放一项调整，逐格比较相机世界矩阵、镜头、偏移和焦点，再从可见轮廓确认运动。",
+      "test": "用同版 previz 拍一次基准、一次单轴改动和一处故意错位，camera-check 必须只报告最后一项的错误。",
+      "limit": "只比较机位记录不能保证服装、物体或遮挡同步。像素位移特指本镜头。",
+      "refs": {
+        "三次机位核对": "artifacts/runs/courtyard-01/qa/lens-proof.json",
+        "实帧计算": "artifacts/runs/courtyard-01/source/proof_lens.py",
+        "复制与反例": "artifacts/runs/courtyard-01/source/lens.py"
+      }
+    },
+    {
+      "id": "first-motion-plate",
+      "title": "掩笑要先沉腕，把整段运动交给模型",
+      "stage": "动作",
+      "styles": [
+        "三维预演",
+        "戏曲身段"
+      ],
+      "tags": [
+        "动作预演",
+        "首图",
+        "首帧",
+        "尾帧",
+        "动作底片",
+        "抬扇",
+        "沉腕",
+        "LTX",
+        "首尾帧",
+        "Blender"
+      ],
+      "cues": [
+        "动作预演",
+        "整段动作引导",
+        "额外尾图",
+        "动作底片",
+        "首尾帧插值",
+        "沉腕轨迹"
+      ],
+      "image": "artifacts/runs/courtyard-01/qa/pair-02-path.jpg",
+      "seen": "同一首图和噪声，单给首图时团扇向上出画。加完整动作时全段扇心可辨，位置中位偏差 1.35 像素，先下沉再掩口。另加尾图后扇柄在最后几格更易分辨。单给两端图第 16 格仍偏 93.19 像素，未做出沉腕。",
+      "use": "先列转折动作与露眼条件。用同机位首图和整段静音预演试一镜，先不另传尾图。必须接回指定落点时才做同条件的尾图对照，分别复核中段和末端。",
+      "test": "至少看起势、低点、手换力和落点。先与预演自身的测量误差对比，再看原尺寸握点、眼神和花纹。",
+      "limit": "用已有活动演员与三维扇面合成。模型读入的首图会缩到试片画幅。不能由此断言纯人体灰模也能复现演员、其他模型都该弃用尾图或一个种子足以估算成功率。",
+      "refs": {
+        "四条同帧实测": "artifacts/runs/courtyard-01/qa/pair-02-fan.jpg",
+        "手指和绣纹": "artifacts/runs/courtyard-01/qa/pair-02-details.jpg",
+        "画格核对": "artifacts/runs/courtyard-01/qa/eyes-pair-02-motion.json",
+        "输入条件": "docs/补试组.json",
+        "镜头": "docs/veil-full.json",
+        "生成清单": "artifacts/runs/pair-02/set.json",
+        "扇面合成": "artifacts/runs/courtyard-01/source/compose.py"
+      }
+    },
+    {
+      "id": "occluded-color",
+      "title": "首图里看不到的花，要提前给颜色",
+      "stage": "造型",
+      "styles": [
+        "三维预演",
+        "微缩舞台"
+      ],
+      "tags": [
+        "灰模",
+        "底色",
+        "有色预演",
+        "材质",
+        "光色",
+        "开门",
+        "木棉",
+        "色彩丢失",
+        "物体显露"
+      ],
+      "cues": [
+        "灰模",
+        "有色预演",
+        "材质与光色",
+        "底色试验",
+        "从屏风后显露"
+      ],
+      "image": "artifacts/runs/courtyard-01/qa/shutters-all.jpg",
+      "seen": "同一张有色首图中，木棉藏在门后。灰模重绘第 4 格中心暖红降到零，第 8 格至末格均为零，完整材质引导的末格为 69.76%。恢复底色就能保留红花，末格为 71.35%。金边高光和侧灯层次仍弱。",
+      "use": "分清开拍时已经可见和后来才露出的物体。先在整段预演里保留关键颜色和轮廓。金属、灯光或反射本身传意时，给运动中的实物准备相应材质，留三维原片。",
+      "test": "使用相同相机和种子，先看门缝、半遮挡、开尽三处的露出顺序和颜色，再看花丝、描金、前后灯光。",
+      "limit": "中心采样也会算入金边、灯和亮部，不能当花瓣分割或审美评分。补试只恢复底色，完整材质还改了光色和反射。",
+      "refs": {
+        "三种预演": "artifacts/runs/courtyard-01/qa/three-plates.jpg",
+        "对照数据": "artifacts/runs/courtyard-01/qa/shutters-all.json",
+        "恢复底色": "artifacts/runs/courtyard-01/source/matte.py",
+        "真实预演": "artifacts/runs/courtyard-01/qa/matte-lock.json",
+        "原始设计": "docs/scripts/花窗.md",
+        "测量": "artifacts/runs/courtyard-01/source/third.py"
+      }
+    },
+    {
+      "id": "visible-surface-only",
+      "title": "重绘让金线重影，只把新表面放回可见花瓣",
+      "stage": "造型",
+      "styles": [
+        "三维预演",
+        "局部合成"
+      ],
+      "tags": [
+        "局部重绘",
+        "物体遮罩",
+        "金边",
+        "重影",
+        "保护区",
+        "可见表面",
+        "遮挡",
+        "Blender",
+        "FFV1"
+      ],
+      "cues": [
+        "物体遮罩",
+        "局部重绘",
+        "保护原像素",
+        "保留前景",
+        "金边重影",
+        "可见表面"
+      ],
+      "image": "artifacts/runs/courtyard-01/qa/visible-petals.jpg",
+      "seen": "在第 8、13 格，整幅重绘把活动屏风的金线拉成两道。以可见花瓣为界合成，33 格共 4,713,738 个受保护位置与原片解码值相同。花瓣并无明显提升，最后保留三维直出。",
+      "use": "从同一工程另拍物体通道。不要把挡在前面的门隐藏。每个对象单独赋纯色，混色边、花丝和金边保留原片。只让模型在可见纯色内部工作。",
+      "test": "先用 camera-check 核机位。在同一时钟配对原片、重绘和遮罩，试 film surface。重读每格保护区，再看边沿、被遮住的时刻和重新露出的纹理。",
+      "limit": "只适合运动同步、边界明确的片段。保护区一致不能证明遮罩正确。半透明、反射、位移或不同焦点需另查，避免把低清内容铺到高清上。",
+      "refs": {
+        "遮罩工程记录": "artifacts/runs/courtyard-01/work/visibility-01/pass.json",
+        "拍摄方法": "artifacts/runs/courtyard-01/source/paint_id.py",
+        "实际设置": "artifacts/runs/petal-surface-01/plan.json",
+        "无损读回": "artifacts/runs/courtyard-01/qa/visible-petals.json",
+        "独立核验": "artifacts/runs/courtyard-01/source/visible.py"
+      }
+    },
+    {
+      "id": "camera-edge-strips",
+      "title": "追一条移动的金线，看它何时分成两道",
+      "stage": "动作",
+      "styles": [
+        "三维预演",
+        "微缩舞台"
+      ],
+      "tags": [
+        "相机投影",
+        "边缘",
+        "拖影",
+        "门扇",
+        "运动模糊",
+        "时间切片",
+        "逐格复核"
+      ],
+      "cues": [
+        "运动拖影",
+        "门扇轨迹",
+        "金线分叉",
+        "时间切片"
+      ],
+      "image": "artifacts/runs/courtyard-01/qa/door-strips-stage.jpg",
+      "seen": "从同一条门边轨迹取上、中、下三处，重绘和预演保持右侧先开。中段的金纹在重绘中变宽并分叉，第 13 格仍见右门。",
+      "use": "从已确认的三维动画提取同一移动边界在画面的投影。将固定高度的窄条按时间向下排，横向比较原片和重绘，标记疑点再查整幅。",
+      "test": "取动画开始、加速、遮挡交接和离场前后，至少核对两种高度。同一格见两道边时确认有无倒角、突出件或景深变化。",
+      "limit": "这是按选定高度取样的观察图。投影线是三维预期，不能假装是模型检测值。过窄物体、旋转出画面的轮廓须另选切面。",
+      "refs": {
+        "几何轨迹": "artifacts/runs/courtyard-01/qa/door-positions.json",
+        "取投影": "artifacts/runs/courtyard-01/source/door_positions.py",
+        "取切片": "artifacts/runs/courtyard-01/source/doorstrips.py",
+        "回查整格": "artifacts/runs/courtyard-01/qa/visible-petals.jpg"
+      }
+    },
+    {
+      "id": "sleeve-is-not-fan",
+      "title": "圆扇出画后，别让检测器改追水袖",
+      "stage": "交付",
+      "styles": [
+        "镜头复核",
+        "戏曲身段"
+      ],
+      "tags": [
+        "目标跟踪",
+        "误识别",
+        "水袖",
+        "扇心检测",
+        "遮挡丢失",
+        "定位分数"
+      ],
+      "cues": [
+        "误识别",
+        "扇心跟踪",
+        "目标出画",
+        "检查遮挡丢失"
+      ],
+      "image": "artifacts/runs/courtyard-01/qa/measured-pair-02-first.jpg",
+      "seen": "第 12 格起多次把水袖识别为圆扇。阈值筛出 29 格，人工又驳回其中的 18 格，剩 11 格。错误匹配也可能给出高分。",
+      "use": "先在有已知位置的预演上测误差，再盲找重绘目标。保留候选、描圈图和独立驳回记录。只报告可用格数和能确认的局部，缺失段断开。",
+      "test": "把物体出画、同色袖口进入和重新露出做成反例。逐格看轮廓和中心，轨迹不全时不要拿局部均值评价整镜。",
+      "limit": "本次找亮圆扇的方法只校过固定机位和暗底。对深色、变形或侧转目标另定方法和阈值。",
+      "refs": {
+        "原始定位": "artifacts/runs/courtyard-01/qa/measured-pair-02-first.json",
+        "驳回证据": "artifacts/runs/courtyard-01/qa/eyes-pair-02-first.json",
+        "实测程序": "artifacts/runs/courtyard-01/source/gauge.py",
+        "人工复核": "artifacts/runs/courtyard-01/source/inspect_fan.py"
+      }
+    },
+    {
+      "id": "anchor-draws",
+      "title": "对照额外尾图时，同一个种子还不够",
+      "stage": "交付",
+      "styles": [
+        "本地推理",
+        "镜头复核"
+      ],
+      "tags": [
+        "采样噪声",
+        "尾图",
+        "尾帧",
+        "A/B",
+        "随机种子",
+        "可重复",
+        "LTX",
+        "局部试验"
+      ],
+      "cues": [
+        "同噪声",
+        "采样噪声",
+        "尾图对照",
+        "相同随机种子",
+        "尾帧对照"
+      ],
+      "image": "artifacts/runs/courtyard-01/qa/random-steps.jpg",
+      "seen": "本地采样额外取 144 个参考位置的噪声，随即覆盖。只给首图与另加尾图的两路在第 2 至 7 步主通道上抽到不同噪声。修正后八步一致，两条不加尾图的完整视频都精确复现。",
+      "use": "只为原序列抽扰动。先用不载模型的小试对照每一步和辅助通道的随机状态，再用同一输入复跑两条不加尾图的基准。旧条件不混入补试。",
+      "test": "选同一幅首图、文本、引擎、种子和时钟，记录各步扰动。做原版与修订版的无尾图基准及新版本内的有无尾图对照。",
+      "limit": "同噪声只控制这一项差异。附加参考会改变序列长度和注意力。不能假设不同模型、设备或服务能逐像素复现。",
+      "refs": {
+        "补试设计": "artifacts/runs/courtyard-01/qa/尾图补试.md",
+        "原版小试": "artifacts/runs/courtyard-01/qa/noise-adapter-02.json",
+        "修正小试": "artifacts/runs/courtyard-01/qa/noise-adapter-03.json",
+        "探针": "artifacts/runs/courtyard-01/source/probe_rng.py",
+        "实拍核验": "artifacts/runs/courtyard-01/qa/integrity.json"
+      }
+    },
+    {
+      "id": "one-load-many-takes",
+      "title": "同镜试多种条件，把准备时间和取样时间分开",
+      "stage": "交付",
+      "styles": [
+        "本地推理",
+        "镜头复核"
+      ],
+      "tags": [
+        "批量对照",
+        "guide-set",
+        "冷启动",
+        "复跑",
+        "复用文本",
+        "LTX",
+        "本地渲染耗时"
+      ],
+      "cues": [
+        "同组多条",
+        "guide-set",
+        "批量对照",
+        "对照组计时",
+        "读取模型耗时"
+      ],
+      "image": "artifacts/runs/courtyard-01/qa/cost.jpg",
+      "seen": "本机读一次视频权重约 548 至 550 秒。六条对照只读一次，后五条各约 201 至 211 秒。单条与两次成组试验中同一条首图基准，文件完全相同。",
+      "use": "先核所有输入和运行目录。用 guide-set 预先准备去重文本，同一进程串行复用已验权重，每条重置种子。分开记首次载入、共享文本和逐条执行。",
+      "test": "同时跑一条独立基准和一组包含该基准的试验，核对输入、成员回执、模型读取次数和同条件输出。检查峰值内存再决定组长。",
+      "limit": "这是本机短镜头的记录。不同输入、环境和设备需要重测。仅计算模型耗时不能代表从提案到交付的完整成本。",
+      "refs": {
+        "分组计时": "artifacts/runs/courtyard-01/qa/cost.json",
+        "归档时间": "artifacts/runs/courtyard-01/source/times.py",
+        "单条": "artifacts/runs/first-01/receipt.json",
+        "整组": "artifacts/runs/compare-01/receipt.json",
+        "补试": "artifacts/runs/pair-02/receipt.json",
+        "对照设计": "docs/对照组.json"
+      }
+    }
+  ],
+  "uses": {
+    "one-hard-shot": {
+      "outcome": "沿用",
+      "note": "从花旦的整支身段里截取沉腕到掩笑的 33 格，将遮挡试验和原片隔开。",
+      "proof": "artifacts/runs/courtyard-01/qa/试验规则.md"
+    },
+    "party-grip-axis": {
+      "outcome": "调整",
+      "note": "把 Test 的瓶身轴线方法换到扇子。握点固定，在同一只手上试三个扇角，再看扇沿与眼睛、嘴角的余量。",
+      "proof": "artifacts/runs/courtyard-01/qa/angles-pose01.jpg"
+    },
+    "fan-and-gaze": {
+      "outcome": "沿用",
+      "note": "压低 18° 后露出了嘴角，抬高 18° 则逼近眉眼。原角度更利于掩口露眼。",
+      "proof": "artifacts/runs/courtyard-01/qa/angles-pose01.jpg"
+    },
+    "fan-middle-pose": {
+      "outcome": "调整",
+      "note": "把一张中间姿态扩展为逐格定位，在第 15 至 18 格看沉腕，再看上提和落点。",
+      "proof": "artifacts/runs/courtyard-01/qa/pair-02-path.jpg"
+    },
+    "occluder-order": {
+      "outcome": "调整",
+      "note": "把灯柱过人的检查换成两扇屏风。第 13 格还应看到左门压住一角，右门已让出大半花心。",
+      "proof": "artifacts/runs/courtyard-01/qa/shutters-test1-scene.jpg"
+    },
+    "party-sleeve-hold": {
+      "outcome": "调整",
+      "note": "改用三维可见部件，门、装饰和花瓣保留各自的遮挡次序，保护区的解码值不动。",
+      "proof": "artifacts/runs/courtyard-01/qa/visible-petals.jpg"
+    },
+    "same-frame-review": {
+      "outcome": "调整",
+      "note": "将版本切换改为两侧任意选片、同步逐格，并可显示沉腕目标和门边投影。",
+      "proof": "artifacts/runs/courtyard-01/qa/projection-test.json"
+    },
+    "qh-blink-control": {
+      "outcome": "调整",
+      "note": "把青禾同录音对照的思路用到无声动作，先核对素材、提示词与种子，再比每步噪声，找到尾图引起的随机数错位。",
+      "proof": "artifacts/runs/courtyard-01/qa/random-steps.jpg"
+    }
+  },
+  "batch": "20261226-wechat-previz-01",
+  "date": "2026-12-26",
+  "sha256": "fcab1e7a44282353ab418eb317a03daf0494bf0245c84abf8f5a2ec7c0adbbcc"
+}

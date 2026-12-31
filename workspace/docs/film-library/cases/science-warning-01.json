@@ -1,0 +1,86 @@
+{
+  "id": "science-warning-01",
+  "title": "地震已经发生，手机在倒数什么？",
+  "edition": "29.0 秒 · 青禾讲解第一版",
+  "status": "制作复核",
+  "basis": "870 帧本机解码，6 镜与 5 个连接点，完成正常速度听审。用户观感和平台数据待验。",
+  "movie": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/02-地震预警/02-地震预警-青禾-1080p.mp4",
+  "poster": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/02-地震预警/02-地震预警-封面-3x4.jpg",
+  "intro": "地层剖面修掉右缘黑缝，通信与地震波形状、色彩和标注分开。先撤旧图例再放提前量，避免文字相压。示例主时钟依次为纵波抵站 11.42、近屋横波 13.54、两家收到消息 15.76、远屋横波 19.98 秒。开场是预演，末段是回看，片中时间仅供示意。",
+  "refs": {
+    "逐项验收": "docs/qa-科普五条.md",
+    "逐句回听": "artifacts/runs/warning-01/配音与水印.md",
+    "分镜": "artifacts/runs/warning-01/board.md",
+    "接片": "artifacts/runs/warning-01/qa/check-m1/README.md",
+    "双封面与文案": "artifacts/runs/warning-01/封面与发布.md",
+    "真实帧号": "artifacts/runs/science-studio-01/qa/m1/lesson-frames.json"
+  },
+  "uses": {
+    "replay-selected-voice": {
+      "outcome": "沿用",
+      "note": "本批沿用青禾 K 的声线计划器，保留本条发音与节奏参数。",
+      "proof": "artifacts/runs/science-studio-01/voice/test02/timing2.json"
+    },
+    "presenter-question-reveal": {
+      "outcome": "调整",
+      "note": "首读和定稿文字相同。定稿在“那近处呢”留出问句的回转，“可能”清楚，末句缓落，没有警报式紧张感。转写中的“他”和“它”同音，片中用“它”。",
+      "proof": "artifacts/runs/warning-01/配音与水印.md"
+    },
+    "one-measure": {
+      "outcome": "调整",
+      "note": "0–2 秒旋转剖面，开场直接给出“地震已经发生，手机为何还在倒计时”。3.67 秒题签点明估算的是强震动到达时间。再看近远两户，20.27 秒切回近处，用同一条消息的两个结果解释限制。可暂停比较两行时间轴。",
+      "proof": "artifacts/runs/science-studio-01/qa/m1/lesson2.jpg"
+    },
+    "vertical-logo-phone-width": {
+      "outcome": "沿用",
+      "note": "同一双语母版按 312 像素宽导出，暗底和高亮运动中核对。",
+      "proof": "artifacts/runs/science-studio-01/qa/m1/joins2.jpg"
+    },
+    "one-hard-shot": {
+      "outcome": "沿用",
+      "note": "先试关键关系和难点动作，再合成长片。",
+      "proof": "artifacts/runs/science-studio-01/qa/boards/q4.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "wave-arrival-clock",
+      "title": "把波前到达和消息发送放在同一条时间轴上",
+      "stage": "叙事",
+      "styles": [
+        "信息图",
+        "微缩摄影"
+      ],
+      "tags": [
+        "波前",
+        "台站",
+        "延迟",
+        "地震预警",
+        "剖面",
+        "先后",
+        "信息图重叠"
+      ],
+      "cues": [
+        "地震预警",
+        "波前",
+        "纵波",
+        "横波",
+        "到达时间"
+      ],
+      "image": "artifacts/runs/science-studio-01/qa/m1/lesson2.jpg",
+      "seen": "近屋先感到横波、远屋先见消息。前一稿里波的图例和提前量解释挤到了一起。若分别控制计时条，二者很容易错拍。",
+      "use": "以一个发震时刻驱动两个半径。台站检测后另留处理和传输时间。本次示意中，11.42 秒检测，13.54 秒近屋横波到，15.76 秒传达，19.98 秒远屋横波到。先撤图例再加消息与横波的时间差。片尾两条线按同一个时钟回看。",
+      "test": "同时截取抵站、近屋、收到消息、远屋与回看，按各自距离和模型波速复算。静音观看时应能分清消息和地震波，遮住一行再看另一行是否仍成立。",
+      "limit": "各数值只用于演示。真实预警有台网和通信差异，强震动可能更晚出现。不可用本组数值预估安全时间或仿制真实警报。",
+      "refs": {
+        "图例相压": "artifacts/runs/science-studio-01/qa/boards/q2/t017.84.jpg",
+        "撤图例后": "artifacts/runs/science-studio-01/qa/boards/q4/t017.99.jpg",
+        "波前与时间线": "artifacts/runs/science-studio-01/source/quake.py",
+        "复算": "artifacts/runs/science-studio-01/qa/m1/physics.json"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "sha256": "8086794935c3ca437557d967fa5325ae6c56cf4c9050e482c9bf45adf98f73e9"
+}

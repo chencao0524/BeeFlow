@@ -1,0 +1,81 @@
+{
+  "id": "baietan-kapok-focus",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "点睛侧脸 · 同帧局部重算",
+  "status": "制作复核",
+  "basis": "制作中对同一段 97 帧的本机试验。演员占画面较小，服饰、眼线与发饰已检查。此条只说明局部取舍，未表示全片已完成或已由用户验收。",
+  "sample": "artifacts/runs/kapok-01/qa/点睛侧脸-同帧半速.mp4",
+  "poster": "artifacts/runs/kapok-01/qa/点睛侧脸-同帧试片.png",
+  "intro": "一个宽镜头既要容下白狮的眼睛，又得看清花旦抬头。保留点睛时刻和手上的扇子，只给抬头这段表演重新分配足够的像素。左边原动作，右边局部重算。",
+  "refs": {
+    "半速原位对照": "artifacts/runs/kapok-01/qa/点睛侧脸-同帧半速.mp4",
+    "同帧局部": "artifacts/runs/kapok-01/qa/点睛侧脸-同帧试片.png",
+    "放大动作区域": "artifacts/runs/kapok-01/source/detail_area.py",
+    "控制接缝": "artifacts/runs/kapok-01/source/inset.py",
+    "可复做对照": "artifacts/runs/kapok-01/source/probes.py"
+  },
+  "uses": {
+    "same-frame-review": {
+      "outcome": "沿用",
+      "note": "同一条视频的第 0、16、56 帧统一到 1920 宽后取等大局部，又按 12 帧每秒复查全段，能看到眼线和发片变化。",
+      "proof": "artifacts/runs/kapok-01/qa/点睛侧脸-同帧试片.png"
+    },
+    "repair-range": {
+      "outcome": "调整",
+      "note": "最初带进了转扇的局部，扇子旁有重影。回到肩线以内，收窄到手离开后才暂时放宽的范围。",
+      "proof": "artifacts/runs/kapok-01/tests/regard-fan.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "moving-portrait-detail",
+      "title": "远处的人脸发虚，先给这一段表演留下更多像素",
+      "stage": "动作",
+      "styles": [
+        "微缩实景",
+        "戏曲",
+        "国风叙事"
+      ],
+      "tags": [
+        "人物一致性",
+        "表情",
+        "局部增强",
+        "脸部模糊",
+        "同帧",
+        "远景",
+        "眼妆",
+        "视频精修",
+        "清晰度",
+        "头饰"
+      ],
+      "media": [
+        "live",
+        "life"
+      ],
+      "cues": [
+        "角色脸糊",
+        "人太小",
+        "眼睛糊",
+        "五官不清楚",
+        "发丝发虚",
+        "转身变脸",
+        "镜头拉近"
+      ],
+      "image": "artifacts/runs/kapok-01/qa/点睛侧脸-同帧试片.png",
+      "seen": "左侧原片的睫毛、鬓角和耳垂混在边缘噪点里。右侧可分清眼线、发片和长耳坠。中间一排眨眼时刻有改变，颈边也多露出一点坠饰。",
+      "use": "先保留可用的完整运动。对这一段视频的时空特征做空间放大，再按人物整个动作范围裁出带背景余量的窗口。沿用该动作原有的多个角度和时间点，只精修这个窗口。回贴时沿肩线过渡，扇柄、手指和已确定的接触保留原动态。",
+      "test": "同源同一格，左右用同一画幅和同一像素比例。挑接触前、接触时、离开后的表情，看目光、鼻尖、发缝和耳坠，再半速逐格看手从脸前过去时，是否留下第二个轮廓。",
+      "limit": "适用于手上有原始视频特征、对应机位原画和时位的生成项目。局部重算会改变微表情和细饰。需要逐字口型、精确眨眼或真实人物还原时，优先用原素材或另拍特写。",
+      "refs": {
+        "半速原位对照": "artifacts/runs/kapok-01/qa/点睛侧脸-同帧半速.mp4",
+        "同帧局部": "artifacts/runs/kapok-01/qa/点睛侧脸-同帧试片.png",
+        "放大动作区域": "artifacts/runs/kapok-01/source/detail_area.py",
+        "控制接缝": "artifacts/runs/kapok-01/source/inset.py",
+        "可复做对照": "artifacts/runs/kapok-01/source/probes.py"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "a237990d30c2350160717f9939c51abf2d31da4d985e475fca7dde30b6e316f6"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "qinghe-making-trains-01",
+  "title": "同一句旁白，AI怎么剪出三种完全不同的感觉？",
+  "edition": "青禾电台 · AI 视频制作试作 04 · 第一版",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/AI视频制作-五条仿作-第一版/04-一句三剪/青禾电台-04-一句三剪.mp4",
+  "poster": "artifacts/delivery/AI视频制作-五条仿作-第一版/04-一句三剪/封面-3x4.jpg",
+  "basis": "本机查看成片和独立封面，回听完整混音并检查解码画面。读 Vibe Motion 与 EVA 的漫画分格线索，自画三组镜头。三段播报干声逐样本一致，景别、剪辑和音效均有变化。 仅为制作端复核。未收到用户对本片的评价，没有发布或受众数据。",
+  "intro": "从 6.17 秒看海边列车，9.33 秒切到钟面，12.50 秒换成冲刺漫画。重复三次同一条人声，观众可以亲自听、亲自选。",
+  "refs": {
+    "逐条取舍": "docs/film/making-05/assessment36-final.json",
+    "分镜和声音": "docs/film/making-05/04-一句三剪-制作记录.md",
+    "原作线索与公开资料": "artifacts/runs/shot-lab-01/reference/读过的技术资料.json",
+    "实际导出检查": "artifacts/runs/shot-lab-01/qa/output/cut01/4/report.json",
+    "成片接片": "artifacts/runs/shot-lab-01/qa/output/cut01/4/film.jpg",
+    "绘图程序": "artifacts/runs/shot-lab-01/source/film4.js",
+    "输出程序": "artifacts/runs/shot-lab-01/source/movie.js"
+  },
+  "cards": [
+    {
+      "id": "identical-announcement-visuals",
+      "title": "让同一条播报穿过三套镜头，先锁住原声再换节奏",
+      "stage": "声音",
+      "styles": [
+        "信息图",
+        "口播",
+        "版本对照"
+      ],
+      "tags": [
+        "同一句话",
+        "配音一致",
+        "漫画分格",
+        "播报",
+        "声音对照",
+        "素材复用",
+        "列车",
+        "时钟",
+        "节奏"
+      ],
+      "cues": [
+        "末班车",
+        "三种情绪",
+        "完全相同的配音",
+        "同一旁白",
+        "情绪对照"
+      ],
+      "image": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/04d.jpg",
+      "seen": "第一次一口气念全稿，三次相同的车次播报漏了一次，读法也未必一样。改用第二遍完整录音，把其中一条读得清楚的播报留下，配上海景、钟盘和漫画冲刺。",
+      "use": "取 24 kHz 录音中 44,232 个采样点，轻处理两端，原段写入三个 76 帧镜头的同一位置。先让画面进来，再播同一句。三遍在 24 位干声重读后完全相同。三组拟音分别接到列车、秒针、脚步关门。结尾三图并列让人选。",
+      "test": "先检查完整试读有没有遗漏，再从保存后的音频读回三个片段逐样本比较。播放 6.17、9.33、12.50 秒处，核对每一段都有完整气口。比较最后的问句和观众能否看清所有选项。",
+      "limit": "相同范围仅限干声。音乐、镜头与声效会影响感受。若要只考察景别，需同时固定剪辑时长和其他声音。此处没有受众盲测。",
+      "refs": {
+        "旅行": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/04a.jpg",
+        "悬疑": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/04b.jpg",
+        "漫画": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/04d.jpg",
+        "下一格": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/04c.jpg",
+        "声音切点": "artifacts/runs/shot-lab-01/source/lock.py",
+        "读回摘要": "artifacts/runs/shot-lab-01/proof/experiments.json",
+        "图形与节奏": "artifacts/runs/shot-lab-01/source/film4.js"
+      }
+    },
+    {
+      "id": "seekable-graphics-export",
+      "title": "把网页动效、跳转检查与 MP4 导出分别核实",
+      "stage": "交付",
+      "styles": [
+        "信息图",
+        "镜头复核"
+      ],
+      "tags": [
+        "HyperFrames",
+        "GSAP",
+        "Canvas",
+        "时间轴",
+        "跳帧",
+        "网页预览",
+        "离线导出",
+        "EPERM",
+        "FFmpeg",
+        "渲染"
+      ],
+      "cues": [
+        "HyperFrames 预览",
+        "GSAP 口播",
+        "网页动效导出",
+        "剪辑模板",
+        "预览与导出"
+      ],
+      "image": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/04a.jpg",
+      "seen": "三份真实网页在全局 HyperFrames 0.10.79 跑 lint，均无错误和警告。Chrome 跳读海边、走针、漫画和片尾，再回到相同帧，预览指纹可以恢复。一次独立 CLI 试导出在本机监听阶段收到 EPERM。",
+      "use": "在同一份场景中使用暂停的 GSAP 3.15.1 时间线。图像解码完成再按帧号定位。浏览器和离线画布共享分镜源码和同一份锁定音频。离线端逐帧把 RGBA 交 FFmpeg，按 24 帧每秒输出并解码复核。完整记录实际导出工具。",
+      "test": "用不顺序时间点跳转，最后回起点。先核对同一页面的画面指纹，再查真正导出的字幕、音频、首尾、手机尺寸和中文字体。对照 02 返工后的第 60 帧。",
+      "limit": "网页回放一致只证明这个页面在该环境能重复定位。两个绘制后端可能有字体差异。此次未通过 HyperFrames 自带导出，不能把全局安装等同于整个渲染链已可用。",
+      "refs": {
+        "编排程序": "artifacts/runs/shot-lab-01/source/hyper.py",
+        "时间线": "artifacts/runs/shot-lab-01/source/core.js",
+        "04 组合检查": "artifacts/runs/shot-lab-01/build/hf-v1/s4-lint.json",
+        "02 改后检查": "artifacts/runs/shot-lab-01/build/hf-v2/s2-lint.json",
+        "03 组合检查": "artifacts/runs/shot-lab-01/build/hf-v1/s3-lint.json",
+        "三页跳读": "artifacts/runs/shot-lab-01/proof/hf-chrome01.json",
+        "改后跳读": "artifacts/runs/shot-lab-01/proof/hf-chrome02.json",
+        "直接导出失败": "artifacts/runs/shot-lab-01/tests/hf-probe-render.log",
+        "实际编码程序": "artifacts/runs/shot-lab-01/source/movie.js",
+        "成片播放": "artifacts/runs/shot-lab-01/proof/desktop-234.json"
+      }
+    }
+  ],
+  "uses": {
+    "start-question-with-motion": {
+      "outcome": "沿用",
+      "note": "静音首帧直接提出「同一句旁白，AI剪三次能差多远？」，第一句语音和镜头同时进入问题。",
+      "proof": "artifacts/runs/shot-lab-01/qa/output/cut01/4/0000.png"
+    },
+    "qinghe-decoded-caption-check": {
+      "outcome": "沿用",
+      "note": "把 24 帧时间码对回实际干声及导出文件，末句显示到第 980 帧，之后还留 22 帧画面，结束留白与人声时长分开记录。",
+      "proof": "docs/film/making-05/04-一句三剪-制作记录.md"
+    }
+  },
+  "batch": "20261228-multi-making-01",
+  "sha256": "dcc677fbcca0ee478895ebcbcb4f3e14c86ad769c14fe32adc634a85f0abdc0c"
+}

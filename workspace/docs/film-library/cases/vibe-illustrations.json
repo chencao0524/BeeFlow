@@ -1,0 +1,47 @@
+{
+  "id": "vibe-illustrations",
+  "title": "十七种动效，从成品回看工具",
+  "edition": "自制演示 · 01",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "basis": "17 段各 4 秒，720×450，合计解码 1,632 帧。只验证自制演示。",
+  "sample": "artifacts/delivery/效果演示/films01/perspective-illusion.mp4",
+  "poster": "artifacts/delivery/效果演示/films01/perspective-illusion.jpg",
+  "intro": "以街角透视为例，展示固定前景尺度时，焦距和相机变化怎样改变街区纵深。其他十六项可在动效和工具两个分类查找。",
+  "refs": {
+    "输入方法逐项记录": "artifacts/source/VibeMotion逐项索引.json",
+    "自制绘制程序": "artifacts/runs/catalog01/source/mini.js",
+    "帧检验": "artifacts/runs/catalog01/qa/mini-checks.json"
+  },
+  "library_ids": [
+    "vm-perspective-illusion",
+    "vm-ruler-progress-render"
+  ],
+  "cards": [
+    {
+      "id": "browse-method-by-motion",
+      "title": "让工具条目先播一段可读的动作",
+      "stage": "交付",
+      "styles": [
+        "动效预览"
+      ],
+      "tags": [
+        "效果演示",
+        "工具",
+        "动效库",
+        "检索"
+      ],
+      "image": "artifacts/runs/catalog01/qa/effects.jpg",
+      "seen": "只有一个名称看不出镜头、文字和运动的差别。街区的近景几乎不动，远景大小的变化在运动时才明显。",
+      "use": "给每个方法配一段可反复播放的本地短样，在工具和动效页共用同一编号。示意另标，便于判断哪些需要重新做实片。",
+      "test": "全量解码，核对尺寸、运动帧数和网页可播放性。在手机宽度检查标题和预览不会互相遮住。",
+      "limit": "示意用自绘代码制作，不能证明外部引擎已安装或允许商用。生成正式视频还要按实际画幅试做。",
+      "refs": {
+        "全量解码": "artifacts/runs/catalog01/source/verify_gallery.py",
+        "预览拼版": "artifacts/runs/catalog01/qa/effects.jpg"
+      }
+    }
+  ],
+  "batch": "20261228-multi-library-01",
+  "sha256": "483ad91469e620f54d99ca731bc97023b9fd3a3690844971e92cb3cfba29024a"
+}

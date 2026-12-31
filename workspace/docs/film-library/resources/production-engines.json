@@ -1,0 +1,260 @@
+[
+  {
+    "id": "tool-hyperframes",
+    "title": "HyperFrames · 二维动画首选",
+    "group": "Skill 与工具",
+    "state": "本机试过",
+    "ready": true,
+    "version": "0.10.79",
+    "tags": [
+      "HyperFrames",
+      "二维",
+      "信息图",
+      "图文口播",
+      "科技动效",
+      "产品演示",
+      "网页动画",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "desc": "三个竖屏工程可按帧定位，静态检查通过。本机试片用同一分镜的 GSAP、Canvas 与 FFmpeg 导出。原生导出待验证。",
+    "use": "用已有 HTML 工程做开场和最难动作，再核对时间线、素材和出口。本机试片用同一分镜的 GSAP、Canvas 与 FFmpeg 导出。原生导出待验证。",
+    "license": "框架为 Apache 2.0，素材、脚本依赖和声音另核。限本机试作。",
+    "poster": "batches/20261228-multi-making-01/artifacts/delivery/AI视频制作-五条仿作-第一版/04-一句三剪/封面-3x4.jpg",
+    "video": "batches/20261228-multi-making-01/artifacts/delivery/AI视频制作-五条仿作-第一版/04-一句三剪/青禾电台-04-一句三剪.mp4",
+    "localSample": true,
+    "links": {
+      "选型与边界": "docs/视频生产架构.md",
+      "三个工程复验": "batches/20261228-douyin-craft-01/artifacts/qa/20261229-归档/二维工程核对.json",
+      "原预览记录": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/proof/global-verify-01.json",
+      "导出路径": "batches/20261228-multi-making-01/docs/从参考到成片的制作验证.md"
+    },
+    "source": "https://github.com/heygen-com/hyperframes",
+    "tools": [
+      "hf-wall",
+      "hf-balloon",
+      "hf-trains",
+      "seekable-graphics-export"
+    ],
+    "external": {
+      "许可原文": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE"
+    },
+    "digests": {
+      "poster": "e94aee22b1a633c505fc14abe7ff27ddc622d133b0b637a4955994a91a81e540",
+      "video": "dcc677fbcca0ee478895ebcbcb4f3e14c86ad769c14fe32adc634a85f0abdc0c"
+    }
+  },
+  {
+    "id": "tool-blender-cycles",
+    "title": "Blender · 纸艺与空间光影",
+    "group": "Skill 与工具",
+    "state": "本机试过",
+    "ready": true,
+    "version": "5.3.1",
+    "tags": [
+      "Blender",
+      "三维动画",
+      "纸艺",
+      "折叠",
+      "Cycles",
+      "产品结构",
+      "空间特效"
+    ],
+    "desc": "真实折轴、纸张纤维和接触阴影。开场样段来自试拍。",
+    "use": "先看折起中段与脚底接触。单独计时和并发计时分开看。此次只有 CPU 数据。",
+    "license": "仅复用方法。纸纹、模型、第三方程序及样片按各自来源核对。",
+    "poster": "batches/20261228-douyin-craft-01/artifacts/qa/20261229-归档/01-0000.jpg",
+    "video": "batches/20261228-douyin-craft-01/artifacts/runs/motion-01/probes/open02/1.mp4",
+    "localSample": true,
+    "links": {
+      "选型与边界": "docs/视频生产架构.md",
+      "冰城试拍": "batches/20261228-douyin-craft-01/artifacts/runs/motion-01/probes/open02/2.mp4",
+      "折轴与材质": "batches/20261228-douyin-craft-01/artifacts/runs/motion-01/source/paper.py",
+      "企鹅": "batches/20261228-douyin-craft-01/artifacts/runs/motion-01/source/chick.py",
+      "冰城": "batches/20261228-douyin-craft-01/artifacts/runs/motion-01/source/ice.py",
+      "制作测时": "batches/20261228-douyin-craft-01/artifacts/BeeFlow-八条热点-20261228/纸艺测速/实测说明.md"
+    },
+    "source": "https://www.blender.org/",
+    "tools": [
+      "paper-hinge-behind-wave"
+    ],
+    "work": "batches/20261228-douyin-craft-01/artifacts/runs/motion-01/source",
+    "digests": {
+      "poster": "acba9afd0167844df37028b0f19291bcfb233527f4d6f3ad888cbf98a70fa410",
+      "video": "3fbe85a2be87cecc127d62fa1499fa1213f45f26fe5ff1fd5962a9e075e23e77"
+    }
+  },
+  {
+    "id": "post-ffmpeg",
+    "title": "FFmpeg · 合成与整片回读",
+    "group": "Skill 与工具",
+    "state": "本机试过",
+    "ready": true,
+    "version": "9.1",
+    "tags": [
+      "FFmpeg",
+      "ffprobe",
+      "PTS",
+      "逐帧时间",
+      "音画同步",
+      "解码检查"
+    ],
+    "desc": "对同一批八条实际文件核对音视频轨、每帧显示时间及完整解码。样段展示叠加后的纸艺效果。",
+    "use": "交付前核对总帧数、时长、音轨、帧时间和结尾。解码成功仍须听看成片。",
+    "license": "依本机构建、编解码器和素材逐项核对。此处提供制作证据。",
+    "poster": "batches/20261228-douyin-craft-01/artifacts/qa/20261229-归档/02-0000.jpg",
+    "video": "batches/20261228-douyin-craft-01/artifacts/runs/motion-01/probes/open02/2.mp4",
+    "localSample": true,
+    "links": {
+      "选型与边界": "docs/视频生产架构.md",
+      "八片实测": "batches/20261228-douyin-craft-01/artifacts/qa/20261229-归档/现存八条核对.json",
+      "复核代码": "batches/20261228-douyin-craft-01/artifacts/qa/20261229-归档/核对存档.py",
+      "画布合成": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/source/movie.js"
+    },
+    "source": "https://ffmpeg.org/",
+    "tools": [
+      "seekable-graphics-export"
+    ],
+    "digests": {
+      "poster": "893b9dfd7f627798209698ce832ad4bd87b0a466694b1ceb847e7cbfb1170d77",
+      "video": "088b6926a874497d2380f5e9f916b99e5816583fe1b4c38b12186262fccbe563"
+    }
+  },
+  {
+    "id": "hf-wall",
+    "title": "作品墙里放大一条 · HyperFrames",
+    "group": "视频模板",
+    "state": "工程实测",
+    "ready": true,
+    "version": "HyperFrames 0.10.79 · GSAP 3.15.1",
+    "tags": [
+      "HyperFrames",
+      "竖屏",
+      "作品墙",
+      "信息图",
+      "产品演示",
+      "卡片",
+      "二维",
+      "HTML"
+    ],
+    "desc": "从同屏总览过渡到一条作品的改稿细节。本机试片用同一分镜的 GSAP、Canvas 与 FFmpeg 导出。原生导出待验证。",
+    "use": "先替换画面与焦点，再查上边界。数字按本批真实数量重写。 进入工程后默认暂停，先看上方同源试片。",
+    "license": "框架为 Apache 2.0，素材、脚本依赖和声音另核。限本机试作。",
+    "poster": "batches/20261228-multi-making-01/artifacts/delivery/AI视频制作-五条仿作-第一版/02-十四条幕后/封面-3x4.jpg",
+    "video": "batches/20261228-multi-making-01/artifacts/delivery/AI视频制作-五条仿作-第一版/02-十四条幕后/青禾电台-02-十四条幕后.mp4",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "work": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v2/s2",
+    "tools": [
+      "tool-hyperframes",
+      "wall-zoom-title-band",
+      "case-qinghe-making-wall-01"
+    ],
+    "localSample": true,
+    "links": {
+      "工程首页": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v2/s2/index.html",
+      "镜头脚本": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v2/s2/film.js",
+      "搭建方式": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/source/hyper.py",
+      "实际导出": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/source/movie.js",
+      "静态检查": "batches/20261228-douyin-craft-01/artifacts/qa/20261229-归档/二维工程核对.json",
+      "三次定位记录": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/proof/global-verify-01.json",
+      "实测复盘": "batches/20261228-multi-making-01/docs/从参考到成片的制作验证.md",
+      "系统终端复验": "docs/film-library/validation/20261230/rerun-20261230-215712/hf-wall.json"
+    },
+    "digests": {
+      "poster": "b3e5f8f0334a838b877fbec68e7c4cb0f27f134f1d4a1419de3f8431901036d7",
+      "video": "b2171061b33c1fdf14c90629bac84212bfc4a8c80d4c77e7be0b4dd94b99427a"
+    }
+  },
+  {
+    "id": "hf-balloon",
+    "title": "课堂气球数一数 · HyperFrames",
+    "group": "视频模板",
+    "state": "工程实测",
+    "ready": true,
+    "version": "HyperFrames 0.10.79 · GSAP 3.15.1",
+    "tags": [
+      "HyperFrames",
+      "竖屏",
+      "课堂",
+      "信息图",
+      "教学",
+      "数学",
+      "气球",
+      "二维",
+      "HTML"
+    ],
+    "desc": "让孩子数得清每组气球，再看到数量变化。本机试片用同一分镜的 GSAP、Canvas 与 FFmpeg 导出。原生导出待验证。",
+    "use": "按新题重做分组和停顿，在开始、变化、剩余三处核数。 进入工程后默认暂停，先看上方同源试片。",
+    "license": "框架为 Apache 2.0，素材、脚本依赖和声音另核。限本机试作。",
+    "poster": "batches/20261228-multi-making-01/artifacts/delivery/AI视频制作-五条仿作-第一版/03-课件变动画/封面-3x4.jpg",
+    "video": "batches/20261228-multi-making-01/artifacts/delivery/AI视频制作-五条仿作-第一版/03-课件变动画/青禾电台-03-课件变动画.mp4",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "work": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v1/s3",
+    "tools": [
+      "tool-hyperframes",
+      "balloon-count-before-lift",
+      "case-qinghe-making-balloon-01"
+    ],
+    "localSample": true,
+    "links": {
+      "工程首页": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v1/s3/index.html",
+      "镜头脚本": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v1/s3/film.js",
+      "搭建方式": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/source/hyper.py",
+      "实际导出": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/source/movie.js",
+      "静态检查": "batches/20261228-douyin-craft-01/artifacts/qa/20261229-归档/二维工程核对.json",
+      "三次定位记录": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/proof/global-verify-01.json",
+      "实测复盘": "batches/20261228-multi-making-01/docs/从参考到成片的制作验证.md",
+      "系统终端复验": "docs/film-library/validation/20261230/rerun-20261230-215712/hf-balloon.json"
+    },
+    "digests": {
+      "poster": "1a2f940fc89a93000537aa1e46012933f8154022f7b9c15ba0f993833b70667a",
+      "video": "69909ebb674dbbe7f3132e694d8f4236ea7fe7e8f09b529a5065a1ec9b3690e1"
+    }
+  },
+  {
+    "id": "hf-trains",
+    "title": "一句播报剪出三种心情 · HyperFrames",
+    "group": "视频模板",
+    "state": "工程实测",
+    "ready": true,
+    "version": "HyperFrames 0.10.79 · GSAP 3.15.1",
+    "tags": [
+      "HyperFrames",
+      "竖屏",
+      "图文口播",
+      "情绪",
+      "声音对照",
+      "剪辑",
+      "二维",
+      "HTML"
+    ],
+    "desc": "同一句播报配三种情境，比较剪辑和声音如何改变感受。本机试片用同一分镜的 GSAP、Canvas 与 FFmpeg 导出。原生导出待验证。",
+    "use": "对照时锁住干声，不同情境分别标注拟音和画面落点。 进入工程后默认暂停，先看上方同源试片。",
+    "license": "框架为 Apache 2.0，素材、脚本依赖和声音另核。限本机试作。",
+    "poster": "batches/20261228-multi-making-01/artifacts/delivery/AI视频制作-五条仿作-第一版/04-一句三剪/封面-3x4.jpg",
+    "video": "batches/20261228-multi-making-01/artifacts/delivery/AI视频制作-五条仿作-第一版/04-一句三剪/青禾电台-04-一句三剪.mp4",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "work": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v1/s4",
+    "tools": [
+      "tool-hyperframes",
+      "identical-announcement-visuals",
+      "case-qinghe-making-trains-01"
+    ],
+    "localSample": true,
+    "links": {
+      "工程首页": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v1/s4/index.html",
+      "镜头脚本": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/build/hf-v1/s4/film.js",
+      "搭建方式": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/source/hyper.py",
+      "实际导出": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/source/movie.js",
+      "静态检查": "batches/20261228-douyin-craft-01/artifacts/qa/20261229-归档/二维工程核对.json",
+      "三次定位记录": "batches/20261228-multi-making-01/artifacts/runs/shot-lab-01/proof/global-verify-01.json",
+      "实测复盘": "batches/20261228-multi-making-01/docs/从参考到成片的制作验证.md",
+      "系统终端复验": "docs/film-library/validation/20261230/rerun-20261230-215712/hf-trains.json"
+    },
+    "digests": {
+      "poster": "e94aee22b1a633c505fc14abe7ff27ddc622d133b0b637a4955994a91a81e540",
+      "video": "dcc677fbcca0ee478895ebcbcb4f3e14c86ad769c14fe32adc634a85f0abdc0c"
+    }
+  }
+]

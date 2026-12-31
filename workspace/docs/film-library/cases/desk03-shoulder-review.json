@@ -1,0 +1,25 @@
+{
+  "id": "desk03-shoulder-review",
+  "title": "和同桌见面 · 动态版03",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "逐帧缩图和重点局部，播放器静音运行零丢帧，实际有声观感待验。",
+  "movie": "artifacts/delivery/03-和同桌见面-动态版03/和同桌见面.mp4",
+  "intro": "正面相拥改成并肩靠头，避开鼻梁。收信方的回复用独立提示音代替主角口播，按相邻帧与解码音频核对。",
+  "poster": "artifacts/runs/desk03/qa/scenes.jpg",
+  "refs": {
+    "探测": "artifacts/qa/desk03final/audit.json",
+    "复核": "docs/desk03/技术审片.md"
+  },
+  "uses": {
+    "desk-calendar-action": {
+      "outcome": "调整",
+      "note": "正面相拥改成并肩靠头，避开鼻梁。收信方的回复用独立提示音代替主角口播，按相邻帧与解码音频核对。",
+      "proof": "artifacts/runs/desk03/qa/scenes.jpg"
+    }
+  },
+  "batch": "20261229-douyin-time-01",
+  "cards": [],
+  "sha256": "78feb8d2091f46c664a18ce672522e149e347646522cf15743bc765ea5d3d6da"
+}

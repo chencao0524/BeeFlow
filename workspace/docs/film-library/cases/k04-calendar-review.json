@@ -1,0 +1,25 @@
+{
+  "id": "k04-calendar-review",
+  "title": "我的淡妆计划 · K精修04",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "逐帧缩图和重点局部，播放器静音运行零丢帧，实际有声观感待验。",
+  "movie": "artifacts/delivery/01-我的淡妆计划-K精修04/我的淡妆计划.mp4",
+  "intro": "口红离脸。桌上拿铁先修正液面，再从合成版看到字幕渐变遮住杯，重做遮罩并核验原 K 音轨。",
+  "poster": "artifacts/runs/k04/qa/around.jpg",
+  "refs": {
+    "探测": "artifacts/qa/k04lock/audit.json",
+    "复核": "docs/k04/技术审片.md"
+  },
+  "uses": {
+    "glam-speech-action": {
+      "outcome": "调整",
+      "note": "口红离脸。桌上拿铁先修正液面，再从合成版看到字幕渐变遮住杯，重做遮罩并核验原 K 音轨。",
+      "proof": "artifacts/runs/k04/qa/around.jpg"
+    }
+  },
+  "batch": "20261228-douyin-glam-01",
+  "cards": [],
+  "sha256": "28fc626b704298b0d91b9f0c7cfbffaf9f43565f6486cf0030d46f7d9956c03d"
+}

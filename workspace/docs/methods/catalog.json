@@ -1,0 +1,44 @@
+{
+  "schema": "beeflow.method-catalog.v1",
+  "updated_at": "2026-12-31",
+  "methods": [
+    {
+      "method_id": "qinghe-digital-human-v1",
+      "version": "1.0.0",
+      "status": "ready",
+      "path": "qinghe-digital-human-v1/method.json",
+      "tags": ["qinghe", "digital-human", "a2v", "lipsync"]
+    },
+    {
+      "method_id": "gpu-video-v1",
+      "version": "1.0.0",
+      "status": "ready",
+      "path": "gpu-video-v1/method.json",
+      "tags": ["gpu", "video-generation", "external-worker", "cloud-switchable"]
+    },
+    {
+      "method_id": "lecture-ppt-v1",
+      "version": "1.0.0",
+      "status": "ready",
+      "path": "lecture-ppt-v1/method.json",
+      "tags": ["lecture", "ppt", "sentence-anchor", "course-video"]
+    }
+  ],
+  "profiles": [
+    {
+      "profile_id": "qinghe-hosted-infographic-v1",
+      "path": "profiles/qinghe-hosted-infographic-v1.json",
+      "status": "ready"
+    },
+    {
+      "profile_id": "gpu-a2v-ffmpeg-v1",
+      "path": "profiles/gpu-a2v-ffmpeg-v1.json",
+      "status": "ready"
+    },
+    {
+      "profile_id": "lecture-ppt-pm-v1",
+      "path": "profiles/lecture-ppt-pm-v1.json",
+      "status": "ready"
+    }
+  ]
+}

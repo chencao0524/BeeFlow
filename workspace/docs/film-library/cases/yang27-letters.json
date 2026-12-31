@@ -1,0 +1,180 @@
+{
+  "id": "yang27-letters",
+  "title": "羊年，见字吉祥",
+  "edition": "04 老友赴约 · 53 秒",
+  "date": "2026-12-30",
+  "status": "制作复核",
+  "basis": "用户反馈针对旧版，04 按新稿与录音、两桌实帧、混音与两档导出检查。未获新版用户确认，未发布。",
+  "movie": "artifacts/delivery/羊年见字吉祥-老友版/羊年，见字吉祥.mp4",
+  "poster": "artifacts/delivery/羊年见字吉祥-老友版/封面/竖封面-3x4.png",
+  "intro": "羊年给亲友送五个字。群聊后看见老友，家人祝福放到家宴。对照人物关系、杯口、组合字和画外音。",
+  "refs": {
+    "按类拆片": "docs/拆片复盘04.html",
+    "逐镜脚本": "docs/04/实录分镜.md",
+    "成片检查": "docs/04/逐项检查.md",
+    "来源与署名": "docs/04/素材来源与署名.md",
+    "看片与赠言": "artifacts/delivery/羊年见字吉祥-老友版/打开审看.html"
+  },
+  "cards": [
+    {
+      "id": "yang27-who-is-coming",
+      "title": "群里说改天聚，开门后该看见谁",
+      "stage": "叙事",
+      "styles": [
+        "绒偶",
+        "年画"
+      ],
+      "tags": [
+        "群聊",
+        "老朋友",
+        "过年",
+        "聚会",
+        "改天聚",
+        "年夜饭",
+        "人物关系"
+      ],
+      "image": "artifacts/runs/r1/qa/v4/proof/v19.jpg",
+      "seen": "原片群聊说改天聚，红门后却是爷爷奶奶和孩子。用户指出群友更像朋友，按人数说团圆也容易勾起别的联想。",
+      "use": "把老友和家人分别放到两张桌上。老友同龄、衣色和发型有别，先让三张笑脸入画。等一句“愿家里人都健健康康”再切到孩子和长辈。给群里的赠言只说见面和欢喜。",
+      "test": "先遮字幕，连看消息和开门。复述预期出现谁、看见了谁，再独听祝愿是否能自然发给远方亲友。回查贺图和置顶评论。",
+      "limit": "特定主题下的收件人判断。有明确家庭群线索时重新判断。尚无受众测试或传播数据。",
+      "refs": {
+        "旧片四帧": "artifacts/runs/r1/qa/v4/history03.jpg",
+        "改稿依据": "docs/04/改稿与分镜.md",
+        "两桌衔接": "artifacts/runs/r1/qa/v4/proof/v21.jpg",
+        "看片段": "artifacts/runs/r1/qa/v4/从改天聚到老友相见.mp4"
+      }
+    },
+    {
+      "id": "yang27-reference-interval",
+      "title": "网页逐格观察要核对相邻时间",
+      "stage": "动作",
+      "styles": [
+        "通用"
+      ],
+      "tags": [
+        "拆片",
+        "抖音",
+        "展示帧",
+        "时间戳",
+        "漏帧",
+        "逐帧"
+      ],
+      "image": "artifacts/runs/r1/qa/v4/proof/v13.jpg",
+      "seen": "V13 第一次看船舱外的帆，播放器展示计数连续，但时间间隔有一次约 33 毫秒。第二次数值也有缺口。单看计数会误以为画面连续。",
+      "use": "保留未通过的两组原始记录。0.2 倍重看得到 92.466666–92.983333 秒连续 32 格。只据可复查的窗口判断地平线和帆索的位置关系。配图取自本片红帆，未取参考作品的画面。",
+      "test": "同时核对展示计数、相邻时间、播放速率与换源。失败窗口不并入有效帧总数，换慢速后逐格对照。",
+      "limit": "网页回调能说明本次展示的时间顺序，不能证明源文件帧帧无缺。变帧率素材需另核。",
+      "refs": {
+        "现场记录": "docs/专项补查.json",
+        "分类型实测": "docs/拆片复盘04.html"
+      }
+    },
+    {
+      "id": "yang27-glyph-cut",
+      "title": "用完整的字检查偏旁交界",
+      "stage": "转场",
+      "styles": [
+        "汉字",
+        "剪纸"
+      ],
+      "tags": [
+        "偏旁",
+        "合字",
+        "遮罩",
+        "样字",
+        "金色碎角"
+      ],
+      "image": "artifacts/runs/r1/qa/v3/radicals.jpg",
+      "seen": "按固定比例切开字形时，木旁右点会被裁掉或把右部笔画留在左半边。只看合成后的整字不容易发现。",
+      "use": "把四个字的左右偏旁接缝一起放大，按字单独设分界。分别看偏旁出现、绒羊到位和完整字停留。",
+      "test": "选笔画相向最密的一帧，在原尺寸查断笔、双边和残角，再缩至手机宽度认全字。",
+      "limit": "字体、字重、宽度变化后须重新定位。拼形仅为祝福创意，不作汉字来源考证。",
+      "refs": {
+        "交界早样": "artifacts/runs/r1/qa/v3/seams01.png",
+        "对照": "artifacts/runs/r1/qa/v3/seams05.png",
+        "落字实帧": "artifacts/runs/r1/qa/v4/proof/v06.jpg",
+        "字形分区": "artifacts/runs/r1/src4/glow.js",
+        "按帧合字": "artifacts/runs/r1/src4/story.js"
+      }
+    },
+    {
+      "id": "yang27-tea-cups",
+      "title": "三只杯子合到一起时怎么判断触点",
+      "stage": "动作",
+      "styles": [
+        "绒偶"
+      ],
+      "tags": [
+        "杯口",
+        "杯子",
+        "手部",
+        "相聚",
+        "举杯",
+        "拟音"
+      ],
+      "image": "artifacts/runs/r1/qa/v4/proof/v20.jpg",
+      "seen": "单看一个杯子特写容易错过手与袖口的关系。参考 V19 说明位置，V20 提供接近与退开，V21 提供朋友互看的依据。",
+      "use": "制作端实测。以本片对应帧、构图和接片检查，结果回填04版。",
+      "test": "先看源画逐帧表，再把三个杯口的水平距离缩到最短的时段放大。确认交叠是否真像接触、手指是否连着袖口，最后决定拟音。",
+      "limit": "跟踪点在遮挡和相似的亮边处可能失效。屏幕投影重合不能单独判定两只杯接触。",
+      "refs": {
+        "原始设计": "docs/04/改稿与分镜.md",
+        "杯口定位": "artifacts/runs/r1/src4/track.py",
+        "动作实评": "artifacts/qa/final04/review.json",
+        "混音落点": "artifacts/runs/r1/qa/v4/mix.json"
+      }
+    },
+    {
+      "id": "yang27-line-clean",
+      "title": "替换一句祝福，保留其余原声",
+      "stage": "声音",
+      "styles": [
+        "通用"
+      ],
+      "tags": [
+        "改词",
+        "录音",
+        "配音",
+        "气口",
+        "音效",
+        "旧句残留"
+      ],
+      "image": "artifacts/runs/r1/qa/v4/cards.jpg",
+      "seen": "原句同时出现在旁白、画面字幕、贺图与发布材料。三条同音色试读独听都能懂，放回“改天聚”后才听出称呼后的气口差别。",
+      "use": "同一声线按前后文试三遍。A 版留出短停，发音完整。先清原人声区间，重新混入新句与桌上拟音。无损混音在 29.18–32.84 秒以外的样本逐一相同。",
+      "test": "抽取改句前后的完整上下文，逐版听。除语音和字幕外检查所有受本句影响的衍生图、播放页、赠言和平台稿。",
+      "limit": "需要分轨及原始时间线。有压缩文件时不能假定编码后的字节或边界样本完全相同。",
+      "refs": {
+        "近听": "artifacts/runs/r1/qa/v4/friends-a.wav",
+        "对照": "artifacts/runs/r1/qa/v4/friends-b.wav",
+        "三版试读": "docs/04/配音与水印.md",
+        "区间核对": "artifacts/runs/r1/qa/v4/verified-ranges.json"
+      }
+    }
+  ],
+  "uses": {
+    "one-voice": {
+      "outcome": "沿用",
+      "note": "沿用青禾 K。叫一声老朋友后停半拍，接前后两句听完整气口。",
+      "proof": "docs/04/配音与水印.md"
+    },
+    "paper-touch": {
+      "outcome": "调整",
+      "note": "保留接触点和物体所处的位置。鱼与羊先消去面部轮廓，再化金点合成鲜。",
+      "proof": "artifacts/runs/r1/qa/v4/proof/v09.jpg"
+    },
+    "embroidered-landscape": {
+      "outcome": "沿用",
+      "note": "山脊暗纹和横向水光分区，帆和倒影共用水线。",
+      "proof": "artifacts/runs/r1/qa/v4/proof/v14.jpg"
+    },
+    "grasp-one-piece": {
+      "outcome": "调整",
+      "note": "对三只杯分别检查手、杯沿与衣袖。理清重叠方向后才判断接触。",
+      "proof": "artifacts/runs/r1/qa/v4/proof/v20.jpg"
+    }
+  },
+  "batch": "20261230-douyin-yang-01",
+  "sha256": "b04fd94d846898d95fe03e401c17eb0ef74ac623fcab80fe1aa652ab991186fd"
+}

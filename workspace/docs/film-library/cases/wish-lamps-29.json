@@ -1,0 +1,38 @@
+{
+  "id": "wish-lamps-29",
+  "title": "2027好运我来接，你会接住哪一盏灯？",
+  "date": "2026-12-29",
+  "edition": "审看版",
+  "status": "制作复核",
+  "basis": "本地抽帧与解码，用户评价待收。",
+  "movie": "artifacts/delivery/07-好运我来接-混音二版/好运我来接.mp4",
+  "intro": "三盏灯先选哪盏",
+  "refs": {
+    "复核": "docs/film/07-交付复核.md"
+  },
+  "cards": [
+    {
+      "id": "wish-lamps-action",
+      "title": "三盏灯先选哪盏",
+      "tags": [
+        "动作",
+        "好运我来接"
+      ],
+      "stage": "动作",
+      "styles": [
+        "信息图"
+      ],
+      "image": "artifacts/qa/review29-07-v2/grid.jpg",
+      "seen": "月亮、花、星星同时入画，留出选择时间。",
+      "use": "逐一抬高对应物件，祝愿睡到自然醒、等到好消息和见到想见的人，烟花时三灯同亮。",
+      "test": "并排核对首帧、转折与结果，再从播放器跳转末五秒看收尾。",
+      "limit": "祝愿不作运势预测。",
+      "refs": {
+        "探测": "artifacts/qa/review29-07-v2/probe.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-wishes-01",
+  "sha256": "7a5e12871805c546ce249ea9a4b4484c0419eb2b39eb9ae3bf761ae0a6b8c1b2",
+  "poster": "artifacts/qa/review29-07-v2/grid.jpg"
+}

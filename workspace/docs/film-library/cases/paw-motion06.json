@@ -1,0 +1,26 @@
+{
+  "id": "paw-motion06",
+  "title": "小猫的毕业考 · 泥爪版06",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "旧版反馈、导出帧与音轨。效果未发布验证。",
+  "movie": "artifacts/delivery/06-小猫的毕业考-泥爪版06/小猫的毕业考.mp4",
+  "intro": "地面泥印随地砖移动，起跳之后保留到移出画面。沙发用织物颜色遮罩和独立路径。眼缝短回落后对焦，27 秒单声女声惊叫。",
+  "poster": "artifacts/runs/cat06/final/grid.jpg",
+  "refs": {
+    "探测": "artifacts/runs/cat06/final/probe.json",
+    "复核": "docs/cat06/技术审片.md",
+    "修前": "artifacts/runs/cat06/qa/leap.jpg"
+  },
+  "uses": {
+    "kitten-line-action": {
+      "outcome": "调整",
+      "note": "地面泥印随地砖移动，起跳之后保留到移出画面。沙发用织物颜色遮罩和独立路径。眼缝短回落后对焦，27 秒单声女声惊叫。",
+      "proof": "artifacts/runs/cat06/final/grid.jpg"
+    }
+  },
+  "batch": "20261229-douyin-wishes-01",
+  "cards": [],
+  "sha256": "3699214b3e9d88e03e439c9bb51666565fd8b1847193870426e6e717341de8ef"
+}

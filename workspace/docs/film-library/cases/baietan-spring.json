@@ -1,0 +1,163 @@
+{
+  "id": "baietan-spring",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "45 秒 · 还春精修版",
+  "date": "2026-12-26",
+  "status": "制作复核",
+  "basis": "用户选择还春版作底，点名复用云袖版绣鱼。已看推扇、入水、左手和周边接片，核对本机交付版并原速静音播完，两个区间半速复看。未做 QuickTime 播放或外放听审。等待用户看新版。",
+  "intro": "原先花旦的扇子忽然从远处跳到眼前。找回她继续送腕的动作，让画笔慢慢退出视线。接回云袖的鱼和清楚的左手，沿用还春原有身段和船景。",
+  "movie": "artifacts/delivery/白鹅潭-借一点红-还春精修版-45秒-蜂羽映境.mp4",
+  "poster": "artifacts/runs/kapok-spring-01/qa/reading-01/0113.png",
+  "refs": {
+    "分镜": "docs/scripts/借一点红-还春精修版.md",
+    "制作复核": "docs/qa-还春精修版.md",
+    "取舍和失败尝试": "artifacts/runs/kapok-spring-01/qa/repair_decisions.jsonl",
+    "新旧看片": "artifacts/runs/kapok-spring-01/qa/看片.html",
+    "实片读回": "artifacts/runs/kapok-spring-01/qa/delivered-01.json",
+    "素材和版本": "artifacts/runs/kapok-spring-01/output/master-01/sources.json",
+    "主片和时点": "artifacts/runs/kapok-spring-01/output/master-01/config.json",
+    "半速与原速播放器记录": "artifacts/runs/kapok-spring-01/qa/reading-01/playback.json"
+  },
+  "uses": {
+    "follow-one-fan-through": {
+      "note": "用原镜后半段取回送腕，让镜头赶上前送动作，随后回到近镜开头。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-spring-01/qa/extension.jpg"
+    },
+    "one-rim-one-exposure": {
+      "note": "把扇柄接口和金圈分段复核，右上沿露出的旧亮边用原条同位背景修正。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-spring-01/qa/reading-01/detail.jpg"
+    },
+    "fan-motif-in-motion": {
+      "note": "保留朱红在扇缘接触和翻动时的高光，检查鱼眼、扇面绣线跟着扇面推进。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-spring-01/qa/reading-01/dot.jpg"
+    },
+    "ease-at-the-rim": {
+      "note": "复用云袖中保留的圈边试探和头先出、尾随后，未对全鱼段重定时。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-spring-01/qa/reading-01/carp.jpg"
+    },
+    "swim-without-camera": {
+      "note": "逐格沿用已做过鱼腰和尾根摆动的 chase01，复核绣鱼模型的局部起伏及实际解码帧。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-spring-01/qa/reading-01/geometry.json"
+    },
+    "hem-to-water": {
+      "note": "在青色浪下接回还春版，检查 254、255 格波纹延续和船身露出方向。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-spring-01/qa/reading-01/banks.jpg"
+    },
+    "label-outside-motion": {
+      "note": "广绣标识与云袖绣鱼段一并沿用，出水与沉下时不挡住眼睛和尾丝。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-spring-01/qa/reading-01/silk-source.json"
+    },
+    "retract-through-silk": {
+      "note": "复用还春底片上修好的左手，手腕领势，指尖分次落下。第 913–943 帧已同帧复核。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-spring-01/qa/reading-01/hand.jpg"
+    },
+    "repair-range": {
+      "note": "按原母版局部取代，回看三个区间以外的 897 格、题签与整轨声音。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-spring-01/qa/reading-01/review.json"
+    },
+    "mark-yuv-in-and-out": {
+      "note": "按原 Rec.709 解码取样，半速解析 2160 格，逐对核实与原速相同。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-spring-01/qa/reading-01/review.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "let-the-brush-recede",
+      "title": "推扇要快，退笔可以晚半拍",
+      "stage": "转场",
+      "styles": [
+        "戏曲",
+        "人物表演",
+        "微距"
+      ],
+      "tags": [
+        "推扇",
+        "退笔",
+        "送腕",
+        "扇面近景",
+        "切点",
+        "动作衔接",
+        "局部变速"
+      ],
+      "cues": [
+        "推扇太突兀",
+        "扇子推进镜头",
+        "突然放大",
+        "前景突然划过",
+        "伸手递物",
+        "一快一慢",
+        "推近景",
+        "变速转场"
+      ],
+      "image": "artifacts/runs/kapok-spring-01/qa/reading-01/brush-time.jpg",
+      "seen": "还春版 4.9 秒处，团扇在相邻两格从约 352 像素跳到 686 像素宽。找回送腕后，若画笔跟着一起快进，第 110 格的笔尖已经快出画，观众容易跟丢朱红去了哪里。",
+      "use": "看原条后半段，找握柄、眼神和扇面都在往目标方向走的几格。用手腕和目光安排推扇速度，用近镜开头两格放缓。朱红落稳、两件道具分开后，在暗处单独保留退笔动作，最后再统一跟随镜头推进。第 117 到 118 格扇宽约 676 到 686 像素。用同一组参数重做 14 格，像素一致。",
+      "test": "固定腕、机位、金边和后镜，只换笔尖的节拍。对照图每两行上排为同步提速，下排为分开退笔。先在第 108、110、112 格看笔尖能否被看清，再按原速看注意力是否顺着朱红转到鱼。半速查扇柄、眼神和金边。",
+      "limit": "笔尖、扇面还贴着时要同速。两者有清晰空隙且背景能对齐才可分开处理。交叉、共用阴影或镜头视差强时，要先恢复遮挡关系。扇宽比例是本镜头的记录。",
+      "refs": {
+        "原版": "artifacts/runs/kapok-spring-01/qa/base-A-push.jpg",
+        "同一条原镜的余量": "artifacts/runs/kapok-spring-01/qa/extension.jpg",
+        "分速试验": "artifacts/runs/kapok-spring-01/qa/reading-01/brush-time.json",
+        "分层取帧": "artifacts/runs/kapok-spring-01/source/springpaint.py",
+        "运动轨迹": "artifacts/runs/kapok-spring-01/source/springrail.py",
+        "原画参数": "artifacts/runs/kapok-spring-01/work/reed05/timeline.json",
+        "运动测量": "artifacts/runs/kapok-spring-01/qa/reading-01/geometry.json",
+        "成片送腕": "artifacts/runs/kapok-spring-01/qa/reading-01/push.jpg",
+        "重跑记录": "artifacts/runs/kapok-spring-01/qa/repeat-01.json"
+      }
+    },
+    {
+      "id": "verify-the-packet-cut",
+      "title": "只换十几帧，怎样保住前一格和原声",
+      "stage": "交付",
+      "styles": [
+        "多版本剪辑",
+        "局部修复"
+      ],
+      "tags": [
+        "旧版复用",
+        "局部重编码",
+        "剪辑边界",
+        "逐帧对照",
+        "原声",
+        "视频包",
+        "B 帧"
+      ],
+      "cues": [
+        "保留之前那一版",
+        "复用一段",
+        "沿用旧版",
+        "不动原来配乐",
+        "换镜头后缺一帧",
+        "跨版本替换",
+        "只换几帧"
+      ],
+      "image": "artifacts/runs/kapok-spring-01/qa/reading-01/joins.jpg",
+      "seen": "第 104 格才要改画面。原片若直接拿前 104 个视频包，按呈现时刻排好后多了第 106 格，少了第 103 格。云袖与还春都是 45 秒，但中间一处切船景的时刻还相差 22 格。",
+      "use": "分别画出要改的帧段和必须重新编码的边界。检查原片解码顺序下所取前缀能否完整覆盖预定的呈现时刻。此处退到前 103 个包，第 103 格用原画做新起点，重印到 117 格。第 118 格接入参数一致且有独立起点的绣鱼段，在第 255 格回原片。音频全程用还春一条。解码确认 897 格原样保留、168 格与借用版逐帧一致。",
+      "test": "先在内存里试向前或向后多取一个包，列出漏掉和超前的帧号。核对切点参考关系、关键帧、帧率和色彩参数。合片后按实际时间戳检查解码画面、压缩包和音频，回看剪口两侧。另在播放器里切换同一帧。",
+      "limit": "这里只验证了这组同规格 H.264、固定帧率且时间线已对齐的素材。呈现时刻覆盖完整只是必要条件。开放 GOP、变帧率、解码参数变化或依赖关系不清时应扩大重编码区并回看，不能照搬退一格的数值。",
+      "refs": {
+        "边界反例": "artifacts/runs/kapok-spring-01/qa/reading-01/boundaries.json",
+        "核对程序": "artifacts/runs/kapok-spring-01/source/springevidence.py",
+        "接片程序": "artifacts/runs/kapok-spring-01/source/springprint.py",
+        "逐格来源": "artifacts/runs/kapok-spring-01/qa/reading-01/decoded.csv",
+        "片段映射": "artifacts/runs/kapok-spring-01/output/master-01/config.json",
+        "交付读回": "artifacts/runs/kapok-spring-01/qa/delivered-01.json",
+        "导出检查": "artifacts/runs/kapok-spring-01/qa/reading-01/review.json"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "sha256": "da584ac546227f2b945b931774d1268ff19d395efd75ad1a1b58437e3b5a40cc"
+}

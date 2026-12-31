@@ -1,0 +1,38 @@
+{
+  "id": "moon-cycle-29",
+  "title": "把摆钟搬到月球，过一小时它走了几分钟？",
+  "date": "2026-12-29",
+  "edition": "审看版",
+  "status": "制作复核",
+  "basis": "本地抽帧与解码，用户评价待收。",
+  "movie": "artifacts/delivery/04-月球上的摆钟/月球上的摆钟.mp4",
+  "intro": "月球上的摆钟一小时走几分钟",
+  "refs": {
+    "复核": "docs/film/04-交付复核.md"
+  },
+  "cards": [
+    {
+      "id": "moon-cycle-action",
+      "title": "月球上的摆钟一小时走几分钟",
+      "tags": [
+        "动作",
+        "月球上的摆钟"
+      ],
+      "stage": "动作",
+      "styles": [
+        "信息图"
+      ],
+      "image": "artifacts/qa/review29-04/grid.jpg",
+      "seen": "同长双摆从十二点开始错开，地球与月球往返一次约 2 秒和 4.9 秒。",
+      "use": "先展示往返一整趟再计数，末尾回到钟面，约走 24.5 分钟。",
+      "test": "并排核对首帧、转折与结果，再从播放器跳转末五秒看收尾。",
+      "limit": "只改变重力的理想小角度模型，指针快进，慢的是钟。",
+      "refs": {
+        "探测": "artifacts/qa/review29-04/probe.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-time-01",
+  "sha256": "9d9bcb1aadbd79292a9dede0e631d46901208f03bcda95a865875fc82af2ec8b",
+  "poster": "artifacts/qa/review29-04/grid.jpg"
+}

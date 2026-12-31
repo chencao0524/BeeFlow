@@ -1,0 +1,39 @@
+{
+  "schema": "beeflow.runtime/1",
+  "project": "BeeFlow",
+  "providers": {
+    "bundle": {
+      "available": true,
+      "kind": "manifest-only",
+      "notes": "只生成计划、清单和归档记录，不执行模型推理"
+    },
+    "external-ltx-mlx": {
+      "available": false,
+      "kind": "host-worker",
+      "worker": "scripts/external_ltx_mlx_worker.py",
+      "python_env": "<host-path>/ltx-2-mlx/.venv/bin/python",
+      "model_id": "ltx-2.5-mlx-q8-fixed",
+      "capabilities": ["prompt", "first"],
+      "requires": ["Metal or platform GPU", "LTX MLX runtime", "model weights"]
+    },
+    "local-ltx-cpu": {
+      "available": false,
+      "kind": "explicit-local-runtime",
+      "legacy_provider_name": "local-ltx",
+      "python_env": "<configure BEEFLOW_LTX_PYTHON>",
+      "weights": "<configure BEEFLOW_LTX_WEIGHTS>"
+    },
+    "cloud-video": {
+      "available": false,
+      "kind": "external-api",
+      "credentials": "environment or system keychain",
+      "notes": "占位接口，不在批次或项目文件中保存凭据"
+    }
+  },
+  "artifact_policy": {
+    "archive_unit": "workspace/batches/<batch-id>",
+    "keep_relative_paths": true,
+    "cache_can_be_pruned": true,
+    "credentials_in_project": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "glam-eyes-29",
+  "title": "只看眼睛，能认出这六套妆都是青禾吗？",
+  "date": "2026-12-29",
+  "edition": "审看版",
+  "status": "制作复核",
+  "basis": "本地抽帧与解码，用户评价待收。",
+  "movie": "artifacts/delivery/05-只看眼睛-混音二版/只看眼睛.mp4",
+  "intro": "只看眼睛能认出六套妆吗",
+  "refs": {
+    "复核": "docs/film/05-交付复核.md"
+  },
+  "cards": [
+    {
+      "id": "glam-eyes-action",
+      "title": "只看眼睛能认出六套妆吗",
+      "tags": [
+        "动作",
+        "只看眼睛"
+      ],
+      "stage": "动作",
+      "styles": [
+        "虚拟主播"
+      ],
+      "image": "artifacts/qa/review29-05-v2/grid.jpg",
+      "seen": "开场三个眼部切片对齐，随后逐次露出全妆。",
+      "use": "沿用青禾六套动态妆造，末尾并列六张脸核对。",
+      "test": "并排核对首帧、转折与结果，再从播放器跳转末五秒看收尾。",
+      "limit": "同角色展示，不作真人身份判断。",
+      "refs": {
+        "探测": "artifacts/qa/review29-05-v2/probe.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-wishes-01",
+  "sha256": "1b278e73ae169b31811b3a14362063501bc9f8f6d4ed82e32ba91693a296099b",
+  "poster": "artifacts/qa/review29-05-v2/grid.jpg"
+}

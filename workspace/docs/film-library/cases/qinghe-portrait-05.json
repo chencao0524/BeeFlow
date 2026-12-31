@@ -1,0 +1,70 @@
+{
+  "id": "qinghe-portrait-05",
+  "title": "青禾录播的整镜表演试镜",
+  "edition": "听障舞者 · A、B、C 对照第二轮",
+  "date": "2026-12-27",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/青禾电台-录播口型对比/split.mp4",
+  "basis": "用户看完比较后明确选择 A 方法制作本批五条科技片。认可范围是本次试镜采用的整镜方法。未据此推断整片已经认可或平台表现。",
+  "intro": "同一个听障舞者问题，怎样确认主播说完最后一个字，嘴和下巴都跟得上？比较放大版和正式竖屏小窗。",
+  "refs": {
+    "对照复核": "docs/录播试镜与旧片回查.md",
+    "两轮对比页": "artifacts/delivery/青禾电台-录播口型对比/打开录播比较.html",
+    "用户选择": "handoff.md",
+    "同声核对": "artifacts/runs/front-05/qa/compare/review-check-01.json",
+    "表演来源检查": "artifacts/runs/front-05/source/continuity.py"
+  },
+  "cards": [
+    {
+      "id": "qinghe-record-first",
+      "title": "先把这句说好，再让整张脸跟着说",
+      "stage": "动作",
+      "styles": [
+        "虚拟主播",
+        "科普短视频"
+      ],
+      "tags": [
+        "青禾",
+        "数字人",
+        "口型",
+        "下颌",
+        "唇形",
+        "录播",
+        "LTX-2.5",
+        "参考音频",
+        "Ampixa",
+        "MuseTalk",
+        "表演",
+        "画中画"
+      ],
+      "image": "artifacts/runs/front-05/qa/compare/screening-02.jpg",
+      "seen": "三屏使用同一录音，左 A 为本句音频驱动的 LTX 全脸和头颈，中 B 为 Ampixa，右 C 为带动作的其他表演上用 MuseTalk 改口。C 虽然测得同步分 8.019，句末仍然露齿。A 的“排”“么”附近收唇，句末收口。用户看后选 A。",
+      "use": "按文案先定一条青禾女声。保留呼吸与开口前后的余量，按镜头在连续录音中截取本句生成完整表演。检查配音切片和送入模型的录音逐样本相同，再将完整表演剪回这段声音。嘴、下颌或眨眼明显不合拍，保留声音另拍整镜。",
+      "test": "同一新定妆和同一声轨，既做原速与半速面部近景，也做真实小窗加配乐。核对三个成片音轨相同。看发音前闭唇、气流释放、停顿和说完后的脸，再在剪辑入点调整整镜时差。保留旧镜作为反例。",
+      "limit": "这个结论来自一句中文、一个造型和三组具体参数。浏览器合成耗时只代表本机。K 是原来选的声线，A 是这次选的整镜方法。本次试镜用 Qwen3-TTS 参考 K，原片 K 试音用 Kokoro。",
+      "refs": {
+        "同一配音的原始窗": "artifacts/delivery/青禾电台-录播口型对比/A.mp4",
+        "浏览器版": "artifacts/delivery/青禾电台-录播口型对比/B.mp4",
+        "活动底片": "artifacts/delivery/青禾电台-录播口型对比/C.mp4",
+        "A 的闭唇位置": "artifacts/runs/front-05/qa/closure/sync2/n3-1.jpg",
+        "整镜核验": "artifacts/runs/front-05/qa/check/sync2/n3-1-motion.json",
+        "原片回溯": "docs/口型回溯.md"
+      }
+    }
+  ],
+  "uses": {
+    "judge-the-whole-performance": {
+      "outcome": "沿用",
+      "note": "在实拍窗口和三屏中均看停顿与下巴收口，用户选中 A。",
+      "proof": "artifacts/runs/front-05/qa/compare/screening-02.mp4"
+    },
+    "keep-voice-change-shot": {
+      "outcome": "沿用",
+      "note": "三个使用不同表演方法的竖屏文件，共用同一配音与混音，解码后逐样本相等。",
+      "proof": "artifacts/runs/front-05/qa/compare/review-check-01.json"
+    }
+  },
+  "batch": "20261227-qinghe-tech-01",
+  "sha256": "35c5ab1477c454bd6c94c4a296e1bbe933342ebecbaf5df39e10b7ed43416528",
+  "poster": "artifacts/runs/front-05/qa/compare/screening-02.jpg"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "qinghe-category-box-01",
+  "title": "猫为什么更爱快递箱",
+  "edition": "青禾 A 版 · 尾句整镜重拍",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/青禾电台-宠物运动美妆九条-A版/01-猫和快递箱/青禾电台-小猫选窝.mp4",
+  "basis": "同镜同词的两段生成记录、实帧、最终成片的解码结果。没有据此预判观众留存或平台推荐。",
+  "intro": "青禾说到猫毯的用途时，原片中她一直在微笑。把同一段话里应该闭嘴和张嘴的时刻放在一起，相差一眼可见。",
+  "refs": {
+    "逐句复核": "docs/category02/复核/01.md",
+    "首尾画面": "artifacts/runs/category-02/qa/verified/master1/chapters/1/film.jpg",
+    "同一时刻的上下两排": "artifacts/runs/category-02/qa/cat-voice-window/compare.jpg",
+    "证据表": "artifacts/runs/category-02/qa/cat-voice-window/comparison.json"
+  },
+  "cards": [
+    {
+      "id": "qinghe-silent-take",
+      "title": "开口很少的一镜，先判定有没有说话动作",
+      "stage": "动作",
+      "styles": [
+        "虚拟主播",
+        "科普短视频"
+      ],
+      "tags": [
+        "口型",
+        "闭嘴",
+        "冻结",
+        "嘴唇",
+        "录音",
+        "重拍",
+        "偏移",
+        "青禾",
+        "判废",
+        "动作幅度"
+      ],
+      "image": "artifacts/runs/category-02/qa/cat-voice-window/compare.jpg",
+      "seen": "上排是一整句里最初的青禾表演，下排是相同声音和时刻的成片。第 2、4 列是说“嘛”和“搬”刚闭唇的时刻。初拍 87 帧都识别到脸，嘴却一直合着。分四段算出的偏移依次是 +15、+15、−15、−15 帧，都撞到搜索边界。换整段表演后，在原片相同第 1105、1130 帧能看到闭唇和随后的张口。",
+      "use": "先听清该说话的句子，再看脸在这段里是否真的开过口。若开合几乎静止、各段偏移又相互矛盾，保留干声、形象和出镜时段，重新生成整段表演。嘴有连续动作且多段估计方向相同，才尝试整镜移入点。不要靠逐帧拉伸下巴挽救静止镜头。",
+      "test": "以双眼外角间距离为单位，取内唇距的第 95 与第 5 百分位差。上排实测 0.00137，重拍原始段 0.15864。重拍时同时换了种子与两端余量，保留 87000 个完全相同的实际语音采样点。重拍四段偏移 −2、−2、−2、−3 帧，整镜取画起点提前两帧后，再从成片测得四段都是零。最后正速看眉眼和下颌。",
+      "limit": "只在实际有多种发音的一整句上比。自然闭唇、思考或静听时不能这样筛。检测器估计值有误差，数字只反映这位主播和本次机位。换了两项生成参数，不能单独归因于种子或长度。",
+      "refs": {
+        "检查方法": "artifacts/runs/category-02/source/frozen_take.py",
+        "动作测量": "artifacts/runs/category-02/source/vital.py",
+        "初拍动作": "artifacts/runs/category-02/qa/check/raw/p1-4-motion.json",
+        "重拍调整前": "artifacts/runs/category-02/qa/check/raw/r1-4.json",
+        "整镜调整后": "artifacts/runs/category-02/qa/check/sync2/r1-4.json",
+        "主片四段": "artifacts/runs/category-02/qa/check/final1/r1-4.json",
+        "音频与帧号": "artifacts/runs/category-02/qa/cat-voice-window/comparison.json"
+      }
+    }
+  ],
+  "uses": {
+    "qinghe-record-first": {
+      "outcome": "沿用",
+      "note": "两次表演语音主体完全相同，保留衣着、时间轴和声音，只替换最后一次出镜。",
+      "proof": "artifacts/runs/category-02/qa/cat-voice-window/comparison.json"
+    },
+    "qinghe-full-window-check": {
+      "outcome": "沿用",
+      "note": "重拍捕捉到闭合后还核对了针织衣领、发饰与椅背，未见生成字。",
+      "proof": "artifacts/runs/category-02/qa/full-view/r1-4.jpg"
+    }
+  },
+  "batch": "20261227-qinghe-shorts-09",
+  "sha256": "fbdd8e886fadf64e324c3c0c1fd6371a38f0287fd65fbed286f1e6585bd16159",
+  "poster": "artifacts/runs/category-02/qa/cat-voice-window/compare.jpg"
+}

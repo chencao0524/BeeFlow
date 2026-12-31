@@ -1,0 +1,39 @@
+{
+  "id": "ny6-empty",
+  "title": "没拍到的同事",
+  "date": "2026-12-29",
+  "edition": "审看02",
+  "status": "制作复核",
+  "basis": "导出文件解码、抽帧，观众反馈待收。",
+  "movie": "artifacts/delivery/青禾跨年六条-审看02/04-没拍到的同事/没拍到的同事.mp4",
+  "intro": "从空会议桌到留早餐的椅子",
+  "refs": {
+    "制作记录": "docs/剪辑实录.md"
+  },
+  "cards": [
+    {
+      "id": "ny6-empty-review",
+      "title": "从空会议桌到留早餐的椅子",
+      "tags": [
+        "跨年",
+        "镜头",
+        "没拍到的同事"
+      ],
+      "stage": "动作",
+      "styles": [
+        "实拍"
+      ],
+      "image": "artifacts/runs/take01/qa2/final4/grid.jpg",
+      "seen": "只有办公室空景时，观众看不出是团队故事。",
+      "use": "用橙色外套、咖啡和面包串起三段模拟委托，保留原空景。",
+      "test": "比较首帧、第五秒、关键转折和最后一帧，复查实际输出的时间戳。",
+      "limit": "画面模拟，不代表真实企业实绩。",
+      "refs": {
+        "解码": "artifacts/runs/take01/qa2/final4/check.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "2d5f9edfe4e33f828dc92d68628dfbcbe48a102c7e91a4aed475237a823be258",
+  "poster": "artifacts/runs/take01/qa2/final4/grid.jpg"
+}

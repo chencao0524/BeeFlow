@@ -1,0 +1,25 @@
+{
+  "id": "desk-reunion29",
+  "title": "和同桌见面 · 重逢版02",
+  "date": "2026-12-29",
+  "edition": "内部审看",
+  "status": "制作复核",
+  "basis": "整片解码、音轨探测与抽帧，非发布数据。",
+  "movie": "artifacts/delivery/03-和同桌见面-重逢版02/和同桌见面.mp4",
+  "intro": "原班同桌十年见面与一月对照，保留算例的日历和聊天，新增课堂偷笑、分别加班、递汤与雪夜拥抱。",
+  "poster": "artifacts/qa/final29-03/grid.jpg",
+  "refs": {
+    "探测": "artifacts/qa/final29-03/probe.json",
+    "复核": "docs/12月29日-复核03.md"
+  },
+  "uses": {
+    "desk-calendar-action": {
+      "outcome": "调整",
+      "note": "原班同桌十年见面与一月对照，保留算例的日历和聊天，新增课堂偷笑、分别加班、递汤与雪夜拥抱。",
+      "proof": "artifacts/qa/final29-03/grid.jpg"
+    }
+  },
+  "batch": "20261229-douyin-time-01",
+  "cards": [],
+  "sha256": "7794a2b3490809967bb7db68c120c3434b7e7d370e0cf7dc6c0526445ee16c79"
+}

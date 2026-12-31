@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Local reports plus explicit, bounded requests to the installed favorites worker."""
+import os
+import sys
+import argparse
+import datetime as dt
+import json
+from pathlib import Path
+
+root=Path(__file__).resolve().parent
+if sys.argv[1:2]==['film']:
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/film.py'),*sys.argv[2:]])
+if sys.argv[1:2]==['hot-batch']:
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/hot_batch.py'),*sys.argv[2:]])
+if sys.argv[1:2]==['pipeline']:
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/production_pipeline.py'),*sys.argv[2:]])
+if sys.argv[1:2] in (['agent-run'], ['agent']):
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/agent_run.py'),*sys.argv[2:]])
+if sys.argv[1:2]==['render-hot-batch']:
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/render_hot_batch.py'),*sys.argv[2:]])
+if sys.argv[1:2] in (['render-dispatch'], ['render']):
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/render_dispatcher.py'),*sys.argv[2:]])
+if sys.argv[1:2] in (['execution-log'], ['exec-log']):
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/execution_log.py'),*sys.argv[2:]])
+if sys.argv[1:2]==['topic-run']:
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/topic_run.py'),*sys.argv[2:]])
+if sys.argv[1:2] in (['topic'], ['topic-intent']):
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/topic_intent.py'),*sys.argv[2:]])
+if sys.argv[1:2] in (['request'], ['flow']):
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/request_router.py'),*sys.argv[2:]])
+if sys.argv[1:2] in (['visual-study'], ['visual-reference-study']):
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/visual_study_cli.py'),*sys.argv[2:]])
+if sys.argv[1:2] in (['method'], ['methods']):
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/method_registry.py'),*sys.argv[2:]])
+if sys.argv[1:2] in (['dashboard'], ['monitor']):
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/execution_dashboard.py'),*sys.argv[2:]])
+if sys.argv[1:2]==['douyin']:
+    if sys.argv[2:3]==['slots']:
+        os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/douyin_slots.py'),*sys.argv[3:]])
+    if sys.argv[2:3]==['cli']:
+        del sys.argv[2]
+    else:
+        os.execv('/usr/bin/python3',['python3','-I',str(root/'scripts/douyin-chrome.py'),*sys.argv[2:]])
+out=root/'workspace/batches/20261222-douyin-access-01/artifacts/snapshots'
+if len(sys.argv)>=3 and sys.argv[1]=='douyin' and sys.argv[2] in ('fetch','history','diff','latest','service-status','resolve','public','text-check'):
+    action='status' if sys.argv[2]=='service-status' else sys.argv[2]
+    os.execv('/usr/bin/python3',['python3','-I',str(root/'scripts/douyin-on-demand.py'),action,*sys.argv[3:]])
+parser=argparse.ArgumentParser(epilog='短片制作与复验请用 ./beeflow film --help。抖音按需服务支持 fetch [--count N | --all]、latest、history、diff、service-status、resolve、public、text-check')
+parser.add_argument('channel',choices=['douyin'])
+parser.add_argument('view',choices=['status','favorites','videos','insights','diagnosis','coverage','samples'])
+args=parser.parse_args()
+
+def read(path):
+    if path.resolve()!=path:
+        raise SystemExit('拒绝读取符号链接')
+    return json.loads(path.read_text()) if path.exists() else {}
+
+status=read(out/'status.json')
+latest=read(out/'latest.json')
+print('最近尝试',status.get('started','无'),status.get('state','未同步'),status.get('reason',''))
+print('最近成功',latest.get('at','无'))
+if latest and (status.get('state')!='ok' or status.get('finished')!=latest['at'] or
+               dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(latest['at'])>dt.timedelta(hours=1)):
+    print('注意：当前显示历史快照，请先核对时间。')
+if args.view=='status':
+    if status.get('retry_after'):
+        print('最早自动重试时间',status['retry_after'])
+elif args.view in ('coverage','samples'):
+    selected = out.parent/'selection'
+    if args.view=='coverage':
+        audits=[read(f) for f in selected.glob('audit-*.json')]
+        if audits:
+            print(json.dumps(max(audits,key=lambda a:a['at']),indent=2))
+        else:
+            print('暂无逐页诊断。')
+    else:
+        import runpy
+        display=runpy.run_path(str(root/'scripts/douyin-analysis.py'))['display']
+        records=[read(f) for f in selected.glob('sample-*.json')]
+        for row in sorted(records,key=lambda r:r['sampled_at'],reverse=True):
+            display(row)
+        if not records:
+            print('暂无用户选定的样本。')
+        else:
+            print('按采样记录展示，可能重复。文案首句不代表视频首帧或口播。无播放量，不计算互动率。')
+elif not latest:
+    raise SystemExit('尚无同步快照。原始实测记录见 workspace/batches/20261222-douyin-access-01/handoff.md')
+elif args.view=='diagnosis':
+    for path in sorted(out.glob('20*.json'),reverse=True):
+        report=read(path)
+        if 'comparison' in report:
+            print('最近对照测试',report['at'])
+            print(json.dumps([report['favorites'],*report['comparison']],indent=2))
+            break
+    else:
+        raise SystemExit('尚无对照测试')
+elif args.view=='insights':
+    for kind,name in [('favorites','收藏'),('videos','本人作品')]:
+        page=latest[kind]
+        print(name,'本页唯一 ID',page['unique_ids'],'详情',page['details'],'匹配 ID',page['matched_ids'],
+              '未匹配',page['unmatched_ids'],'还有后页',page['has_more'],'历史唯一 ID',latest['seen_total'].get(kind,0))
+    print('仅统计首屏覆盖情况，不能据此推断全站趋势。')
+else:
+    print(json.dumps(latest[args.view],indent=2))

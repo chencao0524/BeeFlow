@@ -1,0 +1,68 @@
+{
+  "id": "memory26-detail-calendar",
+  "title": "热梗日历 · 发夹和痣的反射方向",
+  "edition": "03 · 镜面二版",
+  "date": "2026-12-29",
+  "status": "制作复核",
+  "basis": "用户关注同一角色的痣位。核对原创角色，逐镜看普通正拍，修镜面及十月缩略。1176 帧和原音轨复查，未获本轮用户对成片的确认。",
+  "movie": "artifacts/delivery/细节修订02/03-热梗日历/热梗日历.mp4",
+  "poster": "artifacts/runs/detail02/qa/grid-heroes.jpg",
+  "intro": "普通正拍与镜子里的同一位上班族，怎样让不对称特征保持在她本人同侧。",
+  "refs": {
+    "逐镜修订": "docs/detail02/逐镜修订.md",
+    "实帧": "artifacts/qa/mem03fix02/index.html",
+    "对照": "artifacts/delivery/细节修订02/细节复核.html",
+    "采用位置": "docs/detail02/素材登记.md",
+    "交付复核": "docs/detail02/复核.md"
+  },
+  "library_ids": [
+    "frame-media-review",
+    "post-ffmpeg",
+    "voice-qinghe-a",
+    "calendar-motion-recap",
+    "memo26-move-c07",
+    "memo26-move-c07r",
+    "memo26-move-c09b"
+  ],
+  "uses": {
+    "calendar-motion-recap": {
+      "outcome": "沿用",
+      "note": "修后视镜时从同一选片表读取十月，逐格比对 12 个月的动作，其他月份不动。",
+      "proof": "artifacts/runs/detail02/qa/tail-pixel-verify.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "calendar-rearview-continuity",
+      "title": "先分清正拍和镜中倒影，再核发夹与痣",
+      "stage": "动作",
+      "styles": [
+        "生活喜剧",
+        "人物连续性"
+      ],
+      "tags": [
+        "人物一致性",
+        "痣",
+        "发夹",
+        "后视镜",
+        "反射",
+        "固定角色",
+        "缩略图"
+      ],
+      "image": "artifacts/delivery/细节修订02/对照/glass.jpg",
+      "seen": "正拍时两项特征都在画面右侧。原车内后视镜仍沿用正拍位置，倒影没有改变。主角是原创上班族，旁白和画中角色分开核对。",
+      "use": "记录人物自己的左右、头发上的发夹和脸上的特征。先看是否经过反射，再检查两项是否一起变化。只反射镜内有效区，保留道路和文字，按镜号回查片尾小格。",
+      "test": "正常速度与截帧核镜框、眨眼和反射侧。把镜头改前改后的字幕、窗外和结尾各格分开比较，避免整片翻面。",
+      "limit": "只适用于确认是镜子且原片未作反射的画面。手机自拍、已镜像的图片和多重反射要另判。遮挡或大幅偏头时不要用单个暗点判断换脸。",
+      "refs": {
+        "人物": "artifacts/runs/detail02/qa/grid-heroes.jpg",
+        "实际反射": "artifacts/delivery/细节修订02/对照/glass.mp4",
+        "镜面参数": "artifacts/runs/detail02/motion/c07r/check.json",
+        "输出核对": "artifacts/runs/detail02/qa/glass-output.json",
+        "尾格证据": "artifacts/runs/detail02/qa/tail-pixel-verify.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-memory-02",
+  "sha256": "c943b455c3e9ccef15c1f85e0c5a487e16e6bf294b2142725506bf9f2a7db18a"
+}

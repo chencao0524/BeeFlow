@@ -1,0 +1,82 @@
+{
+  "id": "qinghe-making-balloon-01",
+  "title": "只有一页课件，AI怎么把它变成手绘动画课？",
+  "edition": "青禾电台 · AI 视频制作试作 03 · 第一版",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/AI视频制作-五条仿作-第一版/03-课件变动画/青禾电台-03-课件变动画.mp4",
+  "poster": "artifacts/delivery/AI视频制作-五条仿作-第一版/03-课件变动画/封面-3x4.jpg",
+  "basis": "本机查看成片和独立封面，回听完整混音并检查解码画面。借 anidoodle 的笔顺和 mg-styles-15 的分层，用 Canvas 重画。等容、同压是比较条件。点数只作示意，未测试片中幻灯工具。 仅为制作端复核。未收到用户对本片的评价，没有发布或受众数据。",
+  "intro": "先看成品，再倒回一张课件。14 秒画两个一样大的方框，同压下比较点数。约 30 秒，浮力大于总重，气球才升起。",
+  "refs": {
+    "逐条取舍": "docs/film/making-05/assessment36-final.json",
+    "分镜和声音": "docs/film/making-05/03-课件变动画-制作记录.md",
+    "原作线索与公开资料": "artifacts/runs/shot-lab-01/reference/读过的技术资料.json",
+    "实际导出检查": "artifacts/runs/shot-lab-01/qa/output/cut01/3/report.json",
+    "成片接片": "artifacts/runs/shot-lab-01/qa/output/cut01/3/film.jpg",
+    "绘图程序": "artifacts/runs/shot-lab-01/source/film3.js",
+    "输出程序": "artifacts/runs/shot-lab-01/source/movie.js"
+  },
+  "cards": [
+    {
+      "id": "balloon-count-before-lift",
+      "title": "画密度时先把两只框画一样大，讲完总重量再起飞",
+      "stage": "叙事",
+      "styles": [
+        "信息图",
+        "科普短视频",
+        "手绘动画"
+      ],
+      "tags": [
+        "热气球",
+        "课件",
+        "板书",
+        "手绘",
+        "示意图",
+        "同体积",
+        "密度",
+        "同压",
+        "升力",
+        "分步"
+      ],
+      "cues": [
+        "等体积冷暖",
+        "气球升空",
+        "密度教学",
+        "同压下比较",
+        "单页微课"
+      ],
+      "image": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/03a.jpg",
+      "seen": "原页只说空气受热会变稀，直接让热气球升起会跳过密度与整体重量的关系。成片约 14 秒先出两个框，约 21 秒点数可比较，再回到气球、吊篮和人。",
+      "use": "先描一只静止的热气球。两个框都用 404 像素边长，同气压下，左框画 24 个蓝点，右框画 15 个橙点。成对标签说明疏密，底部写明点数仅作示意。再把总重和浮力画成反向箭头。总重箭头变短、浮力超过总重才升空。",
+      "test": "暂停在框完整且点数稳定的时刻，检查同压条件、两框尺寸和示意说明。检查升空前后箭头长度次序，静音看完应能用一句话解释为什么此时升空。",
+      "limit": "空气成分相近，同体积同气压。24 和 15 是图示选择，不能推算温度、载重或操作高度。动画为课堂示意，无真实飞行参数。",
+      "refs": {
+        "课件原页": "artifacts/runs/shot-lab-01/qa/output/cut01/3/0120.png",
+        "冷热框": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/03a.jpg",
+        "升空与箭头": "artifacts/runs/shot-lab-01/pack/review01/制作组备注/镜头实测/03b.jpg",
+        "颜色、点位与时序": "artifacts/runs/shot-lab-01/source/film3.js",
+        "公开原理出处": "docs/film/making-05/plan.json"
+      }
+    }
+  ],
+  "uses": {
+    "start-question-with-motion": {
+      "outcome": "沿用",
+      "note": "静音首帧直接提出「一页课件，AI怎么画成手绘动画？」，第一句语音和镜头同时进入问题。",
+      "proof": "artifacts/runs/shot-lab-01/qa/output/cut01/3/0000.png"
+    },
+    "qinghe-decoded-caption-check": {
+      "outcome": "沿用",
+      "note": "把 24 帧时间码对回实际干声及导出文件，末句显示到第 952 帧，之后还留 24 帧画面，结束留白与人声时长分开记录。",
+      "proof": "docs/film/making-05/03-课件变动画-制作记录.md"
+    },
+    "infographic-cache-static": {
+      "outcome": "不适用",
+      "note": "纸纹可以预载，笔画、粒子和阴影一直变化。保留种子和按当前时间重画，不套用早前静态底图的速度收益。",
+      "proof": "artifacts/runs/shot-lab-01/source/film3.js"
+    }
+  },
+  "batch": "20261228-multi-making-01",
+  "sha256": "69909ebb674dbbe7f3132e694d8f4236ea7fe7e8f09b529a5065a1ec9b3690e1"
+}

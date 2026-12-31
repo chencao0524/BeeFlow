@@ -1,0 +1,65 @@
+{
+  "id": "paper-penguin-family",
+  "title": "企鹅认亲",
+  "edition": "青禾电台 · 纸艺 01 · 完整工作版",
+  "date": "2026-12-29",
+  "status": "制作复核",
+  "intro": "两只成鸟先后鸣叫，幼鸟转身，再回放一遍。把可见的声源、听得出的差异和认亲结果串起来。",
+  "basis": "完整解码音画并核对 1181 帧的显示时间，抽看七处实帧和对应实现。仅记录当前工作版可复核的做法，保留原有验收和使用范围。未正式交付、未发布。",
+  "sample": "artifacts/BeeFlow-八条热点-20261228/看片工作版/企鹅认亲-完整预览.mp4",
+  "sha256": "a6255de0c8ef7ecda0b88bf05198924a79e5ce00fc8e816412b2090c5afbab16",
+  "poster": "artifacts/qa/20261229-归档/01-0000.jpg",
+  "refs": {
+    "七处实帧": "artifacts/qa/20261229-归档/01-实帧.jpg",
+    "整片核对": "artifacts/qa/20261229-归档/现存八条核对.json",
+    "方案": "docs/film/纸艺设计.md"
+  },
+  "library_ids": [
+    "tool-blender-cycles",
+    "voice-qinghe-a"
+  ],
+  "cards": [
+    {
+      "id": "paper-beak-voice-cue",
+      "title": "让声波跟着纸企鹅的喙走",
+      "stage": "声音",
+      "styles": [
+        "纸艺",
+        "三维动画",
+        "信息图"
+      ],
+      "tags": [
+        "声源",
+        "投影坐标",
+        "合成示意",
+        "声画同步",
+        "鸟鸣",
+        "声纹"
+      ],
+      "image": "artifacts/qa/20261229-归档/01-0676.jpg",
+      "seen": "第 96、168 帧两只成鸟轮流发声。第 676 帧看高低，第 876 帧看强弱，第 994 帧再听，最后回到幼鸟身边。",
+      "use": "为每只鸟输出逐帧喙尖投影和发声强度，后期从对应坐标画短弧。让观众先听差异，再分次显示音高和强弱。回放时保持两声的顺序。",
+      "test": "查镜头推进、鸟头转动和发声交接处。静音时弧线要指对鸟，开声时查看起落，合成示意字样可读。",
+      "limit": "曲线与声音均为教学示意。不能当作真实个体的野外录音、测量结果或物种声纹鉴定。",
+      "refs": {
+        "喙尖与动作": "artifacts/runs/motion-01/source/chick.py",
+        "画面叠加": "artifacts/runs/motion-01/source/seaside.js",
+        "原声设计": "artifacts/runs/motion-01/source/sound.py",
+        "强弱示意": "artifacts/qa/20261229-归档/01-0876.jpg"
+      }
+    }
+  ],
+  "uses": {
+    "paper-hinge-behind-wave": {
+      "outcome": "调整",
+      "note": "纸立片改为前后多排的鸟群，先给幼鸟留出可见空间，再核对成鸟立起中段。",
+      "proof": "artifacts/qa/20261229-归档/01-实帧.jpg"
+    },
+    "check-burned-in-stage-text": {
+      "outcome": "沿用",
+      "note": "把另画在画布上的问题、第一声、第二声和合成提示纳入画内文字核对。",
+      "proof": "artifacts/qa/20261229-归档/01-实帧.jpg"
+    }
+  },
+  "batch": "20261228-douyin-craft-01"
+}

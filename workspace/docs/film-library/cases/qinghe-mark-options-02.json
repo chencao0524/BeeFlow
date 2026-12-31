@@ -1,0 +1,81 @@
+{
+  "id": "qinghe-mark-options-02",
+  "title": "青禾电台 · 右上角十二款试标",
+  "edition": "几何字标与亮纸护边试验",
+  "status": "制作复核",
+  "basis": "用户希望调整旧标风格。十二款均为待选项。五个开场与两帧亮纸共 84 组，仅右角变化。暂停翻页时可换款，分层母版已逐项核对。没有替换正片，没有用户选款或平台效果结论。",
+  "sample": "artifacts/runs/qinghe-mark-02/qa/plates/J6.png",
+  "poster": "artifacts/delivery/青禾电台-科技水印提案/05-全部设计.png",
+  "intro": "参考蜂羽映境的笔画重绘青禾，按静帧和动态场景检验右上角。保留透明标志，护边只加到上屏图层。",
+  "refs": {
+    "本轮记录": "artifacts/runs/qinghe-mark-02/README.md",
+    "上屏对照": "artifacts/delivery/青禾电台-科技水印提案/03-新旧上屏对照.png",
+    "离线试标": "artifacts/delivery/青禾电台-科技水印提案/打开水印对比.html",
+    "五个片头": "artifacts/delivery/青禾电台-科技水印提案/04-五条片上试标.jpg",
+    "护边失败与修正": "artifacts/runs/qinghe-mark-02/qa/亮纸护边前后.png",
+    "交付核对": "artifacts/runs/qinghe-mark-02/qa/delivery.json",
+    "原标与实帧核验": "artifacts/runs/qinghe-mark-02/qa/assets-verified.json"
+  },
+  "uses": {
+    "dual-logo-visual-weight": {
+      "outcome": "调整",
+      "note": "保留原左标。原版技术验收通过后用户仍希望调整造型。本轮把字重、笔端与中英文顺序分开对照，亮度判断只用于筛选，口味仍待确认。",
+      "proof": "artifacts/delivery/青禾电台-科技水印提案/03-新旧上屏对照.png"
+    },
+    "vertical-logo-phone-width": {
+      "outcome": "沿用",
+      "note": "以 390 像素展示同一款的五个原片开场。另测浅纸和背景数字经过右上时的识别。",
+      "proof": "artifacts/delivery/青禾电台-科技水印提案/04-五条片上试标.jpg"
+    },
+    "bilingual-alignment": {
+      "outcome": "调整",
+      "note": "双语 L 按左标可见中文字面约 25 像素和重心试排。两字、四字各款按字形再配，不把单一宽度套到所有组合。",
+      "proof": "artifacts/delivery/青禾电台-科技水印提案/01-科技字标.png"
+    },
+    "two-prints": {
+      "outcome": "调整",
+      "note": "关闭原生右标，保留左标和字幕。右标、双标各存一层。两角互不接触，直接拷贝左标 RGBA 消除重复合成的色道取整。",
+      "proof": "artifacts/runs/qinghe-mark-02/qa/assets-verified.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "alpha-rim-polarity",
+      "title": "亮纸上的白字先检查透明度扩张方向",
+      "stage": "交付",
+      "styles": [
+        "品牌角标",
+        "科普短片"
+      ],
+      "tags": [
+        "透明水印",
+        "护边",
+        "浅底",
+        "透明通道",
+        "青禾电台"
+      ],
+      "cues": [
+        "水印看不清",
+        "白字发虚",
+        "水印变淡",
+        "翻页",
+        "右上角",
+        "话筒"
+      ],
+      "image": "artifacts/runs/qinghe-mark-02/qa/亮纸护边前后.png",
+      "seen": "日历第 774 帧，首版对灰度透明通道直接膨胀，暗边反而收进字内。亮纸一过，J 的白色台名和冰青话筒都发虚，暗底上却不明显。",
+      "use": "将透明通道单独放在有留白的画布上。显式取邻域最大值，从有笔画的位置向外扩张，模糊后分别生成近边和底影，再把未扩大过的原标放回。单独标志保持透明原色。",
+      "test": "对同一帧输出初试与修订两图，看外缘透明度是否从零升高，字心有没有变脏。缩至手机宽度复看暗底、亮纸和密集数字，再让纸张连续翻过水印。",
+      "limit": "试验是 1080 宽、字高约 25 至 40 像素的白字或青字。半径 2 像素只适合这批定位图层。换尺度、暗字或细线需重验边色和空隙。",
+      "refs": {
+        "第一轮实现": "artifacts/runs/qinghe-mark-02/trial/render-01.cjs",
+        "修订与参数": "artifacts/runs/qinghe-mark-02/source/render.cjs",
+        "修订手机图": "artifacts/runs/qinghe-mark-02/qa/stamps-mobile.png",
+        "首次手机图": "artifacts/runs/qinghe-mark-02/trial/淡底-第一次小样.png"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "sha256": "eb8e36adeed62e7b7119e59205f3898da2c5455a5cd6c356f6c90cb55752ed4c"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "science-flash-01",
+  "title": "手机没电了，照片靠什么留下来？",
+  "edition": "32.1 秒 · 青禾讲解第一版",
+  "status": "制作复核",
+  "basis": "963 帧本机解码，6 镜与 5 个连接点，完成正常速度听审。用户观感和平台数据待验。",
+  "movie": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/05-手机闪存/05-手机闪存-青禾-1080p.mp4",
+  "poster": "artifacts/delivery/青禾讲科学-五条视频与抖音文案/05-手机闪存/05-手机闪存-封面-3x4.jpg",
+  "intro": "定制气球风景，黑屏时还能认出机身和电量，主板加反光并圈出芯片。左右存储格子在断电时保留差异，读回后用同一份手机亮屏素材。",
+  "refs": {
+    "逐项验收": "docs/qa-科普五条.md",
+    "逐句回听": "artifacts/runs/flash-01/配音与水印.md",
+    "分镜": "artifacts/runs/flash-01/board.md",
+    "接片": "artifacts/runs/flash-01/qa/check-m1/README.md",
+    "双封面与文案": "artifacts/runs/flash-01/封面与发布.md",
+    "真实帧号": "artifacts/runs/science-studio-01/qa/m1/lesson-frames.json"
+  },
+  "uses": {
+    "replay-selected-voice": {
+      "outcome": "沿用",
+      "note": "本批沿用青禾 K 的声线计划器，保留本条发音与节奏参数。",
+      "proof": "artifacts/runs/science-studio-01/voice/test02/timing5.json"
+    },
+    "presenter-question-reveal": {
+      "outcome": "调整",
+      "note": "读回照片时把“又”提亮，“不过”转柔，末句先点出备字再收住份字。“照片”和“电荷”的字音已核。识别与口播文字相符。",
+      "proof": "artifacts/runs/flash-01/配音与水印.md"
+    },
+    "one-measure": {
+      "outcome": "调整",
+      "note": "0–2 秒亮屏照片转到黑屏。约 3.23 秒露出主板和“写进了闪存”，限定已保存在本机。接着从芯片到两格电荷。21.13 秒起读取，原风景回来，结尾提醒备份。评论延伸到应用是否自动保存。",
+      "proof": "artifacts/runs/science-studio-01/qa/m1/lesson5.jpg"
+    },
+    "vertical-logo-phone-width": {
+      "outcome": "沿用",
+      "note": "同一双语母版按 312 像素宽导出，暗底和高亮运动中核对。",
+      "proof": "artifacts/runs/science-studio-01/qa/m1/joins5.jpg"
+    },
+    "one-hard-shot": {
+      "outcome": "沿用",
+      "note": "先试关键关系和难点动作，再合成长片。",
+      "proof": "artifacts/runs/science-studio-01/qa/boards/p2.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "flash-photo-readback",
+      "title": "解释断电保持时，首尾让观众认出同一张照片",
+      "stage": "转场",
+      "styles": [
+        "信息图",
+        "微缩摄影"
+      ],
+      "tags": [
+        "闪存",
+        "手机",
+        "电荷",
+        "开机",
+        "数据恢复",
+        "照片",
+        "前后呼应"
+      ],
+      "cues": [
+        "手机断电",
+        "照片又回来",
+        "读出数字",
+        "同一幅风景"
+      ],
+      "image": "artifacts/runs/science-studio-01/qa/m1/lesson5.jpg",
+      "seen": "熄屏、看芯片、读出数字有三次尺度变化。若只换一张相近风景，观众很难确认读回的就是片头那张本机照片。",
+      "use": "把热气球的位置、山形和手机朝向固定到同一份亮屏素材。黑屏保留机身轮廓。圈出主板上的存储，切入两格电荷差异。先亮起读回的数字，再把原屏幕重新显示，最后落到备份提醒。",
+      "test": "比较片头与读回的照片特征，黑屏时是否仍看得出主体。关掉声音，确认断电前后两格电荷没有换边，读回发生在重新通电之后。",
+      "limit": "两态和粒子数是简化演示，适用范围限定为已写入本机的内容。草稿自动保存、云同步和寿命另作说明。",
+      "refs": {
+        "照片原件": "artifacts/runs/science-studio-01/plates/flash/balloons.png",
+        "亮屏原件": "artifacts/runs/science-studio-01/plates/flash/on.png",
+        "微距试拍": "artifacts/runs/science-studio-01/qa/boards/p2.jpg",
+        "读回程序": "artifacts/runs/science-studio-01/source/flash.py"
+      }
+    }
+  ],
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "sha256": "8014d528c5df682277aa0a741cf11d0c02248dbb447e69d26e25a2f4cb36f7e6"
+}

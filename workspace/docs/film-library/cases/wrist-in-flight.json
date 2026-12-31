@@ -1,0 +1,86 @@
+{
+  "id": "wrist-in-flight",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "手腕过楼，水袖透光",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 24 日。第 264、266、268、269 格逐像素看腕骨、掌心、手指及楼顶轮廓。另把船头位置对齐，对照 78 格里的袖、腰带、飘带、船舷和江水。",
+  "sample": "artifacts/runs/kapok-01/tests/willow-watch-08.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/wrist-07-08.png",
+  "intro": "上排是换岸线后时隐时现的手，下排是让遮片和手腕一起走。水袖和薄纱保留了透光。",
+  "refs": {
+    "前后四格": "artifacts/runs/kapok-01/tests/wrist-07-08.png",
+    "原时间边界": "artifacts/runs/kapok-01/tests/wrist-edge-basis.png",
+    "背景残影": "artifacts/runs/kapok-01/tests/wrist-cut-02.png",
+    "采用局部": "artifacts/runs/kapok-01/tests/wrist-cut-04.png",
+    "处理脚本": "artifacts/runs/kapok-01/source/raised_hand.py",
+    "同船看风": "artifacts/runs/kapok-01/qa/sway-and-sash-08.jpg",
+    "腰带与飘带": "artifacts/runs/kapok-01/qa/sash-08.json",
+    "船首位置": "artifacts/runs/kapok-01/qa/drift-willow-watch-08.json",
+    "风动复检": "artifacts/runs/kapok-01/source/sash.py"
+  },
+  "uses": {
+    "wrist-through-lantern": {
+      "outcome": "沿用",
+      "note": "先排除原始曝光就有的失形，分别看替换岸线前后。发现这处在两帧之间，不能只补原画遮片。",
+      "proof": "artifacts/runs/kapok-01/tests/wrist-07-08.png"
+    },
+    "sleeve-reflection": {
+      "outcome": "沿用",
+      "note": "白袖、旧灯色和指尖分开处理，实景仍能透过轻纱。",
+      "proof": "artifacts/runs/kapok-01/tests/willow-watch-08.mp4"
+    }
+  },
+  "cards": [
+    {
+      "id": "traveling-wrist-mask",
+      "title": "手腕快过楼顶时，遮片也要跟着走",
+      "stage": "转场",
+      "styles": [
+        "国风叙事",
+        "戏曲",
+        "舞蹈"
+      ],
+      "tags": [
+        "手腕",
+        "手指",
+        "穿帮",
+        "抠像",
+        "遮罩",
+        "水袖",
+        "江景",
+        "扬腕",
+        "边缘",
+        "残影"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "手臂透出楼色",
+        "手指闪烁",
+        "替换背景后腕骨消失",
+        "原画有手，慢放时缺手"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/wrist-07-08.png",
+      "seen": "在合成时间线上取两张相邻原画的同一位置插值。只要移动量接近腕宽，旧位置已经露出江天，新位置却还没接住手。直接借整幅光流追轮廓，又会带进旧暮色。",
+      "use": "找原视频中逐格能辨认的指尖和腕骨。让手色和透明度在两格的对应位置一起采样，先乘透明度，再按曝光时间混合。只在腕周替换。原始手势、袖纱和前后景各走自己的轨迹。",
+      "test": "从待交付视频导出速度最快的几格，与未替换背景的原帧对看。留意楼顶穿进掌心、指间积光和边缘掉色。再用同一船头对齐，风吹衣带时腰带应随身体，不能整个人物层相对船舷打滑。",
+      "limit": "相邻真实曝光中有手且形状连续才能用。手指大面积遮挡、姿势换向或整段失形须分开处理。风向和速度要结合实帧看，不能从像素位移换算。",
+      "refs": {
+        "前后四格": "artifacts/runs/kapok-01/tests/wrist-07-08.png",
+        "原时间边界": "artifacts/runs/kapok-01/tests/wrist-edge-basis.png",
+        "背景残影": "artifacts/runs/kapok-01/tests/wrist-cut-02.png",
+        "采用局部": "artifacts/runs/kapok-01/tests/wrist-cut-04.png",
+        "处理脚本": "artifacts/runs/kapok-01/source/raised_hand.py",
+        "同船看风": "artifacts/runs/kapok-01/qa/sway-and-sash-08.jpg",
+        "腰带与飘带": "artifacts/runs/kapok-01/qa/sash-08.json",
+        "船首位置": "artifacts/runs/kapok-01/qa/drift-willow-watch-08.json",
+        "风动复检": "artifacts/runs/kapok-01/source/sash.py"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "e51d53391fd3c68b5090f6035a3abce259c71eac2518b0c57b410f515447e1bf"
+}

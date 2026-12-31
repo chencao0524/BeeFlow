@@ -1,0 +1,108 @@
+{
+  "id": "ny6-phone-tomorrow",
+  "title": "一年前的电话 · 明儿我请",
+  "date": "2026-12-29",
+  "edition": "审看 06 · 次日早餐",
+  "status": "制作复核",
+  "basis": "保留上一版门口、进门和分蛋的镜头，首句按重读的声音重演。用户希望收尾更积极。实片核过 38 镜、39 句和一顿没有旁白的早饭。未发布。",
+  "intro": "她晚上听见“明天不用去了”。挂了电话，自己又做了一个明天的约定。",
+  "movie": "artifacts/delivery/一年前的电话-审看06/一年前的电话.mp4",
+  "refs": {
+    "分镜与对白": "docs/phone07/实剪与原声.md",
+    "通话收声": "artifacts/runs/take07/output/callLookD/一年前的电话.mp4",
+    "逐句复看": "artifacts/delivery/一年前的电话-审看06/逐句复看.html",
+    "临场取舍": "artifacts/runs/take07/qa/repair_decisions.jsonl",
+    "成片观察": "artifacts/qa/seven-full01/review.json"
+  },
+  "cards": [
+    {
+      "id": "ny6-phone-an-earlier-tomorrow",
+      "title": "等她请的那顿饭，听到盘子放下才算数",
+      "stage": "叙事",
+      "styles": [
+        "剧情短片",
+        "人物特写"
+      ],
+      "tags": [
+        "亲情",
+        "收尾",
+        "母女",
+        "反应",
+        "停顿",
+        "对白",
+        "回扣",
+        "时间",
+        "煎蛋"
+      ],
+      "image": "artifacts/runs/take07/qa/promise-full01.jpg",
+      "seen": "旧版有“头一顿我请”和“今儿妈请”。这次电话挂掉后，女儿也追问一次妈妈明早想吃什么。第 2200 帧盘落桌，先写工作是四十七天后找到的。第 2304 帧妈妈尝过脆边，向女儿微微低头，第二句才落下。女儿等了片刻才跟着笑。",
+      "use": "在前面的对白里找一句还没有兑现的承诺。给她一件明天早上就能做的小事。让对方认真提一个要求，给观众看见要求怎样兑现，再留时间看她收到回应。",
+      "test": "把片尾静音，从妈妈拌面、女儿抬眼、母亲点菜顺看到盘子和两人相视。再只听到末尾，注意答话、起锅、落盘、咬合和餐具声的次序。检查最后的字能否在表情变化间读完。",
+      "limit": "同一角色和同一餐桌让这个前后关系成立。四十七天是剧中设定。剧情是否打动观众仍待审看，也未在平台验证。",
+      "refs": {
+        "上版影片": "artifacts/delivery/一年前的电话-审看05/一年前的电话.mp4",
+        "新尾声": "artifacts/runs/take07/output/dayLookD/一年前的电话.mp4",
+        "选用的双人反应": "artifacts/runs/take07/qa/twoFacesB.jpg",
+        "成片帧号": "artifacts/runs/take07/qa/promise-full01.json",
+        "最终镜头表": "docs/phone07/实剪与原声.md",
+        "初版双人反应": "artifacts/runs/take07/qa/twoFacesA.jpg"
+      }
+    },
+    {
+      "id": "ny6-phone-table-reaction",
+      "title": "错字可以裁去，停筷却跟着没了",
+      "stage": "动作",
+      "styles": [
+        "剧情短片",
+        "人物特写"
+      ],
+      "tags": [
+        "表情",
+        "母女",
+        "口型",
+        "裁切",
+        "筷子",
+        "微表情",
+        "重拍",
+        "对白"
+      ],
+      "image": "artifacts/runs/take07/qa/meal-compare.jpg",
+      "seen": "第一排原片在妈妈的围裙上生成了错字。第二排保持说话时间，放大 1.452 倍，错字移出了画面，手、碗和筷子也不见了。第三排把同一段原声按女儿插话的位置分成两次表演。妈妈先看碗，听到“我问你呢”才抬眼看她，筷子也慢了下来。",
+      "use": "先列出这段情绪靠哪些动作才能读懂。遇到画面里的错字时试一次固定裁切。若连正在做的事都看不到，保留声音和另一人的反应，单拍前后两个短答，拿回眼神和手里的动作。",
+      "test": "并排看同一帧位的手、眼和碗。静音看妈妈何时停下手边的事，再带上女儿那句听她为什么抬头。检查两段合口和眼神方向，不从对时值推定她已听懂。",
+      "limit": "这个切点有女儿自己的答话承接。一个人连续说话时，两次表演的接缝可能跳动。此处未证明短句拍摄一定能消除模型生成的错字。",
+      "refs": {
+        "原画与放大、重拍对照": "artifacts/runs/take07/qa/meal-compare.json",
+        "裁切小样": "artifacts/runs/take07/output/mealLookA/一年前的电话.mp4",
+        "重拍小样": "artifacts/runs/take07/output/mealLookB/一年前的电话.mp4",
+        "整段对时": "artifacts/runs/take07/output/mealLookB/align/check.json",
+        "试看片记录": "artifacts/runs/take07/output/mealLookB/playback.json"
+      }
+    }
+  ],
+  "uses": {
+    "ny6-phone-cut-caption": {
+      "outcome": "调整",
+      "note": "裁掉错误字幕时双手和筷子也出了画，改成分两次拍。保留旧的试裁对照。",
+      "proof": "artifacts/runs/take07/qa/meal-compare.jpg"
+    },
+    "ny6-phone-mom-cut": {
+      "outcome": "沿用",
+      "note": "妈妈回答女儿想吃什么、点给自己吃的蛋，两种情绪之间用女儿的整句接起。妈妈一句内不换机位。",
+      "proof": "artifacts/runs/take07/output/mealLookB/一年前的电话.mp4"
+    },
+    "ny6-phone-reversed-exchange": {
+      "outcome": "沿用",
+      "note": "挂断前五次换人按实际原声切，在‘你也早点吃啊’后单留十八帧给听到的人。",
+      "proof": "artifacts/runs/take07/qa/full01/coverage.json"
+    },
+    "ny6-phone-retelling": {
+      "outcome": "沿用",
+      "note": "说公司通知和谢谢时保留整条表演与停顿。换气处短窗波动，整镜估计一帧，没有强行平移。",
+      "proof": "artifacts/runs/take07/qa/full01/kept.json"
+    }
+  },
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "b2b4cde5a0cddcfee2e2fd85325763604eae85a3d7161880f5a0af23e9215cc8",
+  "poster": "artifacts/runs/take07/qa/promise-full01.jpg"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "baietan-fan-in-one-breath",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "身段版试剪 · 封面与送扇",
+  "status": "制作复核",
+  "basis": "两种片头和四次接扇剪法的实帧复核。以第 0 至 574 格的带水印试剪为证，末尾淡出只为试听。未做平台或观众测试。",
+  "sample": "artifacts/runs/kapok-title-01/qa/借一点红-开场到睡狮.mp4",
+  "poster": "artifacts/runs/kapok-title-01/qa/首帧.png",
+  "intro": "片名从点睛前的一瞬起画。转回广彩盘时仍看得见缺了哪一笔。花旦接住朱红，扇子迎上镜头，绣鱼游成了江上的鱼灯。",
+  "refs": {
+    "试剪原速": "artifacts/runs/kapok-title-01/qa/借一点红-开场到睡狮.mp4",
+    "第一帧": "artifacts/runs/kapok-title-01/qa/首帧.png",
+    "两种片头": "artifacts/runs/kapok-title-01/qa/片名接空花.jpg",
+    "前后接扇": "artifacts/runs/kapok-title-01/qa/送扇沿用原条.jpg",
+    "前后第 17 秒": "artifacts/runs/kapok-title-01/qa/跟着鱼灯.jpg",
+    "镜头设计": "docs/scripts/借一点红-身段版.md",
+    "片段回读": "artifacts/runs/kapok-title-01/qa/借一点红-开场到睡狮.json"
+  },
+  "uses": {
+    "poster-reframe-type": {
+      "outcome": "沿用",
+      "note": "横幅里题字、人物和闭眼的白狮已经排好，直接取横幅原稿作为第一格。品牌用片中的同一层水印。",
+      "proof": "artifacts/runs/kapok-title-01/qa/首帧.png"
+    },
+    "fan-middle-pose": {
+      "outcome": "调整",
+      "note": "手腕转向的姿势仍要检查。这次在同条素材找到连续送出的动作，就省去一次收回和换手。",
+      "proof": "artifacts/runs/kapok-title-01/qa/送扇沿用原条.jpg"
+    },
+    "lead-the-eyeline": {
+      "outcome": "调整",
+      "note": "中景已经交代她看见了小鱼。下一格就给江上的鱼灯，删去独立的人脸特写，保留向左的游势。",
+      "proof": "artifacts/runs/kapok-title-01/qa/跟着鱼灯.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "first-picture-in-time",
+      "title": "用封面起画，先给第一个动作留时间",
+      "stage": "转场",
+      "styles": [
+        "文化短片",
+        "国风叙事",
+        "电影短片"
+      ],
+      "tags": [
+        "封面",
+        "首帧",
+        "题字",
+        "片头",
+        "留白",
+        "掠纱",
+        "转场",
+        "插片"
+      ],
+      "cues": [
+        "封面",
+        "首帧",
+        "片头",
+        "题画",
+        "片名"
+      ],
+      "image": "artifacts/runs/kapok-title-01/qa/片名接空花.jpg",
+      "seen": "上排整幅转焦，字和狮眼同时虚掉，瓷盘也还没看清。下排轻纱从右边打开，盘面先露，片名多留了几格。",
+      "use": "先找故事开头不可省的那一格，再往前排封面。给人物、片名和第一处题签分开位置。在原曲的重音处揭开底片，避免片名、文化题签同时压在同一件道具上。",
+      "test": "从输出视频解出第一格。再看片名最后能读到的一格、原画完整露出的一格，以及第一下动作有没有被遮住。本片 24 帧每秒，第 16 格开纱，第 29 格见全盘，第 49 格扇影才入画。",
+      "limit": "封面要与开场有叙事联系，有时间让人读出短片名。开头立刻有台词或碰撞时，另试在运动中落字。影片首帧与平台展示的封面仍需分别核对。",
+      "refs": {
+        "上排转焦": "artifacts/runs/kapok-title-01/tests/focus-01.mp4",
+        "下排掠纱": "artifacts/runs/kapok-title-01/tests/silk-01.mp4",
+        "实现与时位": "artifacts/runs/kapok-title-01/source/intro.py",
+        "首段逐格记录": "artifacts/runs/kapok-title-01/output/cover-01/frames.csv"
+      }
+    },
+    {
+      "id": "follow-one-fan-through",
+      "title": "手势太多，先看原条在切点后还拍了什么",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "真人表演",
+        "无对白短片"
+      ],
+      "tags": [
+        "接住",
+        "送扇",
+        "手部动作",
+        "多余动作",
+        "动作衔接",
+        "特写",
+        "近景",
+        "团扇",
+        "道具"
+      ],
+      "cues": [
+        "送扇",
+        "接住",
+        "伸扇",
+        "扇面",
+        "手腕",
+        "切近"
+      ],
+      "image": "artifacts/runs/kapok-title-01/qa/送扇沿用原条.jpg",
+      "seen": "上排第 100 格接朱后，手往回收，扇子立到肩边才重新推出。下排沿用接色那条素材的后半段，第 118 格切近，第 132 格已经能看见鱼鳞。",
+      "use": "在接触帧前后找一条连续往目标方向送的动作，删去重复预备。让物件靠近镜头时换景别。把省出的时间还给物件的纹理或下一镜的运动。",
+      "test": "把接触、送出一半、切前一格、切后一格及进入微距的画面并排。半速看握把、朝向和肩线，再查上沿头饰。完整的动作还要与配乐原速连看。",
+      "limit": "明确要表现犹豫、藏物或交接时，收腕本身有戏。手势删减不能让观众错过东西落到哪只手上。",
+      "refs": {
+        "成片前段": "artifacts/runs/kapok-title-01/qa/借一点红-开场到睡狮.mp4",
+        "接触后取样": "artifacts/runs/kapok-title-01/source/sendout.py",
+        "保护绒球": "artifacts/runs/kapok-title-01/source/edge.py",
+        "第三稿切边": "artifacts/runs/kapok-title-01/qa/直送-03.png",
+        "第四稿": "artifacts/runs/kapok-title-01/qa/直送-04.png"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-25",
+  "sha256": "02a4bf2da2d1745f6186503b296d2139e2b8245c3f29659b754f55f6ecb33ede"
+}

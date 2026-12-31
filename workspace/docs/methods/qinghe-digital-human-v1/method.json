@@ -1,0 +1,19 @@
+{
+  "schema": "beeflow.method.v1",
+  "method_id": "qinghe-digital-human-v1",
+  "version": "1.0.0",
+  "status": "ready",
+  "title": "青禾数字人整段音频驱动",
+  "scope": "用户明确要求青禾数字人出镜的短视频",
+  "when_to_use": ["当前任务明确启用数字人", "需要可听见的口型和表演"],
+  "when_not_to_use": ["用户未要求正片出镜", "只有静态讲解画面且人像没有内容作用"],
+  "inputs": ["source_portrait", "sentence_audio", "shot_plan", "safe_area", "voice_id"],
+  "outputs": ["per_segment_avatar_video", "avatar_timeline", "digital_human_review.json"],
+  "workflow": "production.md",
+  "hard_gates": "qa.md",
+  "agent_responsibilities": ["判断出镜是否服务内容", "决定出镜段落和表演意图", "检查人物连续性"],
+  "beeflow_responsibilities": ["按句段建 job", "绑定同一段音频", "合成与验收", "记录位置尺寸和进退场"],
+  "worker_responsibilities": ["用首帧和句段音频生成整段 A2V 表演", "返回模型和设备回执"],
+  "known_failures": ["静音叠加不能证明口型同步", "局部换唇会造成下颌和表情不自然", "窗体遮挡板书或关键证据"],
+  "examples": ["../../../../batches/20261227-qinghe-tech-01/handoff.md", "../../../../batches/20261230-multi-lecture-02/docs/pm-course/旧版与当前路线差异.md"]
+}

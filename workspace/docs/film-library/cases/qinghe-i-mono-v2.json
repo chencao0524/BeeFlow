@@ -1,0 +1,56 @@
+{
+  "id": "qinghe-i-mono-v2",
+  "title": "青禾电台 · I 款单色换标",
+  "edition": "Q 形话筒与青禾 · 月白和炭灰",
+  "status": "制作复核",
+  "basis": "用户明确选择 I 款，要求去掉撞色，和蜂羽映境一样只留两款。新母版、五条单色成片和十张封面已本机复核。用户对新成片的观感及发布效果尚待验证。",
+  "intro": "保留 Q 形话筒与青禾原路径。独立透明图层匹配蜂羽映境的色值和图形、文字浓度。片中统一用月白，浅色翻页查最弱帧。",
+  "movie": "artifacts/delivery/青禾电台-五条科普-I款单色版/先看五条开场-24秒.mp4",
+  "poster": "artifacts/runs/qinghe-mark-03/qa/五条月白上屏.jpg",
+  "refs": {
+    "本轮制作": "artifacts/runs/qinghe-mark-03/README.md",
+    "五条验收": "docs/qa-青禾电台I款单色.md",
+    "导出数据": "artifacts/runs/qinghe-mark-03/qa/ink.json",
+    "文字与图形浓度": "artifacts/runs/qinghe-mark-03/qa/单色与定位.png",
+    "五条已交付": "artifacts/runs/qinghe-mark-03/qa/files.json",
+    "新片试看": "artifacts/delivery/青禾电台-五条科普-I款单色版/打开看片与发布.html",
+    "后段回读": "artifacts/runs/qinghe-mark-03/qa/ends.json"
+  },
+  "assets": {
+    "单色双标包": "brand/qinghe-radio/青禾电台-标志与双水印-v2.zip",
+    "单色预览": "brand/qinghe-radio/v2/青禾-双款预览.png",
+    "月白": "brand/qinghe-radio/v2/青禾-月白-用于深色画面.png",
+    "炭灰": "brand/qinghe-radio/v2/青禾-炭灰-用于浅色画面.png"
+  },
+  "uses": {
+    "dual-logo-visual-weight": {
+      "outcome": "调整",
+      "note": "用户选定 I 造型。保留 Q 话筒和青禾两字，同色。左宽 312，右宽 138。四字旧标的 224 不再适用于这枚短标。",
+      "proof": "artifacts/runs/qinghe-mark-03/qa/五条月白上屏.jpg"
+    },
+    "vertical-logo-phone-width": {
+      "outcome": "沿用",
+      "note": "在 1080 宽画面按边距 59 试排，再缩到手机宽度核对。视频、竖封、图文封面采用各自的纵向位置。",
+      "proof": "artifacts/runs/qinghe-mark-03/qa/片头及两种封面.jpg"
+    },
+    "alpha-rim-polarity": {
+      "outcome": "沿用",
+      "note": "两色母版自身无护边。正片用浅色字、近边和底影，回读 4651 帧，在日历第 774 帧复查亮纸。",
+      "proof": "artifacts/runs/qinghe-mark-03/qa/五条最弱对比帧.jpg"
+    },
+    "bilingual-alignment": {
+      "outcome": "调整",
+      "note": "左上中英对齐沿用原件。右上改成圆形话筒与两字，用可见字形中心对齐左右两端。单独 PNG 的图标和字峰值分别对照蜂羽映境。",
+      "proof": "artifacts/runs/qinghe-mark-03/qa/单色与定位.png"
+    },
+    "two-prints": {
+      "outcome": "沿用",
+      "note": "保留原五片只读，回到原生签名层替换右上，重建旧视频流与旧封面验证底图，再查编码前差异框和原音频。",
+      "proof": "artifacts/runs/qinghe-mark-03/qa/接片和结尾.jpg"
+    }
+  },
+  "batch": "20261226-multi-science-01",
+  "date": "2026-12-27",
+  "cards": [],
+  "sha256": "e2d552e1b57289a4a2c24ad58971031b0f453b866169b6f17961a3743a5cb2a0"
+}

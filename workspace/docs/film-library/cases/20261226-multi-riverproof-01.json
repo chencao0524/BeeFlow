@@ -1,0 +1,65 @@
+{
+  "id": "20261226-multi-riverproof-01",
+  "title": "四版交付的文件名复核",
+  "edition": "白鹅潭流韵版 · 交叉换位对照",
+  "status": "制作复核",
+  "basis": "复核四份真实交付的全部音画包和三个同帧局部，内存模拟误配，未发生实际错发。",
+  "sample": "artifacts/runs/run-01/qa/four-285.jpg",
+  "intro": "音轨一致，画面摘要都不同，如何知道四个文件分别带了什么？",
+  "refs": {
+    "制作复核": "docs/复核.md",
+    "四版音画包和交换试验": "artifacts/runs/run-01/qa/packets.json"
+  },
+  "cards": [
+    {
+      "id": "riverproof-swap-labels",
+      "title": "对调两个文件名，再试一次验片规则",
+      "tags": [
+        "错版",
+        "交付",
+        "水印",
+        "题签",
+        "版本核对",
+        "文件名"
+      ],
+      "image": "artifacts/runs/run-01/qa/four-285.jpg",
+      "seen": "流韵版第 285 帧，交换仅题签和仅水印两个文件的标签，平均绝对双差仍是 0.2453。四路视频摘要也还是互不相同。",
+      "use": "用同一帧的四个版本交叉相减。两组只切水印，两组只切题签。分别数目标区和另一区的明显差异。把两种单图层版在内存中调换，三帧都应从通过变为错配。交换原文件会破坏交付，试验只改读入顺序。",
+      "test": "挑一处两个图层都在的镜头，固定区域与帧号。先看四格图，再对调两种单图层版本，确认工具能指出变错的区域。",
+      "limit": "限同母版、同构图、两图层不重叠的组合。淡入淡出或重新调色要另测。本片的像素阈值不能直接套给别的尺寸。",
+      "refs": {
+        "对照与结果": "docs/复核.md"
+      },
+      "styles": [
+        "多版本交付"
+      ],
+      "stage": "交付",
+      "cues": [
+        "四版交付",
+        "文件名核验",
+        "版本错配",
+        "有无水印"
+      ]
+    }
+  ],
+  "date": "2026-12-26",
+  "uses": {
+    "qh-track-matrix": {
+      "outcome": "调整",
+      "note": "改核四种印刷层。全片 AAC 包相同，四路视频摘要各异，另用区域差异验证文件身份。",
+      "proof": "artifacts/runs/run-01/qa/packets.json"
+    },
+    "title-safe-vignette": {
+      "outcome": "沿用",
+      "note": "依照含柔光的安全范围选取相互分离的图层区域，三个满亮时刻未出现跨区的明显差异。",
+      "proof": "artifacts/runs/run-01/qa/four-285.jpg"
+    }
+  },
+  "batch": "20261226-multi-riverproof-01",
+  "sha256": "03ce2b6c82bd2a225f4005da5972ba28007dcd0e57e1228cb123423a36e272ff",
+  "poster": "artifacts/runs/run-01/qa/four-285.jpg",
+  "origin": {
+    "source_project": "RiverProof",
+    "package_id": "20261226-multi-riverproof-01"
+  }
+}

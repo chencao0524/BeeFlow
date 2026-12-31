@@ -1,0 +1,77 @@
+{
+  "id": "ten-poster-layers",
+  "title": "听歌照变演唱会海报 · 逐层配色",
+  "edition": "02 · 合成 03",
+  "date": "2026-12-29",
+  "status": "制作复核",
+  "basis": "用户退回一开始就亮完三色、只移动局部粉色的方案，希望在同一画面上叠加颜色并与原图比较。本版已做同构图逐帧与取色复核，用户尚未评价新版。",
+  "movie": "artifacts/delivery/配色重设计02/听歌照变演唱会海报-十组配色.mp4",
+  "poster": "artifacts/delivery/配色重设计02/封面-3x4.jpg",
+  "intro": "让每一种颜色逐步改变画面主次。用夜听、击球和暖窗检验先后顺序、气口与观看感受。",
+  "refs": {
+    "脚本": "docs/layers02/逐镜脚本.md",
+    "合成": "docs/layers02/合成执行表.md",
+    "对照": "artifacts/delivery/配色重设计02/原图到海报.html",
+    "色卡": "artifacts/delivery/配色重设计02/十组配色.png",
+    "检查": "docs/layers02/逐项检查.md",
+    "素材": "docs/layers02/素材来源与署名.md",
+    "实帧": "artifacts/qa/palette-layer03/index.html"
+  },
+  "library_ids": [
+    "frame-media-review",
+    "post-ffmpeg",
+    "voice-qinghe-a",
+    "vm-light-spotlight-render",
+    "vm-colorize",
+    "ice-seam-light-reveal",
+    "mark-beemedia-light",
+    "mark-qinghe-radio-light",
+    "layers02-01",
+    "layers02-05",
+    "layers02-10",
+    "layers02-houselights",
+    "layers02-touches",
+    "paw05-go-meow"
+  ],
+  "uses": {
+    "ice-seam-light-reveal": {
+      "outcome": "调整",
+      "note": "沿用同一条分界线让光越过画面。先让三层颜色依次落在相应的物件上，再将相同机位的原图滑回并排看，核实耳罩与头带边界。",
+      "proof": "artifacts/runs/layers02/qa/board-1-1280.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "poster-third-color-hold",
+      "title": "第三种颜色要等到物件和声音都就位",
+      "stage": "动作",
+      "styles": [
+        "海报",
+        "光影"
+      ],
+      "tags": [
+        "原图对比",
+        "配色",
+        "层次",
+        "声画同步",
+        "网球",
+        "击球"
+      ],
+      "image": "artifacts/delivery/配色重设计02/过程/05-3.jpg",
+      "seen": "第一版开头的答案接得太快。改成分层后，初样沙丘水边提前透青，球拍边提前冒粉。直接在原句上加击球声也会遮住字。",
+      "use": "锁住同一张底图，分别准备灰阶、底色、主体、强调色。先在前两层映射全部边缘，第三层才揭开强调色。让鼓点和讲话在触球处一起让出一拍。最后把原图从同一位置拉回。",
+      "test": "先在第三色前一帧找漏出的细边，再查出现的第一帧和声音峰值。对照同一张图的鼻尖或拍线有无跳位。静音看完整过程，独听再查停顿。复查取色表和成片色块。",
+      "limit": "用于固定版位的海报演示。灰阶起点从同张图导出，不能代替真实拍摄对照。0.90 秒为这句旁白的试剪值，不能套用所有文案。",
+      "refs": {
+        "初稿问题": "artifacts/qa/palette03/review.json",
+        "前一层": "artifacts/delivery/配色重设计02/过程/05-2.jpg",
+        "多组实帧": "artifacts/delivery/配色重设计02/原图到海报.html",
+        "声音": "artifacts/runs/layers02/audio/mix03.json",
+        "测色": "artifacts/runs/layers02/qa/verify-color03.json",
+        "改后": "artifacts/qa/palette-layer03/review.json"
+      }
+    }
+  ],
+  "batch": "20261229-douyin-color-01",
+  "sha256": "901543afc82fe8b7774add7e1d7a6bbbb1ab10108de7ff469006b1a19da14de3"
+}

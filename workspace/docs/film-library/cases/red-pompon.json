@@ -1,0 +1,85 @@
+{
+  "id": "red-pompon",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "花旦收腕与送扇",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 24 日，逐格对比三个 24 fps 接朱试片的第 124、126、128、135、136、137 格，另看所选动作的 60 格半速片。",
+  "sample": "artifacts/runs/kapok-01/tests/orchid-05.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/orchid-compare.png",
+  "intro": "左列是散掉的扇，中列是为保住发饰而过早接到下一镜，右列是收腕、送扇与接近景的采用版本。",
+  "refs": {
+    "并排逐格": "artifacts/runs/kapok-01/tests/orchid-compare.png",
+    "绒球叠影": "artifacts/runs/kapok-01/tests/sendB-clash.png",
+    "收势验看": "artifacts/runs/kapok-01/tests/送扇-05.mp4",
+    "旧接法": "artifacts/runs/kapok-01/tests/orchid-03-plan.json",
+    "采用的接法": "artifacts/runs/kapok-01/tests/orchid-05-plan.json",
+    "余量检查": "artifacts/runs/kapok-01/tests/fan-wind-07-support.json",
+    "取景脚本": "artifacts/runs/kapok-01/source/crest.py",
+    "运动决策": "artifacts/runs/kapok-01/qa/repair_decisions.jsonl"
+  },
+  "uses": {
+    "fan-middle-pose": {
+      "outcome": "沿用",
+      "note": "补拍让牡丹扇始终在正面经过。与上一版相比，鼻尖旁不再掠过一片破碎的花纹。",
+      "proof": "artifacts/runs/kapok-01/tests/orchid-compare.png"
+    },
+    "single-drop-transfer": {
+      "outcome": "沿用",
+      "note": "先完成笔锋到扇缘的交接。第 102 格后用同一滴朱珠衔接弯腕动作。",
+      "proof": "artifacts/runs/kapok-01/tests/送扇-05.mp4"
+    }
+  },
+  "cards": [
+    {
+      "id": "headdress-continuity",
+      "title": "头饰要碰边，先看原画上下还剩多少",
+      "stage": "转场",
+      "styles": [
+        "国风叙事",
+        "戏曲",
+        "舞蹈"
+      ],
+      "tags": [
+        "头饰",
+        "发饰",
+        "头面",
+        "绒球",
+        "连戏",
+        "水袖",
+        "叠影",
+        "切头",
+        "团扇",
+        "兰花指"
+      ],
+      "media": [
+        "live",
+        "silk"
+      ],
+      "cues": [
+        "头饰被裁掉",
+        "绒球有虚影",
+        "换了机位手腕成双",
+        "水袖重影",
+        "花旦的手不自然"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/orchid-compare.png",
+      "seen": "提早接近景可以避开顶部裁切，却把左臂和发冠叠成两套。源视频比成片略高，上方还能还给演员一点空间。",
+      "use": "先对齐原始有效画幅、脸部细化和跟看窗口的裁切起点。找一手持扇、另一手已送出的共同姿势再切。极少数仍触边的画格，在运动方向一致且动作本来就在加快时调整取样，保留加速和收势。",
+      "test": "查看顶部余量最小的几格，单独看腕、扇柄和珠串。灯光和腰带等也可能被识别成绒球，侧脸两颗相连时只在跟着人物移动的小范围测量。原速再看是否突然加速。",
+      "limit": "裁切和细节层的坐标必须同步改。关节急转、运动很慢或两边看不到共同姿势时应重新拍，不能把重影和缺帧当速度感。",
+      "refs": {
+        "并排逐格": "artifacts/runs/kapok-01/tests/orchid-compare.png",
+        "绒球叠影": "artifacts/runs/kapok-01/tests/sendB-clash.png",
+        "收势验看": "artifacts/runs/kapok-01/tests/送扇-05.mp4",
+        "旧接法": "artifacts/runs/kapok-01/tests/orchid-03-plan.json",
+        "采用的接法": "artifacts/runs/kapok-01/tests/orchid-05-plan.json",
+        "余量检查": "artifacts/runs/kapok-01/tests/fan-wind-07-support.json",
+        "取景脚本": "artifacts/runs/kapok-01/source/crest.py",
+        "运动决策": "artifacts/runs/kapok-01/qa/repair_decisions.jsonl"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "2d4cef649994845f0e4283645c972d5e48e700c4b063f40160200b6916092fdf"
+}

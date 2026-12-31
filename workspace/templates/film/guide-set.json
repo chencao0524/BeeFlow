@@ -1,0 +1,7 @@
+{
+  "schema": "beeflow.guide-set/1",
+  "cases": [
+    {"id": "first", "brief": "docs/镜头01.json", "mode": "first"},
+    {"id": "motion", "brief": "docs/镜头01.json", "mode": "motion-first"}
+  ]
+}

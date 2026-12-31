@@ -1,0 +1,83 @@
+{
+  "id": "beemedia-v2",
+  "title": "蜂羽映境",
+  "edition": "双语角标 · 对齐试验",
+  "status": "制作复核",
+  "basis": "用户指出旧版中文位置偏高。新版经本地实帧和透明层测量，尚未收到对新版的评价。",
+  "sample": "artifacts/runs/river-watermark-01/qa/角标对照.png",
+  "poster": "artifacts/runs/river-watermark-01/output/frame-0624.png",
+  "intro": "把四个汉字和 BeeMedia 放到同一条水平线上。蜜蜂图形和英文保留原位，透明层可以直接放进下一部视频。",
+  "assets": {
+    "预览透明水印": "brand/beemedia/v2/预览与用法.html",
+    "下载水印包": "brand/beemedia/蜂羽映境-透明水印-v2.zip",
+    "月白 PNG": "brand/beemedia/v2/蜂羽映境-月白-用于深色画面.png",
+    "炭灰 PNG": "brand/beemedia/v2/蜂羽映境-炭灰-用于浅色画面.png"
+  },
+  "refs": {
+    "复用说明与素材": "artifacts/runs/river-watermark-01/README.md",
+    "对齐版成片": "artifacts/delivery/共织山河-第五剪-蜂羽映境水印-对齐版-45秒.mp4",
+    "四种排法": "artifacts/runs/river-watermark-01/tests/compare.html",
+    "交付校验": "artifacts/runs/river-watermark-01/qa/local-delivery.json"
+  },
+  "uses": {
+    "two-prints": {
+      "outcome": "调整",
+      "note": "继续从无损原画单独出标，增加中英文字面居中和透明层导出。静态图在明暗背景上需要分开配色。",
+      "proof": "artifacts/runs/river-watermark-01/qa/角标对照.png"
+    },
+    "repair-range": {
+      "outcome": "沿用",
+      "note": "改角标时保留原画和音轨，回读包含 26 秒握线的连续 44 帧，避免旧问题重新出现。",
+      "proof": "artifacts/runs/river-watermark-01/qa/local-delivery.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "bilingual-alignment",
+      "title": "双语水印按可见字形对齐",
+      "tags": [
+        "水印",
+        "角标",
+        "双语标",
+        "水平对齐",
+        "中文偏高",
+        "英文",
+        "透明 PNG",
+        "品牌标志",
+        "蜂羽映境",
+        "BeeMedia",
+        "logo",
+        "左上角",
+        "复用水印"
+      ],
+      "cues": [
+        "双语",
+        "中英文",
+        "中文偏高",
+        "水印对齐",
+        "蜂羽映境",
+        "BeeMedia",
+        "透明水印"
+      ],
+      "image": "artifacts/runs/river-watermark-01/qa/角标对照.png",
+      "seen": "左列是旧片，右列是新版。原先中文外框中心比英文高 14 个原图像素，缩到片中仍差约 0.9 像素。试过四个位置，整组中文下移 14、分隔线下移 3 后，两种文字的外框中心重合。",
+      "use": "分别量中英文字形的上下边界，排除图标与透明留白。保留原字形，只移动偏高的那一组。独立导出深、浅透明层，按亮度换色时共用一个位置。",
+      "test": "用同一帧并排比较原位、外框居中和笔画重心居中。缩到实际尺寸复查亮底、暗底、繁密纹理，确认小字与图标负形仍清楚。再从导出的成片截帧核对。",
+      "limit": "位移量属于这一份字标。新字形要重测。即用版已含不透明度，静态 PNG 需按镜头选颜色，不能自行切换深浅。",
+      "refs": {
+        "字标测量": "artifacts/runs/river-watermark-01/qa/alignment.json",
+        "各镜头实测": "artifacts/runs/river-watermark-01/output/quality.json",
+        "版式参数": "artifacts/runs/river-watermark-01/registration.json",
+        "图层程序": "artifacts/runs/river-watermark-01/source/corner.cpp",
+        "透明图与压缩包核验": "artifacts/runs/river-watermark-01/qa/assets.json"
+      },
+      "stage": "交付",
+      "styles": [
+        "品牌角标"
+      ]
+    }
+  ],
+  "batch": "20261222-douyin-crab-01",
+  "date": "2026-12-24",
+  "sha256": "39f671f56725e69a109c0523e4fe11599b17f133d5a638aa13bf0dae3312bd5a"
+}

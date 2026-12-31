@@ -1,0 +1,230 @@
+{
+  "id": "autumn-02",
+  "batch": "20261222-douyin-crab-01",
+  "title": "秋汀小蟹",
+  "edition": "过渡版 · 10 秒",
+  "date": "2026-12-23",
+  "status": "用户认可",
+  "basis": "用户认可质感和过渡。此片是《共织山河》造型和接片的参照，原画 105–218 帧在长片中连续沿用。",
+  "movie": "artifacts/delivery/秋汀小蟹-过渡版-10秒.mp4",
+  "sha256": "04edec664ccc0946f3c8b4caad8a90161e5e15335854d1d3aab384f8f58cfed3",
+  "poster": "artifacts/runs/ltx-local-01/work/marsh684/look-8.png",
+  "intro": "同一只蟹从湿石走进墨色和绢面。每一幕先独立成为一幅好画，再让芦叶、墨滴与反光牵住视线。",
+  "refs": {
+    "质感档案": "artifacts/runs/autumn-look-study-01/output/秋汀小蟹-质感档案/index.html",
+    "造型与试验": "docs/秋汀小蟹-质感档案.md",
+    "接片报告": "artifacts/runs/autumn-plan-01/qa/proof-01/README.md"
+  },
+  "cards": [
+    {
+      "id": "one-hard-shot",
+      "title": "先试最容易露馅的那一步",
+      "stage": "造型",
+      "styles": [
+        "通用"
+      ],
+      "tags": [
+        "质感",
+        "试片",
+        "提示词",
+        "分镜",
+        "细腻",
+        "自然",
+        "造型",
+        "模型选择",
+        "试拍",
+        "批量"
+      ],
+      "image": "artifacts/runs/ltx-local-01/work/tide112/look-8.png",
+      "seen": "最初的蟹卡在真实与绘画之间。后来把实景、水墨、平绣分别定稿。前两镜由本地 Qwen-Image 2.1 Turbo 定造型、LTX 2.5 试动作，绣面独立计算反光。单改针法词也改变了构图。",
+      "use": "先定一张目标画和两个识别点。分开写造型、动作与衔接，说明哪部分不能动。优先试最容易穿帮的一步和相邻切口，再决定是否批量做。",
+      "test": "先缩到手机宽判断动作和轮廓，再按原尺寸检查细节。把首帧、一次动作和相邻切口并排，记录最早失真的地方。",
+      "limit": "模型、种子和步数随项目记录。本例只有一组改词试验，不能断言提示词的贡献比例，也不能保证同种子保构图。",
+      "refs": {
+        "造型与对照实验": "docs/秋汀小蟹-质感档案.md",
+        "删句实验": "artifacts/runs/autumn-look-study-01/work/needle-setup.json",
+        "动作原稿": "artifacts/runs/ltx-local-01/prompts/scuttle.txt",
+        "试拍与精修": "artifacts/runs/ltx-local-01/README.md"
+      }
+    },
+    {
+      "id": "real-contact",
+      "title": "活物靠承重和细小差异站稳",
+      "stage": "造型",
+      "styles": [
+        "实景微距"
+      ],
+      "tags": [
+        "微距",
+        "实景",
+        "写实",
+        "真实",
+        "塑料",
+        "公仔",
+        "眼柄",
+        "关节",
+        "触地",
+        "接触阴影",
+        "动物"
+      ],
+      "media": [
+        "live"
+      ],
+      "image": "artifacts/runs/ltx-local-01/work/anchors/shore-hd.roundtrip.png",
+      "seen": "湿石的暗面托住脚尖，甲壳有零星水光。实景从真实的眼柄、节肢和短毛开始，动作精修时另外修过九帧脚。",
+      "use": "把“真实”写成可见的比例、接触阴影、表面小缺口和局部反射。先让主角有重心，再让一处关节动。复看实际送入运动模型的第一帧。",
+      "test": "只试一次落脚。锁住背景上一个记号，看脚底有没有滑动，暗影是不是跟落脚时刻一致。检查关节数量和边缘细毛。",
+      "limit": "蟹的眼柄和湿亮壳面只属于这个角色。换鸟、兽或人，按它自己的解剖和皮肤材质重做。",
+      "refs": {
+        "造型提示词": "artifacts/runs/ltx-local-01/prompts/tide1.txt",
+        "造型设置": "artifacts/runs/ltx-local-01/work/tide112/settings.json",
+        "动作配置": "artifacts/runs/ltx-local-01/work/sc186-hi/config.json",
+        "局部修脚": "artifacts/runs/ltx-local-01/work/shore-b/config.json"
+      },
+      "cues": [
+        "实景微距",
+        "写实动物",
+        "触地",
+        "皮毛",
+        "羽毛",
+        "节肢",
+        "足尖",
+        "眼柄"
+      ]
+    },
+    {
+      "id": "paper-white",
+      "title": "让纸白参与水墨造型",
+      "stage": "造型",
+      "styles": [
+        "水墨"
+      ],
+      "tags": [
+        "国画",
+        "水墨",
+        "写意",
+        "宣纸",
+        "纸白",
+        "笔触",
+        "飞白",
+        "洇开",
+        "墨滴",
+        "墨色"
+      ],
+      "media": [
+        "ink"
+      ],
+      "image": "artifacts/runs/ltx-local-01/work/ink507/look-8.png",
+      "seen": "湿墨叠出蟹背，干笔转折露出纸白，螯上只留一点朱色。成片还处理了方向和墨点位置，造型图本身没有决定最终接点。",
+      "use": "先给墨色分浓淡和干湿，用空白勾出结构。让一次点、洇或滴承担变化。跨材料只延续轮廓与小色点，去掉实体投影。",
+      "test": "看一张静画是否像完整纸本，再只动一笔。纸白应稳定，落笔的点应对上上一镜的动作方向。",
+      "limit": "本片的水平翻转与墨滴位移只适合这张构图。其他画种重新确定留白比例、光源和运动范围。",
+      "refs": {
+        "造型提示词": "artifacts/runs/ltx-local-01/prompts/ink1.txt",
+        "造型设置": "artifacts/runs/ltx-local-01/work/ink507/settings.json",
+        "动作提示词": "artifacts/runs/ltx-local-01/prompts/brush.txt",
+        "方向与墨滴": "artifacts/runs/ltx-local-01/work/rising-hi/config.json"
+      },
+      "cues": [
+        "水墨",
+        "墨色",
+        "泼墨",
+        "写意",
+        "宣纸",
+        "飞白",
+        "湿墨",
+        "墨滴",
+        "笔锋",
+        "干笔"
+      ]
+    },
+    {
+      "id": "silk-glint",
+      "title": "绣品不动，让光和露珠动",
+      "stage": "造型",
+      "styles": [
+        "刺绣",
+        "平绣"
+      ],
+      "tags": [
+        "苏绣",
+        "丝绸",
+        "平绣",
+        "绣品",
+        "丝线反光",
+        "刺绣",
+        "针法",
+        "绒毛",
+        "橡皮",
+        "反光",
+        "斜光",
+        "露珠"
+      ],
+      "media": [
+        "silk"
+      ],
+      "image": "artifacts/runs/ltx-local-01/work/marsh684/look-8.png",
+      "seen": "先有折芦、花和月白绢底组成的完整绣品。丝向沿叶脉、背甲和腿节转弯。相同底图关掉反射后，右侧金纹和背甲丝光变淡，轮廓没变。",
+      "use": "按形体分区排长短针，让细线藏在经纬里。把花样固定在绢面上，只让一小段高光、景深和水滴的压扁与吸收变化。",
+      "test": "用同一张底图、同一机位做一次开关反光的对照。远看构图，近看针路。关掉反光后造型仍应成立。",
+      "limit": "适合已经织好的平绣。正在织造就要另做梭子的运动和逐行显露。整片发光、浮雕包边会把绣品变成贴饰。",
+      "refs": {
+        "平绣提示词": "artifacts/runs/ltx-local-01/prompts/marsh1.txt",
+        "原始设置": "artifacts/runs/ltx-local-01/work/marsh684/settings.json",
+        "有反光": "artifacts/runs/autumn-look-study-01/tests/glint-180-on.png",
+        "无反光": "artifacts/runs/autumn-look-study-01/tests/glint-180-off.png",
+        "材质程序": "artifacts/runs/ltx-local-01/source/silk-wick.cpp"
+      },
+      "cues": [
+        "平绣",
+        "绣品",
+        "苏绣",
+        "绢面",
+        "绣蟹",
+        "丝向"
+      ]
+    },
+    {
+      "id": "dew-join",
+      "title": "先看见倒影，再拉开下一幅画",
+      "stage": "转场",
+      "styles": [
+        "跨材质",
+        "水墨",
+        "刺绣"
+      ],
+      "tags": [
+        "墨滴",
+        "倒影",
+        "露珠",
+        "转场",
+        "衔接",
+        "水滴",
+        "折射",
+        "换材质",
+        "双重轮廓",
+        "跨材质"
+      ],
+      "image": "artifacts/runs/autumn-look-study-01/tests/glint-180-on.png",
+      "seen": "芦叶挡住尺度变化，墨滴先映出绣样再拉开。与旧版相比，两个接片窗口的亮度差峰值从 127.22、56.93 降到 19.81、16.25。长片 648–761 帧保留这段原画。",
+      "use": "先选一个既有物件的局部，安排它在上一镜接住视线、在下一镜交代新材质。对齐位置、方向、尺度和清晰度后再调整过渡时长。",
+      "test": "并排放两端清楚的一帧，接着原速和半速各查一次。若同时出现两只主角，缩短重叠，重排遮挡和焦点。",
+      "limit": "两组数字只描述这个剪辑，不能当通过门槛。快切、强光和故意的大反差需另判。",
+      "refs": {
+        "两版半速": "artifacts/runs/autumn-transitions-01/tests/转场对照-半速.mp4",
+        "接点实帧": "artifacts/runs/autumn-plan-01/qa/proof-01/join-02.png",
+        "对照报告": "artifacts/runs/autumn-plan-01/qa/proof-01/README.md",
+        "接片参数": "artifacts/runs/autumn-transitions-01/README.md"
+      },
+      "cues": [
+        "露珠",
+        "水滴",
+        "墨滴",
+        "映出",
+        "倒影",
+        "折射",
+        "绣蟹"
+      ]
+    }
+  ]
+}

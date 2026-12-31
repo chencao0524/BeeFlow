@@ -1,0 +1,532 @@
+{
+  "id": "baietan-cantabile",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "45 秒 · 云袖版",
+  "date": "2026-12-26",
+  "status": "制作复核",
+  "basis": "用户要求绣鱼游动、花旦不同场景的身段与扇法有变化，回盘时缓收左手。按 45 秒单份主片核对 1080 格、旧版配乐、题签及角标。15 项沿用，29 项复核。等待用户观看，未作粤剧专业审定。",
+  "intro": "绣鱼扭身入水，花旦翻腕相送。到白狮跟前，她提裙移步，收扇点睛，举扇掩笑。最后托回一朵木棉，朝白狮展袖还礼。",
+  "refs": {
+    "分镜": "docs/scripts/借一点红-云袖版.md",
+    "试验与取舍": "artifacts/runs/kapok-cantabile-01/qa/repair_decisions.jsonl",
+    "本机看片": "artifacts/runs/kapok-cantabile-01/qa/看片.html",
+    "复核记录": "docs/qa-云袖版.md",
+    "原料与版本": "artifacts/runs/kapok-cantabile-01/output/master-02/sources.json",
+    "分项复核": "artifacts/runs/kapok-cantabile-01/qa/复核意见-02.json",
+    "摆尾对比": "artifacts/runs/kapok-cantabile-01/qa/绣鱼摆动.html",
+    "扇沿核对": "artifacts/runs/kapok-cantabile-01/qa/review-02/outline.jpg",
+    "旧版文件保护": "artifacts/runs/kapok-cantabile-01/qa/proofs-01-02.json"
+  },
+  "uses": {
+    "swimming-silk": {
+      "note": "保留既有空间鳞列，追加沿脊线的时差和尾丝响应。最初过弯时会折尾，在入水前先衰减一次。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/fish-w05.jpg"
+    },
+    "ease-at-the-rim": {
+      "note": "出圈前的试探节拍不动，换鱼腰与尾部发力。旧版第 233 帧的底片逐像素接回。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/spine-chase01.json"
+    },
+    "craft-label": {
+      "note": "名称和身份沿用，广绣题签按新的鱼尾轨迹改到左下方。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/screen-silk-02.jpg"
+    },
+    "party-sleeve-hold": {
+      "note": "沿用先恢复衣料和手臂的遮挡顺序。这次是透明水袖，按纱后的金线、绢面与前景手部三层对齐。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-return-01/qa/hand-after-pass01.jpg"
+    },
+    "repair-range": {
+      "note": "收腕只改 913 至 943 帧。首末端点和演员另外一只执扇的手都在检查范围内，修补窗外保留原始像素。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-return-01/qa/hand-pass01.json"
+    },
+    "match-grip-pressure": {
+      "note": "同一只手换到全身时，先标出扇圈插口和掌心间的空柄，再看食指离开时掌根有没有跟着变。按木柄轴向校准后用小指保持握力。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/glide-fine-05.jpg"
+    },
+    "party-grip-axis": {
+      "note": "把聚会场景中对握点、道具轴线的检查移到团扇上。先看扇圈和柄，再让指关节遮挡同一根柄。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/grip-haze.jpg"
+    },
+    "fan-and-gaze": {
+      "note": "第一次提扇太高，短暂挡住眼睛。让她在醒狮睁眼后压一下扇，再从下往上遮住嘴角。留在扇后的眼睛望向白狮。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/cast10-look.jpg"
+    },
+    "quiet-gesture": {
+      "note": "先看见红色离开扇沿，再低眉、回身、含笑。人物不用转向观众示意，表情交给眼睛和抿住的嘴角。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/screen-veil-02.jpg"
+    },
+    "master-gesture-registration": {
+      "note": "高清里乌木柄末端和草样相差了十几像素。改为每格在手掌下方找金箍，在柄轴两侧清出透过来的衣料再合成。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/screen-veil-02-grip.jpg"
+    },
+    "one-rim-one-exposure": {
+      "note": "缩略图没看出，换成逐格跟随扇沿朱红才看到第 591 格有旧红点。在椭圆和朱色外，分别借用同镜下一次露出来的灯火及夜空。只改 9 格，绢面、题签和手柄均不动。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/review-02/outline.jpg"
+    },
+    "real-contact": {
+      "note": "花旦接住木棉时，绢面必须先接住重量，再跟着手掌抬起。重新计算花瓣的朝向、光影和花托贴合，保留手腕轻沉。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/dropping-01.jpg"
+    },
+    "follow-flower-core": {
+      "note": "沿用先看花心角度、再看花丝是否跟上的顺序。接花段的蕊和瓣在同一空间中运动，移到眼前才降低摆动。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/bear-04.jpg"
+    },
+    "gaze-then-smile": {
+      "note": "把承花中景延长四格，从第 870 格切入闭眼特写，取消接缝处一次多余的抬眼，让她低眉承花后再含笑回望白狮。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/review-02/answer.jpg"
+    },
+    "shoulder-through-the-turn": {
+      "note": "让肩线随着左腕抬起，再看向右手的斜扇。背身和正面在同一个抬腕方向上接。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/review-02/bank.jpg"
+    },
+    "fan-middle-pose": {
+      "note": "从另一条全身动作的中间取出一格，保留可辨的承重腿、侧探脚尖和提纱的手，让偏在身侧的扇回到胸口。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/images/toe.png"
+    },
+    "score-lock": {
+      "note": "动作和切点在画面内重排，保留配乐包、时间戳、总时长以及点睛落拍。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/examination-02.json"
+    },
+    "same-frame-review": {
+      "note": "在还春版和云袖版的同一时间点查看绣鱼、两手和身段。再连续看前后帧，避免凭单张图选片。",
+      "outcome": "沿用",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/review-02/pair.jpg"
+    },
+    "lead-the-eyeline": {
+      "note": "收眼与盘纹一起出现。展袖时只望向白狮，避免在接回旧镜头前多闭一次眼。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/review-02/gaze.jpg"
+    },
+    "open-wrist-lift-cuff": {
+      "note": "袖口翻过去时，取同镜头露出来的透明纱和衣上绣纹，补回旧手遮住的位置。对照前后腕背、阴影和袖口。",
+      "outcome": "调整",
+      "proof": "artifacts/runs/kapok-cantabile-01/qa/mag-hd2.jpg"
+    }
+  },
+  "cards": [
+    {
+      "id": "swim-without-camera",
+      "title": "鱼身僵直时，先排除镜头运动再调摆动",
+      "stage": "动作",
+      "styles": [
+        "刺绣",
+        "动物动作",
+        "微距"
+      ],
+      "tags": [
+        "鱼跃",
+        "绣鱼",
+        "鱼腰",
+        "摆尾",
+        "入水",
+        "身体僵直",
+        "动力传递",
+        "同帧对照"
+      ],
+      "cues": [
+        "鱼身僵硬",
+        "鱼的身体不动",
+        "身体摆动",
+        "鱼身不够自然",
+        "鱼僵直",
+        "跳水",
+        "鱼尾拖着走",
+        "绣鱼入水"
+      ],
+      "image": "artifacts/runs/kapok-cantabile-01/qa/body-pair-chase01.jpg",
+      "seen": "第 151 至 194 帧，旧版整鱼明显上游，腰背相对鳃和尾根的摆动却小。三处相邻帧横向距离变化的绝对值，平均由体长的 6.57‰ 增至 12.95‰。早期试片弯得太猛，入水时颈部和尾根打折。",
+      "use": "先把鳃前到尾根的连线放平，按当帧的鱼身弧长量肩后、腰和尾根前的起伏。锁住头骨和起跳时机，从肩后沿切线依次发力，按各节长度重新积分。把尾丝的延后量单独调。下潜前降低摆幅，避开身体俯冲与尾根同向折叠的时刻。",
+      "test": "关掉和打开新增摆动，在同一运镜下看实帧和去掉整体运动的脊线。看摆尾反向的时候腰是否已先转、鳞列是否穿插。临水检查前浪遮住鱼眼后是否又透出眼睛。最后一次尾动结束时应能切回原浪。",
+      "limit": "数据来自可读骨架的三维绣鱼，在模型局部平面取样。不同动物或水流需重新定相位。数值越大不代表越自然。纯实拍可逐帧标点，但遮挡或透视会改变投影长度。",
+      "refs": {
+        "逐帧比较": "artifacts/runs/kapok-cantabile-01/qa/绣鱼摆动.html",
+        "试片初次": "artifacts/runs/kapok-cantabile-01/qa/fish-w01.jpg",
+        "急弯反例": "artifacts/runs/kapok-cantabile-01/qa/fish-w04.jpg",
+        "回到水面": "artifacts/runs/kapok-cantabile-01/qa/screen-silk-02.jpg",
+        "参数": "artifacts/runs/kapok-cantabile-01/work/swim-chase01/config.json",
+        "弯曲": "artifacts/runs/kapok-cantabile-01/source/silk/breathe.h",
+        "鳍丝": "artifacts/runs/kapok-cantabile-01/source/silk/fins.h",
+        "取样程序": "artifacts/runs/kapok-cantabile-01/source/swim_gauge.py",
+        "测量": "artifacts/runs/kapok-cantabile-01/qa/spine-chase01.json",
+        "分段记录": "artifacts/runs/kapok-cantabile-01/output/silk-02/report.json"
+      }
+    },
+    {
+      "id": "retract-through-silk",
+      "title": "水袖收回时，手指怎样在原时长里慢下来",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "人物表演",
+        "局部修复"
+      ],
+      "tags": [
+        "左手",
+        "手指模糊",
+        "收腕",
+        "重叠指影",
+        "水袖",
+        "遮挡修复",
+        "兰花指",
+        "慢动作"
+      ],
+      "cues": [
+        "左手收回来",
+        "手指的轮廓不清楚",
+        "收手太快",
+        "手指有残影",
+        "转腕发虚",
+        "腕口断开",
+        "手指模糊",
+        "左手变形"
+      ],
+      "image": "artifacts/runs/kapok-return-01/qa/hand-ab-pass01.jpg",
+      "seen": "38 秒的收腕里，手背转向镜头时多指叠成一片。直接拉长这个时刻也会延长重影。旧手含拖影的轮廓和新手投影的五帧平均重心速度峰值约为 22.77 和 20.01 像素每帧。",
+      "use": "先在被遮住的袖纱上恢复金线和衣褶，标出腕口与同一只手的掌背朝向。保留两个端点，摊开中间最快的几帧。用三维关节分别安排前臂、掌面翻转和每根手指稍后放松的时刻。按短曝光采样，再把纱口的遮挡和接触阴影还给它。",
+      "test": "从手腕伸出到袖口收住逐帧排开，核对拇指所在侧、指间负形、腕根与袖口有没有脱开。比较滑动窗口的峰速和整段时长。检查修补窗以外的像素与原画一致，原速看袖纱是否跟着手臂自然落下。",
+      "limit": "本例为空手，只有 31 帧。旧手轮廓包含运动模糊，两个重心口径不同，只能比量级。握物镜头要另锁道具和接触方向，不能直接套用手指弯曲值。",
+      "refs": {
+        "补底反例": "artifacts/runs/kapok-return-01/tests/whole-01.jpg",
+        "腕指姿态": "artifacts/runs/kapok-return-01/source/pose.py",
+        "织物补底": "artifacts/runs/kapok-return-01/source/underlay.py",
+        "明暗合成": "artifacts/runs/kapok-return-01/source/weave.py",
+        "测量": "artifacts/runs/kapok-return-01/qa/hand-pass01.json",
+        "压片后": "artifacts/runs/kapok-cantabile-01/qa/screen-arm-01.jpg"
+      }
+    },
+    {
+      "id": "label-outside-motion",
+      "title": "给题签留位置，要看动作经过的整片区域",
+      "stage": "交付",
+      "styles": [
+        "文化短片",
+        "题签",
+        "刺绣"
+      ],
+      "tags": [
+        "题签遮挡",
+        "鱼尾",
+        "字幕位置",
+        "运动范围",
+        "微距",
+        "遮挡检测"
+      ],
+      "cues": [
+        "字幕挡住物体",
+        "题签放在哪",
+        "文字盖住鱼尾",
+        "换动作后字幕位置",
+        "字挡住手",
+        "题签遮挡"
+      ],
+      "image": "artifacts/runs/kapok-cantabile-01/qa/screen-silk-02.jpg",
+      "seen": "鱼尾摆幅改变后，按广绣题签实际出现的 50 帧估算，旧位置有 27 帧碰到鱼或投影。挪到左下，题签外加 20 像素余量后这次也没有估计交叠。",
+      "use": "在运镜与前景遮挡都确定后，把有主体和无主体的同帧渲染做差。把运动和阴影扫过的区域合起来。量题签可见底纸和边线的宽高，再给字外留边。在多个候选点逐帧比较最差交叠和发生次数。挑一个整段稳定的空位，最后看实际编码画面。",
+      "test": "同时摆出旧位置、新位置和主体经过最远处的实帧，检查出入淡变和最大摆尾。如果帧里还有脸、眼睛或手，要一起纳入不能被挡住的范围。",
+      "limit": "本次用宽高各缩到三分之一的画幅和各颜色通道最大差值估计，透明丝线可能漏检。没有分层素材时，可描出关键帧轮廓并向两侧扩边，仍须看合成后的完整动作。",
+      "refs": {
+        "旧位置": "artifacts/runs/kapok-cantabile-01/qa/screen-silk-01.jpg",
+        "范围": "artifacts/runs/kapok-cantabile-01/qa/silk-sweep-b.png",
+        "候选测量": "artifacts/runs/kapok-cantabile-01/qa/title-and-tail-b.json",
+        "估计程序": "artifacts/runs/kapok-cantabile-01/source/readingroom.py",
+        "定稿": "artifacts/runs/kapok-cantabile-01/qa/screen-silk-02.jpg"
+      }
+    },
+    {
+      "id": "hand-relative-scale",
+      "title": "换到全身镜头，握扇的手为何多了一圈暗影",
+      "stage": "动作",
+      "styles": [
+        "人物表演",
+        "戏曲",
+        "局部修复"
+      ],
+      "tags": [
+        "全身",
+        "握扇",
+        "换景别",
+        "三维手",
+        "透明边",
+        "手掌",
+        "手背",
+        "暗影",
+        "缩放",
+        "食指"
+      ],
+      "cues": [
+        "远景的手",
+        "手腕多了一圈",
+        "手掌过大",
+        "手周围有影子",
+        "同一只手",
+        "换景别",
+        "掌根",
+        "远景手指",
+        "比例不对"
+      ],
+      "image": "artifacts/runs/kapok-cantabile-01/qa/grasp-scales.jpg",
+      "seen": "把近景右手移到全身镜头，握点对了，手背以外仍然有一圈暗影。单独渲染才发现，指骨和扇柄按比例缩小了，掌根、圆角和明暗计算仍在近景尺度。用五个抓握姿态、每个三种尺寸做独立渲染，配准后的轮廓覆盖交并比平均从 59.7% 变成 97.9%。",
+      "use": "先把扇柄和手放到同一局部坐标。沿木柄标出扇圈插口和掌心，掌根跟着四指的根部走。把相机采样位置换回手的实际尺度，再一起计算掌面、指节、末端倒角和阴影。手指先后动作要分开，食指只松一点，小指仍压着柄。",
+      "test": "固定姿势，按近、中、远三种取景分别渲染。对齐像素中心，把轮廓放回同一比例，比较覆盖差异。再并排看未经修补、只有道具和加上手的同一帧，复核腕口、夹点、遮挡和暗部。检查原速握扇动作时食指有没有突然伸直。",
+      "limit": "数值只检验缩放前后同一只立体手的投影一致性。不能用它判断演员动作是否自然。试验远景尺寸为原来的 36%、59% 和 79%，换摄像机要重校透视。握笔、捧花和空手的手势不可照搬。",
+      "refs": {
+        "原始暗圈": "artifacts/runs/kapok-cantabile-01/qa/grip-haze.jpg",
+        "尺度取样": "artifacts/runs/kapok-cantabile-01/source/scaleproof.py",
+        "测量": "artifacts/runs/kapok-cantabile-01/qa/grasp-scales.json",
+        "原握姿": "artifacts/runs/kapok-cantabile-01/source/clasp.cpp",
+        "比例修订": "artifacts/runs/kapok-cantabile-01/source/clasp-metric.cpp",
+        "生成工具": "artifacts/runs/kapok-cantabile-01/source/knuckles.py",
+        "伸指反例": "artifacts/runs/kapok-cantabile-01/qa/glide-fine-04.jpg",
+        "收指": "artifacts/runs/kapok-cantabile-01/qa/glide-fine-05.jpg",
+        "握姿": "artifacts/runs/kapok-cantabile-01/source/flowerstep.py"
+      }
+    },
+    {
+      "id": "rim-over-cheek",
+      "title": "扇子遮住嘴角时，别把鼻梁当成扇沿",
+      "stage": "造型",
+      "styles": [
+        "人物特写",
+        "戏曲",
+        "道具修复"
+      ],
+      "tags": [
+        "团扇",
+        "扇沿",
+        "圆弧",
+        "透视",
+        "脸颊",
+        "遮挡",
+        "轮廓跟踪",
+        "掩笑",
+        "道具变形"
+      ],
+      "cues": [
+        "扇面边缘歪了",
+        "团扇不圆",
+        "扇子挡脸",
+        "边缘跳动",
+        "扇框被吸到鼻子上",
+        "扇缘凹下去",
+        "扇面一到脸前就变形",
+        "圆形道具变形"
+      ],
+      "image": "artifacts/runs/kapok-cantabile-01/qa/cheek-01.jpg",
+      "seen": "扇子从暗色水面移到演员唇鼻前。红线从外沿估计，绿线从绢面内侧估计。在入选的高清素材中，两种方法的扇心距离中位数从第 2–17 帧的 1.31 像素变到第 25–34 帧的 13.76 像素。检查第 702、706、709 帧，脸颊一侧的红线越过了金边。",
+      "use": "先在深色空景里估外圈，再用绢面和镶边交界估内圈。锁定同一条扇柄的方向，比较两条曲线绕整圈时的分歧。扇面接近脸颊前逐渐转用内圈，把镶边厚度补回去。演员的手指若在扇前，要单独保留遮挡。",
+      "test": "取同一帧的原画、两种估算和带字成片四列。沿金边检查一个完整的圆周，尤其是鼻尖、脸颊和柄头。连看抬扇和落扇，核对眼睛没被突出的边缘遮住，花纹没有沿绢面滑走。",
+      "limit": "两套扇心之间的距离只能提示需要看哪几帧。这里没有扇心真值，也没有通用的像素阈值。绢面有大面积同色纹饰、道具软折或只露一小段边时，要换成可信的实物标记。",
+      "refs": {
+        "复核量表": "artifacts/runs/kapok-cantabile-01/qa/cheek-01.json",
+        "实际位置": "artifacts/runs/kapok-cantabile-01/work/plate-veil-02/condition.json",
+        "内外圈取样": "artifacts/runs/kapok-cantabile-01/source/modesty.py",
+        "向内圈过渡": "artifacts/runs/kapok-cantabile-01/source/lining.py",
+        "现场读数": "artifacts/runs/kapok-cantabile-01/source/profile_meter.py",
+        "整段动作": "artifacts/runs/kapok-cantabile-01/qa/screen-veil-02.jpg",
+        "眼神": "artifacts/runs/kapok-cantabile-01/qa/cast10-look.jpg"
+      }
+    },
+    {
+      "id": "carrier-before-contact",
+      "title": "花还没落到扇上，扇子却先跳了一下",
+      "stage": "动作",
+      "styles": [
+        "实物接触",
+        "戏曲",
+        "道具修复"
+      ],
+      "tags": [
+        "接物",
+        "承花",
+        "落花",
+        "木棉",
+        "托盘",
+        "团扇",
+        "追踪",
+        "遮挡",
+        "扇心",
+        "惯性",
+        "道具跳动"
+      ],
+      "cues": [
+        "东西还没放上去托盘就动了",
+        "接花时扇子上跳",
+        "手接物件发飘",
+        "东西落下去穿帮",
+        "接不住",
+        "落点跳动",
+        "前景遮住了盘边",
+        "花一靠近扇子就抖"
+      ],
+      "image": "artifacts/runs/kapok-cantabile-01/qa/dropping-01.jpg",
+      "seen": "试拍中，木棉第 7 格还没完全落下。拿花的位置找扇圈，扇面突然上窜。图从左到右为原素材、初次估算、从扇沿重新测量、合成试样。第三排的红圈被花带走，有效取样为零。改用相邻帧的扇沿找回 340 个边界点，绿色的圈与实物贴合。",
+      "use": "把落下的物体和接它的东西分开跟踪。先看哪几帧还能看到扇沿，用遮挡前后可靠的扇圈估一下缺口处的圆心、轴长和倾角。回到原帧，只在预估边界附近找绢面和金线的交界，用找回的真实边缘重新拟合。让手腕在接到花时微沉，花落稳后才一起移动。",
+      "test": "把出错帧、左右各两格及修正后的实际镜头排在一起。看扇沿是否仍沿同一条曲线走，手腕受力和接触阴影是否在同一拍。试拍第 3–14 格扇心纵坐标的二阶差分绝对峰值从 51.322 降到 10.723 像素每帧平方。还要看原帧，免得把必要的卸力也抹平。",
+      "limit": "数值来自 960×540 试拍在 1920×1080 工作坐标的比较，不能当作高清成片效果，也不能直接给其他镜头设阈值。若道具完全被挡住或在遮挡期间本来就急转，靠邻帧推不出真实位置，应改看握点、反打或重拍。",
+      "refs": {
+        "实测": "artifacts/runs/kapok-cantabile-01/qa/dropping-01.json",
+        "试拍原位": "artifacts/runs/kapok-cantabile-01/work/rim-bas3.json",
+        "二次定位": "artifacts/runs/kapok-cantabile-01/source/receiver.py",
+        "对照方法": "artifacts/runs/kapok-cantabile-01/source/steady_landing.py",
+        "扇沿投影": "artifacts/runs/kapok-cantabile-01/source/insole.py",
+        "木棉形变": "artifacts/runs/kapok-cantabile-01/source/calyx.cpp"
+      }
+    },
+    {
+      "id": "one-prop-many-actions",
+      "title": "同一把扇，怎样演出五种不同的心思",
+      "stage": "叙事",
+      "styles": [
+        "戏曲",
+        "古装",
+        "角色表演"
+      ],
+      "tags": [
+        "粤剧",
+        "花旦",
+        "身段",
+        "舞姿",
+        "扇子",
+        "扇法",
+        "调度",
+        "姿态重复",
+        "扇面角度",
+        "情节"
+      ],
+      "cues": [
+        "人物姿势单一",
+        "人物的姿势很重合",
+        "舞姿重复",
+        "每个场景都一个造型",
+        "扇子角度多变一点",
+        "站在那里像木偶",
+        "角色是灵魂",
+        "身段怎么变化",
+        "拿着道具不知道手往哪放"
+      ],
+      "image": "artifacts/runs/kapok-cantabile-01/qa/review-02/fan-acting.jpg",
+      "seen": "从前往后只看轮廓，端扇看鱼、递色和接花容易看成同一姿势。这次分五种用法。开头横接一点红，船上斜亮让鱼跃出，近狮时收拢再递色，醒狮睁眼后掩笑，接木棉时俯身平托。最后抖开左袖还礼，扇上还有花，这时扇面保持平稳。",
+      "use": "在分镜表给角色每次出场写一个动词。先定她在看什么，再排重心、空着的那只手和道具。相邻两场换掉至少一种清楚可见的关系，比如上场一手高引一手外展，下场提裙迈步把扇收回来。把最难的半途姿势交给动作模型。道具改变倾角要服从接、送、掩、托的实际用途。",
+      "test": "把几场表演各抽三格，按出场顺序排起来。缩小看身形和两肘高低，原速看身体和扇朝向改变的先后，再检查扇心、腕和扇柄有没有脱开。看图第一行接色，第二行船上，三四行走向白狮并点睛，第五行掩笑，末两行接花还礼。",
+      "limit": "按戏曲的手眼身法做镜头调度，未复刻演员或具体剧目。扇圈轴比和扇柄方向只是本片的画面投影。接物时稳定比多转几下更合适。不同剧种、扮相和道具需另外核实身段。",
+      "refs": {
+        "表演设计": "docs/scripts/借一点红-云袖版.md",
+        "改前动作": "artifacts/runs/kapok-cantabile-01/qa/pre-actor.jpg",
+        "扇面投影": "artifacts/runs/kapok-cantabile-01/qa/gesture-02.json",
+        "角度口径": "artifacts/runs/kapok-cantabile-01/source/rangetest.py",
+        "表演对照": "artifacts/runs/kapok-cantabile-01/qa/review-02/pair.jpg",
+        "来源": "artifacts/runs/kapok-cantabile-01/source/proofbook.py"
+      }
+    },
+    {
+      "id": "skirt-track-supporting-foot",
+      "title": "长裙下移步，先分清落地的脚和侧探的脚",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "全身表演",
+        "古装"
+      ],
+      "tags": [
+        "步法",
+        "粤剧",
+        "移步",
+        "交叉步",
+        "裙摆",
+        "脚尖",
+        "提裙",
+        "落脚",
+        "多脚",
+        "重心",
+        "遮挡",
+        "全身镜头"
+      ],
+      "cues": [
+        "裙子下多了一只脚",
+        "裙摆下面脚看不清",
+        "转身脚乱了",
+        "脚步不自然",
+        "走起来像飘",
+        "裙子里面多了一双鞋",
+        "落地时多了脚尖",
+        "交叉步变形"
+      ],
+      "image": "artifacts/runs/kapok-cantabile-01/qa/review-02/toes.jpg",
+      "seen": "初试只定迈步前后的造型，中间两脚并拢时鞋尖在裙边重复。另取一条素材中重心清楚的实帧，放在新试拍的第 15 格。先让观众看见一边脚尖探出，另一边承重，脚下收拢后袖尾仍在动。成片脚部和全身分别核对。",
+      "use": "先给脚下留画幅，保留地面、鞋尖和裙边。截一条窄横带看两脚交错的几格，沿地板纹理追踪哪只鞋在承重。从备选里取一个两鞋和裙边分得清的中间姿势作为条件，再让模型生成整个动作。把身体前倾、头饰和水袖的回落一起放回去看。",
+      "test": "先看反例的第 21 至 23 格，再看新实帧的交叠时刻和高清片段。支撑脚应有落点，另一只脚移过去时不应突然多出鞋尖或从裙内消失后在另一边滑回。最后看起止姿势能否接上递腕。",
+      "limit": "裙摆可以短暂挡住鞋，不能硬把两只脚都画出来。两次生成的种子和引导画面均改变，不能据此认定一个中间条件就能解决所有步法问题。皮影、舞台滑步须按各自风格判断。",
+      "refs": {
+        "初试": "artifacts/runs/kapok-cantabile-01/qa/skirt-feet.jpg",
+        "两端条件": "artifacts/runs/kapok-cantabile-01/source/rig-skirt.json",
+        "中间条件": "artifacts/runs/kapok-cantabile-01/images/toe.png",
+        "本次参数": "artifacts/runs/kapok-cantabile-01/source/rig-curvetoe.json",
+        "完整动作": "artifacts/runs/kapok-cantabile-01/qa/review-02/step.jpg",
+        "试拍脚步": "artifacts/runs/kapok-cantabile-01/qa/curvetoe-toes.jpg"
+      }
+    },
+    {
+      "id": "eyelids-across-cut",
+      "stage": "转场",
+      "title": "两次垂眼挨得太近，给回眸留一拍",
+      "styles": [
+        "角色表演",
+        "戏曲",
+        "古装"
+      ],
+      "tags": [
+        "表情",
+        "眼神",
+        "眨眼",
+        "过度表演",
+        "接片",
+        "花旦",
+        "微表情",
+        "刚体配准",
+        "垂眸"
+      ],
+      "cues": [
+        "两个镜头拼起来连续眨眼",
+        "眼睛接片时跳了一下",
+        "眼神一直闪",
+        "演员动作太俏皮",
+        "表情不够含蓄",
+        "怎么接两次低头",
+        "花旦回眸"
+      ],
+      "image": "artifacts/runs/kapok-cantabile-01/qa/mag-eye-fresh2.jpg",
+      "seen": "两条分别看都自然。展袖后第 903、904 格短暂闭眼，刚睁开，接回原镜又垂眸。左右并排连续看，像是对着白狮连眨。右列让她保持注视，等盘上的纹样出现再低头。",
+      "use": "先定哪一次收眼与剧情动作相合。把接点前后连续排出来，优先试换切点。不想打断衣袖或托花动作时，再从同一次拍摄找一小段头部角度、神情和灯光接近的连续眼神。用两眼外的眉、鼻、发际特征对齐。只允许小幅平移与转动，保留脸形和嘴角。合成时要有表演素材的使用许可。",
+      "test": "对看第 900–910 格，先观察两眼同步、注视目标、眼白和高光，再看袖子和花。新眼部来自原同条第 26–29 格，换在第 902–905 格。仅作局部配准的四帧中位残差均小于 0.42 像素。最终在成片复看头饰、眼皮和水袖能否各自收住。",
+      "limit": "残差只描述可见特征点的对齐，不能衡量神态。灯位改变、头部大角度转动、额饰穿过眼睑或两眼不同步时，换整段表演。剧中有意的连眨要保留。",
+      "refs": {
+        "原接点": "artifacts/runs/kapok-cantabile-01/qa/mag-dip-eye1.jpg",
+        "首试": "artifacts/runs/kapok-cantabile-01/qa/mag-eye-fresh1.jpg",
+        "角度记录": "artifacts/runs/kapok-cantabile-01/qa/mag-eye-fresh2.json",
+        "眼部定位": "artifacts/runs/kapok-cantabile-01/source/afterglance.py",
+        "连续实帧": "artifacts/runs/kapok-cantabile-01/qa/review-02/gaze.jpg",
+        "手眼同看": "artifacts/runs/kapok-cantabile-01/qa/review-02/unfold.jpg"
+      }
+    }
+  ],
+  "movie": "artifacts/delivery/白鹅潭-借一点红-云袖版-45秒-蜂羽映境.mp4",
+  "poster": "artifacts/runs/kapok-cantabile-01/qa/review-02/0708.png",
+  "batch": "20261224-douyin-baietan-01",
+  "sha256": "f7bfdd54f5513e054a16585fa5a249e2c52c77de00331d59efd1ccd86c289936"
+}

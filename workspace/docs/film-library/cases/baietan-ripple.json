@@ -1,0 +1,181 @@
+{
+  "id": "baietan-ripple",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "45 秒 · 还春版",
+  "date": "2026-12-26",
+  "status": "制作复核",
+  "basis": "用户指出第一跃过急、船上两手不清且食指被扇柄隔断，并确认新版只交付带水印和题签的一份。逐帧检查了主片、修正前后实帧、半速序列与旧版音画。尚待用户审片，未作粤剧专业审定。",
+  "movie": "artifacts/delivery/白鹅潭-借一点红-还春版-45秒-蜂羽映境.mp4",
+  "poster": "artifacts/runs/kapok-ripple-01/qa/review-02/0139.png",
+  "intro": "绣鱼在扇边探了探，抬头游进绣浪。花旦在江上翻腕，右手仍执扇。白狮送回的木棉落进瓷盘，花旁题了「借一点红，还一城春」。",
+  "refs": {
+    "本机看片": "artifacts/runs/kapok-ripple-01/qa/看片.html",
+    "制作复核": "docs/qa-还春版.md",
+    "参数和来源": "artifacts/runs/kapok-ripple-01/output/master-02/sources.json",
+    "修正记录": "artifacts/runs/kapok-ripple-01/qa/repair_decisions.jsonl",
+    "逐镜复核": "artifacts/runs/kapok-ripple-01/qa/复核意见-02.json"
+  },
+  "uses": {
+    "party-grip-axis": {
+      "outcome": "调整",
+      "note": "从 Test 的握瓶案例转到戏曲团扇。先量右腕、露出的柄段与扇心，手和握住的一段木柄一起转，向扇圈延伸的部分按同轴接到柄扣。食指盖在柄前。",
+      "proof": "artifacts/runs/kapok-ripple-01/qa/review-02/grip.jpg"
+    },
+    "party-sleeve-hold": {
+      "outcome": "调整",
+      "note": "同一时刻的水袖、江面和手分别恢复。按纱边走向从内侧取色，先消掉第 301 帧的旧指尖暗点，再合回握柄。",
+      "proof": "artifacts/runs/kapok-ripple-01/tests/joint-04.jpg"
+    },
+    "repair-range": {
+      "outcome": "调整",
+      "note": "从分镜起点往前退到主体完全被挡住。船景从第 258 帧起，但握扇的手在第 257 帧已经露出。重做这一帧，同时保留同一编码组中第 255、256 帧的原画。",
+      "proof": "artifacts/runs/kapok-ripple-01/qa/review-02/pickup.jpg"
+    },
+    "fish-leaves-the-stitches": {
+      "outcome": "调整",
+      "note": "头部慢下来后，底绣上残留的眼睛变得显眼。沿着鱼身撤去前段底绣，只在后段留浅光。",
+      "proof": "artifacts/runs/kapok-ripple-01/tests/trail.jpg"
+    },
+    "track-eye-before-compositing": {
+      "outcome": "调整",
+      "note": "沿用鱼眼投影点，先记录扇面特写的原时间，再把鱼身、阴影、鳍和瞳仁一起换到新时间。用相邻位置核对起拍的变化。",
+      "proof": "artifacts/runs/kapok-ripple-01/qa/fish-02.json"
+    },
+    "follow-the-grip-through-the-cut": {
+      "outcome": "沿用",
+      "note": "反打前从背面看见右手在画面右侧握扇，反打后落在左侧。用整体腕向和扇柄尾扣确认仍是人物的右手。",
+      "proof": "artifacts/runs/kapok-ripple-01/qa/review-02/joins.jpg"
+    },
+    "score-lock": {
+      "outcome": "沿用",
+      "note": "运动减速的时长从同一镜内找回。主片 45 秒，原器乐 2,111 个 AAC 包和解码 PCM 均未变。",
+      "proof": "artifacts/runs/kapok-ripple-01/qa/examination-02.json"
+    },
+    "same-frame-review": {
+      "outcome": "沿用",
+      "note": "两版保持同一帧率、同一起点。对照手部同时截取同一曝光时刻，局部裁切随原腕和扇心走。看片页在主片上按原速、半速或单帧查看。",
+      "proof": "artifacts/runs/kapok-ripple-01/qa/看片.html"
+    }
+  },
+  "cards": [
+    {
+      "id": "ease-at-the-rim",
+      "title": "让绣鱼在扇边探一探，再把时间还给摆尾",
+      "stage": "动作",
+      "styles": [
+        "刺绣",
+        "微距",
+        "文化短片"
+      ],
+      "tags": [
+        "绣鱼",
+        "鱼跃",
+        "出扇",
+        "减速",
+        "节奏",
+        "重影"
+      ],
+      "cues": [
+        "鱼跃太快",
+        "跃出扇面",
+        "出扇",
+        "试探扇沿",
+        "突然跃起",
+        "绣鱼探头",
+        "鱼跃减速"
+      ],
+      "image": "artifacts/runs/kapok-ripple-01/qa/review-02/0139.png",
+      "seen": "第 120 至 148 帧，鱼眼在画面里的相邻帧位移峰值由 42.01 降到 26.41 像素。到达原第 128 帧姿态用时约 0.68 秒，原先约 0.33 秒。第 199 帧回到原动作。",
+      "use": "先标出鼻尖出圈和尾鳍交给水纹的两刻。把眼神、须、头、尾分开起动，让鱼在圈边有一次很短的试探。只拉长第一段，在后段摆尾时逐步追回时间。一起重算阴影、鳞片、目光和摄影机。",
+      "test": "同一帧号比较鱼头越圈的距离。查出圈前后有没有剩下第二只眼睛，再看追上原动作那几帧有没有突跳。",
+      "limit": "投影位移含镜头推进。0.68 秒只描述本次特写，换景别后重新测量。单独减慢合成完的画面也会拖慢演员。",
+      "refs": {
+        "同帧对照": "artifacts/runs/kapok-ripple-01/qa/review-02/carp.jpg",
+        "底绣试验": "artifacts/runs/kapok-ripple-01/tests/trail.jpg",
+        "运动测量": "artifacts/runs/kapok-ripple-01/qa/examination-02.json",
+        "动作时钟": "artifacts/runs/kapok-ripple-01/source/departure.py",
+        "绣底": "artifacts/runs/kapok-ripple-01/source/departure02.py"
+      }
+    },
+    {
+      "id": "match-grip-pressure",
+      "title": "执扇时四指松开，怎样保留握力变化",
+      "stage": "动作",
+      "styles": [
+        "戏曲",
+        "人物表演",
+        "局部修复"
+      ],
+      "tags": [
+        "握扇",
+        "手指",
+        "扇柄",
+        "食指",
+        "松手",
+        "握力",
+        "手部修复"
+      ],
+      "cues": [
+        "松开扇柄",
+        "执扇",
+        "松手",
+        "握力",
+        "手指脱离",
+        "食指被扇柄",
+        "扇柄穿指"
+      ],
+      "image": "artifacts/runs/kapok-ripple-01/qa/review-02/0290.png",
+      "seen": "89 帧右手动作的中段四指张得过开，食指还进入了测量柄宽的范围。若全段直接用，木柄的测量宽度从约 31 增到 56 个素材像素。",
+      "use": "先用实际转动的扇心和腕位定好大动作，再挑小动作。找前后两次握力相近、指节轮廓相贴的时刻，在同一腕位对照。只接两段握得住的手势，保持原来的扇面运动。持续用能看见、无遮挡的杆段核对方向。",
+      "test": "用同一握点排两段近似姿态，观察食指、小指、柄扣。检查交接前后数帧是否手指突然变长、柄变粗或短暂脱手。连同前景纱和原握点背后的水面一起看。",
+      "limit": "这次取源帧 0–11 与 67–88，接缝约 6 帧。靠握姿接近才成立。姿态或受力方向明显不同时应另拍，不能用叠化掩盖双手影。",
+      "refs": {
+        "弃用的松手动作": "artifacts/runs/kapok-ripple-01/tests/shaft-01.jpg",
+        "同位选姿": "artifacts/runs/kapok-ripple-01/tests/hold-match.jpg",
+        "成片对照": "artifacts/runs/kapok-ripple-01/qa/review-02/grip.jpg",
+        "两手连续变化": "artifacts/runs/kapok-ripple-01/qa/review-02/hands-and-wrists.jpg",
+        "实际时间映射": "artifacts/runs/kapok-ripple-01/source/hands.py"
+      }
+    },
+    {
+      "id": "porcelain-closing-line",
+      "title": "让片尾题字跟着瓷面的留白走",
+      "stage": "造型",
+      "styles": [
+        "文化短片",
+        "非遗",
+        "片尾设计"
+      ],
+      "tags": [
+        "题签",
+        "片尾",
+        "落款",
+        "瓷面",
+        "留白",
+        "题字",
+        "木棉"
+      ],
+      "cues": [
+        "瓷上落款",
+        "瓷面题字",
+        "片尾题字",
+        "盘面留白",
+        "片尾落款",
+        "木棉入瓷"
+      ],
+      "image": "artifacts/runs/kapok-ripple-01/qa/review-02/1079.png",
+      "seen": "花和影子还在落下，青鸟、釉纹随镜头轻微移动。最终借字先出，还字随后，印章最后出现。两行完整题字留了 45 帧。",
+      "use": "选花落定的一帧排版，避开鸟喙、花瓣和枝条。沿静止的釉纹向前配准，排除移动的花和阴影。把两行字与印章一起投回盘面，留少许釉面亮度在笔画里。品牌角标另按画面坐标叠。",
+      "test": "从字刚可见到片尾逐帧看字和鸟喙间距。缩到手机宽度，检查两行是否能读完、印章是否误成标点。",
+      "limit": "本次盘面接近平视且曲率变化小，适合局部平移和缩放。器物明显翻转或起伏时要重测透视与遮挡。",
+      "refs": {
+        "落款过程": "artifacts/runs/kapok-ripple-01/qa/review-02/bloom.jpg",
+        "试排": "artifacts/runs/kapok-ripple-01/tests/coda-choices.jpg",
+        "跟踪记录": "artifacts/runs/kapok-ripple-01/qa/coda-tracking.json",
+        "题字合成": "artifacts/runs/kapok-ripple-01/source/closing.py"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "sha256": "c7d4b8331504e5ef0eef62c7467094a70484d0fc0fb1c1f61006c72f4821b83f"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "baietan-local-markers",
+  "title": "白鹅潭 · 借一点红",
+  "edition": "给文化元素上题签",
+  "status": "制作复核",
+  "basis": "2026 年 12 月 24 日，第一镜有字及无字试片共用一版动作，逐帧对比 78 帧。七处排版为试剪选帧，未代替高清成片检查。",
+  "sample": "artifacts/runs/kapok-01/tests/marks-visible-01.mp4",
+  "poster": "artifacts/runs/kapok-01/tests/七处题签-01.jpg",
+  "intro": "观众看得见扇子接花。需要告诉他们的是花名、地方和技艺的来历。",
+  "refs": {
+    "七处试排": "artifacts/runs/kapok-01/tests/七处题签-01.jpg",
+    "横排尝试": "artifacts/runs/kapok-01/tests/type-play02.jpg",
+    "按明暗调整": "artifacts/runs/kapok-01/tests/type-side03.jpg",
+    "题签首镜": "artifacts/runs/kapok-01/tests/marks-visible-01.mp4",
+    "无字首镜": "artifacts/runs/kapok-01/tests/marks-clean-01.mp4",
+    "实帧与音轨对比": "artifacts/runs/kapok-01/qa/first-inscription-01.json",
+    "离线切换": "artifacts/runs/kapok-01/tests/switch-view.jpg",
+    "入场退场对照": "artifacts/runs/kapok-01/tests/ink-fade-smoke.png"
+  },
+  "uses": {
+    "two-prints": {
+      "outcome": "调整",
+      "note": "把角标的双版本输出方法挪到题签。保留同一版动作与声音，按镜头选留白，换版后保留同一帧。",
+      "proof": "artifacts/runs/kapok-01/qa/first-inscription-01.json"
+    }
+  },
+  "cards": [
+    {
+      "id": "craft-label",
+      "title": "给文化物件标名称和身份，留出动作",
+      "stage": "交付",
+      "styles": [
+        "民俗短片",
+        "国风叙事",
+        "博物馆"
+      ],
+      "tags": [
+        "字幕",
+        "题签",
+        "非遗",
+        "标识",
+        "地名",
+        "技艺",
+        "文化",
+        "名录",
+        "无字版"
+      ],
+      "media": [
+        "live",
+        "vista"
+      ],
+      "cues": [
+        "带文字标识",
+        "这是什么非遗",
+        "看不懂",
+        "是什么地方",
+        "不需要动作解说",
+        "做一个无字版"
+      ],
+      "image": "artifacts/runs/kapok-01/tests/七处题签-01.jpg",
+      "seen": "在花瓷和绣面上，金字周围的厚重黑色暗影像一块污迹。改为一小片米色纸笺，深色名称，朱色小字。到了江面，用暗部放字，金线与一点朱红保留。",
+      "use": "从地方文化部门和项目名录核对名称与层级。大字写名称，小字写身份。片中第一次看得清楚时再标一次。文字出入要避开认脸、眼神、手部和快动作。后期按剪辑帧号加字，保留无字版。",
+      "test": "先缩成手机观看大小，连看题签出现前、完全显现和退出后的画面，再用原尺寸检查笔画。两版同帧来回看，确认文字层以外无画面错位，音轨相同。",
+      "limit": "名录指技艺或项目。艺术化的物件不能当作传承人的作品。民俗、景点和市花分别按各自身份标明。片头 6 格淡入、6 格淡出只是这一次的选择。",
+      "refs": {
+        "七处试排": "artifacts/runs/kapok-01/tests/七处题签-01.jpg",
+        "横排尝试": "artifacts/runs/kapok-01/tests/type-play02.jpg",
+        "按明暗调整": "artifacts/runs/kapok-01/tests/type-side03.jpg",
+        "题签首镜": "artifacts/runs/kapok-01/tests/marks-visible-01.mp4",
+        "无字首镜": "artifacts/runs/kapok-01/tests/marks-clean-01.mp4",
+        "实帧与音轨对比": "artifacts/runs/kapok-01/qa/first-inscription-01.json",
+        "离线切换": "artifacts/runs/kapok-01/tests/switch-view.jpg",
+        "入场退场对照": "artifacts/runs/kapok-01/tests/ink-fade-smoke.png"
+      }
+    }
+  ],
+  "batch": "20261224-douyin-baietan-01",
+  "date": "2026-12-24",
+  "sha256": "8aa9a34250b357c7d461c98b6cccfa8d3adbf48690d6f768e012a51adfdd0540"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "science-looks-02",
+  "title": "同一位青禾，五种主题造型",
+  "edition": "人物封面二版与第二批科普",
+  "date": "2026-12-27",
+  "status": "制作复核",
+  "movie": "artifacts/delivery/青禾电台-第二批热点科普-新造型/01-草莓有几个果实/青禾电台-01-草莓有几个果实.mp4",
+  "basis": "按用户对耳机与同质造型的反馈重做五张图。片内动作、旁白和时轴保留。比较五张原图、三种排版、横竖上传框和后台回读，尚无公开流量结果。",
+  "intro": "为什么换了五个背景，人物还像同一张贴纸？用每一集真正会发生的动作决定发型、服装和视线。",
+  "refs": {
+    "原版耳机": "artifacts/runs/studio-01/qa/posters2-3x4.jpg",
+    "新人物": "artifacts/runs/studio-01/qa/posters4-3x4.jpg",
+    "五条入口与结尾": "artifacts/delivery/青禾电台-第二批热点科普-新造型/开场与结尾对照.jpg",
+    "项目复核": "docs/creative.md",
+    "逐片检索": "docs/发布核验.md"
+  },
+  "cards": [
+    {
+      "id": "qh-cover-role",
+      "title": "先写青禾在做什么，再给每条封面换造型",
+      "stage": "造型",
+      "styles": [
+        "虚拟主播",
+        "科普短视频"
+      ],
+      "tags": [
+        "青禾",
+        "主播封面",
+        "耳机",
+        "人物一致性",
+        "独立封面",
+        "横竖裁幅"
+      ],
+      "image": "artifacts/runs/studio-01/qa/posters4-3x4.jpg",
+      "seen": "初版五张图都继承了参考照的头戴耳机，城市、冰湖和球台没有改变人物状态。第一版无耳机的火箭又与右上标挤在一起。",
+      "use": "参考只锁定面部，先写动词。温室里举放大镜，观测台上仰看，台前挥拍，隔玻璃看鱼，跑步时看表。每条单配发型和服装。排版前检查耳后发丝，再把新五张与旧五张并排看。火箭的横竖裁幅分别下移画面，右标与轨迹分开。",
+      "test": "新一期先做无字小图。遮住题字能否区分任务和场景？缩小后看配饰是否又复制、手势是否服务问题、双标有没有压题材物。拿前五张一起横排，检查叠穿和姿态。",
+      "limit": "只对本账号沿用青禾的脸和无耳机约定。封面上的新装不要求回改正片。外部人物、品牌及其使用权限另核对。可辨认和保留题意不等于点击率提高。",
+      "refs": {
+        "人物提示": "docs/cover-prompts-v2.json",
+        "前一稿": "artifacts/runs/studio-01/qa/posters2-3x4.jpg",
+        "第一次排版": "artifacts/runs/studio-01/qa/posters3-4x3.jpg",
+        "修正后": "artifacts/runs/studio-01/qa/posters4-4x3.jpg",
+        "平台预览": "artifacts/runs/studio-01/qa/douyin/2-wide.jpeg",
+        "布局程序": "artifacts/runs/studio-01/source/jackets_v3.py"
+      }
+    }
+  ],
+  "uses": {
+    "qh-presenter-pose": {
+      "outcome": "调整",
+      "note": "从演播室坐姿改为五个题材动作，核对面部、手指与道具的关系。",
+      "proof": "artifacts/runs/studio-01/qa/posters4-3x4.jpg"
+    },
+    "start-question-with-motion": {
+      "outcome": "沿用",
+      "note": "首句和第一屏在说同一件事，开头直接动作。",
+      "proof": "artifacts/delivery/青禾电台-第二批热点科普-新造型/开场与结尾对照.jpg"
+    },
+    "preserve-original-hook": {
+      "outcome": "沿用",
+      "note": "保住先猜再揭开的瞬间，补足因果。",
+      "proof": "docs/scripts/01.md"
+    },
+    "answer-through-last-frame": {
+      "outcome": "沿用",
+      "note": "留住落台与越界的对照，结尾回应题目。",
+      "proof": "artifacts/runs/studio-01/qa/verified/end-3.jpg"
+    },
+    "replay-selected-voice": {
+      "outcome": "沿用",
+      "note": "青禾 A 读完整段，轨道段换成地心清楚的 2d。",
+      "proof": "artifacts/runs/studio-01/work/live/timeline2.json"
+    },
+    "bed-minus-narration": {
+      "outcome": "沿用",
+      "note": "按器乐分轨和实录气口单配电平。",
+      "proof": "artifacts/runs/studio-01/work/audio2/1/report.json"
+    },
+    "dual-logo-visual-weight": {
+      "outcome": "调整",
+      "note": "分别检查平台横竖裁幅，给火箭轨迹让出位置。",
+      "proof": "artifacts/runs/studio-01/qa/posters4-4x3.jpg"
+    },
+    "per-episode-release": {
+      "outcome": "沿用",
+      "note": "每条归档 MP4、三张独立封面、SRT 和逐条文案。",
+      "proof": "docs/posts.json"
+    },
+    "douyin-hotspot-match": {
+      "outcome": "沿用",
+      "note": "原理词之外核对冬捕和开跑场景，逐词比较在看。",
+      "proof": "docs/发布核验.md"
+    },
+    "qh-public-proof": {
+      "outcome": "沿用",
+      "note": "在原条目核对排期，每条只提交一次。",
+      "proof": "docs/发布核验.md"
+    },
+    "presenter-question-reveal": {
+      "outcome": "调整",
+      "note": "首句由青禾发问，首屏保留问题的对象及动作。人物在独立封面出现，片中用辨识清晰的演示来回答。",
+      "proof": "docs/scripts/04.md"
+    }
+  },
+  "batch": "20261227-douyin-science-02",
+  "sha256": "fc5362b5976945b80fd93159ae851073e61851b566e9ef96c3f119f93c784730",
+  "poster": "artifacts/runs/studio-01/qa/posters4-3x4.jpg"
+}

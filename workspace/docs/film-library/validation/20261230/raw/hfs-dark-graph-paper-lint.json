@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "errorCount": 0,
+  "warningCount": 0,
+  "infoCount": 1,
+  "findings": [],
+  "filesScanned": 1,
+  "unmountedCompositions": [],
+  "_meta": {
+    "version": "0.10.79",
+    "updateAvailable": false
+  }
+}

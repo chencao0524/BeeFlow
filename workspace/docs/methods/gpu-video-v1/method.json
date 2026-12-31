@@ -1,0 +1,20 @@
+{
+  "schema": "beeflow.method.v1",
+  "method_id": "gpu-video-v1",
+  "version": "1.0.0",
+  "status": "ready",
+  "title": "可切换供应商的 GPU 视频生成",
+  "scope": "本地 GPU 模型或云端视频 API 生成生图、生视频和 A2V 片段",
+  "when_to_use": ["镜头需要模型推理生成", "本地模型或云端 API 可替换"],
+  "when_not_to_use": ["纯剪辑、字幕、转场和文件整理", "CPU 能稳定完成且没有模型推理的镜头"],
+  "inputs": ["prompt", "first_frame", "last_frame_optional", "motion_optional", "audio_optional", "params"],
+  "outputs": ["video_or_image", "job_receipt", "provider_and_model_receipt", "sha256"],
+  "workflow": "production.md",
+  "hard_gates": "qa.md",
+  "agent_responsibilities": ["选择镜头是否需要生成", "确定创意、动作和视觉要求", "判断本地或云端路线"],
+  "beeflow_responsibilities": ["生成标准 job", "校验输入哈希和输出", "管理重试和时间线", "保存证据"],
+  "worker_responsibilities": ["执行模型推理", "返回设备、模型、版本和失败原因", "不改写脚本和分镜"],
+  "cpu_responsibilities": ["素材整理", "裁切与叠加", "FFmpeg 合成", "ffprobe 和逐帧检查"],
+  "known_failures": ["worker 不应把模型权重复制进 BeeFlow", "GPU 输出不等于成片合格", "没有 audio 输入不能宣称口型同步"],
+  "examples": ["../../../../batches/20261230-multi-lecture-02/docs/pm-course/旧版与当前路线差异.md", "../../视频生产架构.md"]
+}

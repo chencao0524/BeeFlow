@@ -1,0 +1,72 @@
+{
+  "id": "felt-dumpling",
+  "title": "一盘饺子，妈妈怎么偏挑最歪的那个？",
+  "edition": "定格短片 · 家庭故事",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "basis": "两版抓取试拍、成片 796 帧、43 个复核画面和整轨试听。",
+  "poster": "artifacts/delivery/03-lemo-animi/01-妈妈的饺子/封面-9x16.jpg",
+  "intro": "一只夹歪的饺子能认出包它的人。母女和饺子的耳朵，成了镜头间的线索。",
+  "refs": {
+    "交付复核": "artifacts/delivery/03-lemo-animi/01-妈妈的饺子/制片复核.md",
+    "成片解码": "artifacts/runs/motion-03/qa/qc01/1-result.json",
+    "制作复盘": "docs/film/lemo/production-log.md",
+    "工具": "artifacts/runs/motion-03/reference/lemo-animi/SKILL.md"
+  },
+  "library_ids": [
+    "voice-qinghe-a",
+    "lemo-felt-clay"
+  ],
+  "cards": [
+    {
+      "id": "grasp-one-piece",
+      "title": "手和饺子一起换姿势，别让它自己飞起来",
+      "stage": "动作",
+      "styles": [
+        "定格动画",
+        "羊毛毡"
+      ],
+      "tags": [
+        "道具",
+        "抓取",
+        "接触",
+        "动物"
+      ],
+      "seen": "第一次捏起时物体和手各走各的。换成两只爪子同框的四个近景，画面能看见夹住、离盘和举起。",
+      "use": "物体和手接触后作为一个动作单元。手型、物体与盘沿在同一组姿态里变化，下一镜在手臂收回时切到表情。",
+      "test": "逐帧看捏住前、离盘后和抱到身边的形状与位置。重放时要能分清谁拿走了什么。",
+      "limit": "形状相近的小物要给造型差异一个近景。这两片限非商业试验。",
+      "image": "artifacts/runs/motion-03/qa/qc01/1-board-0.jpg",
+      "refs": {
+        "初版": "artifacts/runs/motion-03/qa/board-02-1.jpg",
+        "动作修正": "artifacts/runs/motion-03/qa/board-03-1.jpg"
+      }
+    },
+    {
+      "id": "felt-eared-reveal",
+      "title": "让相似的两只耳朵分别出现，再在末镜合起来",
+      "stage": "叙事",
+      "styles": [
+        "家庭故事",
+        "定格动画"
+      ],
+      "tags": [
+        "首帧",
+        "反差",
+        "物件",
+        "收尾"
+      ],
+      "seen": "开场只问为什么偏选最歪的。童年里见到女儿弯耳，最后妈妈把饺子的同一只耳朵折弯。",
+      "use": "第一遍只留视觉线索，让观众自己联想。中段让角色误以为都做漂亮就好，最后一次动作把前因接回来。",
+      "test": "遮住字幕复核最后一镜能否同时看清两种相似的轮廓，听配音复查结尾留白。",
+      "limit": "只适用于能由形状、声音或动作认出的特征，单靠末句解释无法验证。",
+      "image": "artifacts/runs/motion-03/qa/qc01/1-board-2.jpg",
+      "refs": {
+        "制片复核": "artifacts/delivery/03-lemo-animi/01-妈妈的饺子/制片复核.md"
+      }
+    }
+  ],
+  "movie": "artifacts/delivery/03-lemo-animi/01-妈妈的饺子/妈妈的饺子.mp4",
+  "batch": "20261228-douyin-craft-01",
+  "sha256": "2fba2329f24aa15b786db224553c1f0bf0b9863d8a9c2bc3807eca61fb5961d6"
+}

@@ -1,0 +1,165 @@
+{
+  "id": "shanhe-06",
+  "title": "共织山河",
+  "edition": "第六剪 · 锦缎成桥",
+  "status": "制作复核",
+  "basis": "第六剪的两份成片已在本机回读。2026 年 12 月 24 日用户确认将本轮经验存档，转入新题材。制作验证限于本片，未发布。",
+  "movie": "artifacts/delivery/共织山河-第六剪-锦缎成桥-无水印-45秒.mp4",
+  "poster": "artifacts/runs/river-film-06/qa/落拱.png",
+  "intro": "长城上的花缎从小蟹螯间再一次展开。缎身弯成一座木拱，织边向两岸铺成栏杆，桥顶的金光落到挑担人肩头。",
+  "refs": {
+    "切换版本": "artifacts/runs/river-film-06/qa/看搭桥.html",
+    "半速看新旧": "artifacts/runs/river-film-06/qa/搭桥对比-左旧右新-半速.mp4",
+    "蜂羽映境版": "artifacts/delivery/共织山河-第六剪-锦缎成桥-蜂羽映境水印-45秒.mp4",
+    "拍摄与质检": "artifacts/runs/river-film-06/README.md",
+    "分镜": "docs/scripts/共织山河-第六剪.md"
+  },
+  "uses": {
+    "bridge-before-step": {
+      "outcome": "调整",
+      "note": "先落近侧桥脚，绸面铺过桥洞后再接住对岸，桥顶最后一缕金光由挑担人接走。桥、担、脚按先后出现。",
+      "proof": "artifacts/runs/river-film-06/qa/锦缎成桥.png"
+    },
+    "line-source": {
+      "outcome": "调整",
+      "note": "线换成一匹宽绸。根部收在钳口，近侧桥脚承重再松开，随后让绸尾收回桥脚。",
+      "proof": "artifacts/runs/river-film-06/qa/合钳与松钳.png"
+    },
+    "silk-glint": {
+      "outcome": "沿用",
+      "note": "宝相花沿绸面弧长排布。迎光的金背只露一瞬，让花纹保持在正面。",
+      "proof": "artifacts/runs/river-film-06/qa/舒卷.png"
+    },
+    "embroidered-landscape": {
+      "outcome": "调整",
+      "note": "从平绣移到弯曲织物，按经纬安排高光。花纹宽度跟随桥拱，避免靠岸一端被扯开。",
+      "proof": "artifacts/runs/river-film-06/qa/落拱.png"
+    },
+    "repair-range": {
+      "outcome": "沿用",
+      "note": "对照同采样旧版，只替换差异像素，355–388 帧以外保留 1046 帧。复查 26 秒握线与两版交付文件。",
+      "proof": "artifacts/runs/river-film-06/qa/local-delivery.json"
+    },
+    "two-prints": {
+      "outcome": "沿用",
+      "note": "两版从同一份无损原画生成，原器乐直接复制。角标覆盖 1080 帧，编前角标区域外零变化。",
+      "proof": "artifacts/runs/river-film-06/qa/握线双版.png"
+    },
+    "bilingual-alignment": {
+      "outcome": "沿用",
+      "note": "沿用第五剪中英文对齐参数、大小与明暗切换逻辑，在新桥的浅纸背景复核。",
+      "proof": "artifacts/runs/river-film-06/qa/带标拱桥.png"
+    }
+  },
+  "cards": [
+    {
+      "id": "brocade-to-architecture",
+      "title": "让锦缎弯成桥，金边织出栏杆",
+      "stage": "动作",
+      "styles": [
+        "刺绣",
+        "水墨",
+        "国风叙事"
+      ],
+      "tags": [
+        "绸缎",
+        "绸带",
+        "织物",
+        "锦缎",
+        "丝绸",
+        "丝带",
+        "锦带",
+        "花缎",
+        "桥",
+        "拱桥",
+        "桥拱",
+        "化桥",
+        "变桥",
+        "建筑",
+        "长城",
+        "宝相花",
+        "蜿蜒",
+        "翻面",
+        "伸展",
+        "花纹变形",
+        "织边",
+        "受力",
+        "绣缎",
+        "转场",
+        "跨材质"
+      ],
+      "cues": [
+        "绸缎",
+        "锦缎",
+        "绣缎",
+        "缎面",
+        "桥拱",
+        "金边织",
+        "花缎",
+        "虹桥",
+        "绸带化桥"
+      ],
+      "image": "artifacts/runs/river-film-06/qa/锦缎成桥.png",
+      "seen": "最初把整匹布摊到两岸，花纹在桥脚拉成三角。改成只让绸面贴住拱肋，同一朵花能从空中翻到桥身，近端化成木梁时，远端仍在飘动。",
+      "use": "先找与缎身等宽的承重轮廓。沿真实弧长排花，把近端、拱顶、远端依次固定，织边分出去接更宽的结构。让手或螯在第一个支点接稳后松开。",
+      "test": "并排查看出手、翻面、松开、远端着水、第一步落脚。每次只追同一朵花，看翻面前后花径是否突变，侧面有没有折成断点，金边是否贴着栏杆。用正常速度复查接力是否读得清。",
+      "limit": "适合有连续受力轮廓的桥、路或屋脊。多叉或大幅扇开的结构应单独分配支点、织物与落定顺序。移动镜头还需要按景深重做遮挡和反射。",
+      "refs": {
+        "旧版与新版": "artifacts/runs/river-film-06/qa/左旧右新.png",
+        "钳口接触": "artifacts/runs/river-film-06/qa/合钳与松钳.png",
+        "桥脚着水": "artifacts/runs/river-film-06/tests/wind-g/touch.png",
+        "拉伸失败": "artifacts/runs/river-film-06/tests/wind-a/sheet.png",
+        "翻面变窄": "artifacts/runs/river-film-06/tests/wind-e/curl.png",
+        "七轮试拍": "artifacts/runs/river-film-06/tests/手法记录.md",
+        "织面与落拱程序": "artifacts/runs/river-film-06/source/brocade.hpp",
+        "正片参数": "artifacts/runs/river-film-06/plates/silk-r1/config.json",
+        "成片复查": "artifacts/runs/river-film-06/qa/local-delivery.json"
+      }
+    },
+    {
+      "id": "same-frame-review",
+      "title": "切换新旧版本时留在同一帧",
+      "stage": "交付",
+      "styles": [
+        "版本对照"
+      ],
+      "tags": [
+        "同帧",
+        "同帧对照",
+        "改版",
+        "对比",
+        "对照",
+        "同步",
+        "半速",
+        "审片",
+        "停帧",
+        "逐帧",
+        "错位",
+        "关键动作"
+      ],
+      "cues": [
+        "同帧对比",
+        "逐帧对照",
+        "同帧对照",
+        "新旧版本",
+        "半速对照"
+      ],
+      "image": "artifacts/runs/river-film-06/qa/左旧右新.png",
+      "seen": "看片页在成片第 371 帧切换前版、无标、带标和对照，均能回到缎头落拱的时刻。原速 168 帧、半速左右各 96 帧，都与目标帧比前后相邻帧更接近。",
+      "use": "用成片帧号保存停帧位置。换版时先减去该段在原片里的起始帧，再除以该段帧率定位。另保留一条带前后场景的原速预览，判断动作在正常速度下是否清楚。",
+      "test": "从交付文件重新解码。左右两侧分别与各自来源的目标帧、前一帧和后一帧比较，排查错帧。再用前后单帧按钮核对握住、松开、接稳的顺序。",
+      "limit": "只按时间换算的前提是两版共用时间线。重剪或变速先对齐动作标记。静帧与循环可能同分，要用时间戳或可见动作核实。画质与表演仍看原片。",
+      "refs": {
+        "切换版本": "artifacts/runs/river-film-06/qa/看搭桥.html",
+        "原速七秒": "artifacts/runs/river-film-06/qa/长城到锦桥-7秒.mp4",
+        "半速两版": "artifacts/runs/river-film-06/qa/搭桥对比-左旧右新-半速.mp4",
+        "时间换算和导出": "artifacts/runs/river-film-06/source/proof.py",
+        "对照程序": "artifacts/runs/river-film-06/source/check_previews.py",
+        "同步实测": "artifacts/runs/river-film-06/qa/preview-check.json"
+      }
+    }
+  ],
+  "batch": "20261222-douyin-crab-01",
+  "date": "2026-12-24",
+  "sha256": "327e198383547d1207e8dceb1974c98678d5be89207d99c3cfd108c2a9bf2736"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "court-one-more",
+  "title": "篮球赛，明明多进了一个球，怎么还输了？",
+  "edition": "Remotion 4.0.552 · 青禾 A",
+  "date": "2026-12-28",
+  "status": "制作复核",
+  "basis": "本机 Player 逐帧输出 1120 帧，24 fps。预检、完整解码、声音和转折帧复核。",
+  "poster": "artifacts/delivery/02-Remotion/01-多进一球还输了/封面-9x16.jpg",
+  "intro": "先看命中数，再补三分线，最后逐个去掉蓝队命中。篮球相加的结果经过领先、持平、反超。",
+  "refs": {
+    "交付复核": "artifacts/delivery/02-Remotion/01-多进一球还输了/制片复核.md",
+    "成片解码": "artifacts/runs/motion-02/qa/qc01/1-result.json",
+    "前五秒": "docs/film/remotion/pilot.json",
+    "技术复盘": "docs/film/remotion/制作复盘.md"
+  },
+  "library_ids": [
+    "local-remotion-player",
+    "voice-qinghe-a"
+  ],
+  "cards": [
+    {
+      "id": "court-position-before-score",
+      "title": "同一组点先猜赢家，再让三分线解释原因",
+      "stage": "叙事",
+      "styles": [
+        "运动图解",
+        "动态计分"
+      ],
+      "tags": [
+        "篮球",
+        "三分线",
+        "对照",
+        "结局",
+        "选队"
+      ],
+      "seen": "单看命中数会先想到六个获胜。三分线出现时，观众可以自己推出两种分数。用一次改球先演平局，再改一次才反超。",
+      "use": "先给一样的十次机会，暂不显示分数。交代每个点的分值。每次改动只动一枚点，标记和比分共用一份命中数。",
+      "test": "查 773 帧是否 12 平，913 帧是否 12 比 9。另看弧线外的蓝点与边线有没有挤在一起。",
+      "limit": "用于简化的计分示例，不推导三分策略的实际胜率，也不代表某一场比赛统计。",
+      "image": "artifacts/runs/motion-02/qa/qc01/1-board-2.jpg",
+      "refs": {
+        "球场代码": "artifacts/runs/motion-02/source/court.ts"
+      }
+    },
+    {
+      "id": "player-await-actual-frame",
+      "title": "等待播放器真正画完这一帧再送编码器",
+      "stage": "交付",
+      "styles": [
+        "逐帧动画"
+      ],
+      "tags": [
+        "Remotion",
+        "WebCodecs",
+        "导出",
+        "时间戳",
+        "浏览器"
+      ],
+      "seen": "仅改变播放器时间不能确认组件已绘制。原始 H.264 也没有可靠的容器时间。第一次尝试强改标记时 FFmpeg 拒绝写入。",
+      "use": "在组件 useLayoutEffect 完成绘制后标记帧号，按帧等待。核对每个输出时间戳及顺序，封装明确采用输入帧率。",
+      "test": "核验已绘制和解码总数、展示顺序、音轨偏差。实际对 1120 帧全数检查。",
+      "limit": "仅针对该本机播放器与写入器。多层 DOM、异步字体、外部视频和其他编码格式都要另外测试。",
+      "image": "artifacts/runs/motion-02/qa/qc01/1-board-0.jpg",
+      "refs": {
+        "渲染入口": "artifacts/runs/motion-02/source/play.tsx",
+        "封装": "artifacts/runs/motion-02/source/mux.py",
+        "顺序": "artifacts/runs/motion-02/output/final01/1-report.json"
+      }
+    }
+  ],
+  "movie": "artifacts/delivery/02-Remotion/01-多进一球还输了/多进一球还输了.mp4",
+  "batch": "20261228-douyin-craft-01",
+  "sha256": "22fa2d64d4be73a0fa02b975200d53e47f1c284404eeacbf6038ed8ab0736a43"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "qinghe-douyin-hotspots-01",
+  "title": "青禾电台 · 关联热点实测",
+  "edition": "九条作品 · 已发布和定时作品分别检查",
+  "date": "2026-12-27",
+  "status": "制作复核",
+  "basis": "网页版核对五条已发布、四条定时作品。原地铁作品仅补填一次，关联词与原排期均已回读，不能证明热点已生效或获得流量。",
+  "intro": "检索线路名和沿线地名，找到用大类词搜不到的通勤实探。仅在内容相符的候选中比较热度。",
+  "sample": "artifacts/runs/douyin-hotspots-01/qa/fields-3-options.jpeg",
+  "poster": "artifacts/runs/douyin-hotspots-01/qa/fields-3-options.jpeg",
+  "refs": {
+    "现场记录": "artifacts/runs/douyin-hotspots-01/README.md",
+    "检索词与显示热度": "artifacts/runs/douyin-hotspots-01/qa/results.json",
+    "日历的编辑入口": "artifacts/runs/douyin-hotspots-01/qa/fields-1.jpeg",
+    "原作品排期": "artifacts/runs/douyin-hotspots-01/qa/3-schedule.jpeg"
+  },
+  "cards": [
+    {
+      "id": "douyin-hotspot-match",
+      "title": "关联热点时多查几个专名，保存后重开原作品核对",
+      "stage": "交付",
+      "styles": [
+        "短视频发布"
+      ],
+      "tags": [
+        "抖音",
+        "关联热点",
+        "定时发布",
+        "热点词",
+        "在看",
+        "继续编辑"
+      ],
+      "cues": [
+        "关联热点",
+        "抖音定时发布"
+      ],
+      "image": "artifacts/runs/douyin-hotspots-01/qa/fields-3-options.jpeg",
+      "seen": "搜「地铁」看到其他线路、游戏和歌曲。再搜「平谷」同时看到宣传曲与实探，前者 440.2 万在看，后者 437.1 万在看。搜「22号线」也找到这条通勤实探。",
+      "use": "先根据问题筛选。同一条线路的乘车实探契合片中对通勤用时的解释。候选同样相关时再比较页面热度。提交后遇到列表短暂缺项，刷新并重开原作品，确认实探词条保留、定时时间未变。",
+      "test": "有发布授权时，先查默认下拉，再依次查具体对象、简称、地点、核心问题。等各组结果刷新，核对词条、平台显示单位和片中对应内容。选中后、保存后分别回读。",
+      "limit": "无合适词就留空。当前账号的五条已发布作品在网页编辑中未见关联入口。不要为补关联重发，也不要把选中、修改成功或定时审核通过当作热点已生效。",
+      "refs": {
+        "复开后的词条": "artifacts/runs/douyin-hotspots-01/qa/fields-3-readback.jpeg",
+        "字面相似的篮球话题": "artifacts/runs/douyin-hotspots-01/qa/fields-4-options.jpeg",
+        "地铁片脚本": "docs/scripts/C3-radio-start.md"
+      }
+    }
+  ],
+  "uses": {
+    "qh-public-proof": {
+      "outcome": "调整",
+      "note": "修改提交后列表暂缺，未重复提交。以标题、正文和排期核实原条目，重开查看字段。本轮核验至定时状态。",
+      "proof": "artifacts/runs/douyin-hotspots-01/qa/3-schedule.jpeg"
+    },
+    "per-episode-release": {
+      "outcome": "沿用",
+      "note": "按片对齐定稿文案、双封面位置、时长和热点关键词，未将正文话题或活动入口当成关联。",
+      "proof": "artifacts/runs/douyin-hotspots-01/qa/results.json"
+    }
+  },
+  "batch": "20261226-multi-science-01",
+  "sha256": "5c695c8be36313a68a45383ee5492e44a7a1d55ef1563fb88a08ea9326503495"
+}

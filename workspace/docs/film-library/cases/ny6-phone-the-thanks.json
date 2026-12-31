@@ -1,0 +1,64 @@
+{
+  "id": "ny6-phone-the-thanks",
+  "title": "一年前的电话 · 她说自己笑过，眼下却想哭",
+  "date": "2026-12-29",
+  "edition": "第五次制作 · 同段录音的两遍试演",
+  "status": "制作复核",
+  "basis": "第 5–7 拍原声和原速回看，逐帧比较第 144、162、186 帧。仅记录试拍结果，未做公开发布或受众测试。",
+  "sample": "artifacts/runs/take05/qa/thanks-pair.jpg",
+  "intro": "她在复述当时的客气，眼前却后悔自己为什么会说谢谢。先听她的那口气，再决定这里该不该笑。",
+  "refs": {
+    "上排试演": "artifacts/runs/take05/output/tryThanks/一年前的电话.mp4",
+    "下排试演": "artifacts/runs/take05/output/look05/一年前的电话.mp4",
+    "对白原声校验": "artifacts/runs/take05/qa/same-words.json",
+    "剧本与取材": "docs/phone05/制作记录.md"
+  },
+  "cards": [
+    {
+      "id": "ny6-phone-retelling",
+      "title": "叙述过去的笑，表演此刻的难堪",
+      "stage": "动作",
+      "styles": [
+        "剧情短片",
+        "人物特写"
+      ],
+      "tags": [
+        "人物",
+        "对白",
+        "微表情",
+        "声音",
+        "气口",
+        "字幕",
+        "表演",
+        "情绪",
+        "说谢谢"
+      ],
+      "image": "artifacts/runs/take05/qa/thanks-pair.jpg",
+      "seen": "首遍把“我还笑着跟人说了声谢谢”的笑演成当下开心。吸气时已露齿，整句话的字幕也先出来了。下排在同一口气里抬了一下眼、眉头发紧，开口才出现字幕。两遍使用同一段 11.58 秒人声，模型输入前静音分别为 6 帧和 8 帧。",
+      "use": "台词出现表情动词，先分清角色说的是当时还是现在。用当前听筒另一边的人、眼下想瞒住的事、嘴角和视线的变化指导整句，少用孤立的情绪词。哪怕一句有很长的呼吸声，也让字幕落在第一个字上。",
+      "test": "让对手的上句话和下一句都在场，关掉字幕、静音看眼神，再回听吸气和收声。逐帧核对表情出现后能不能收回去，检查字幕是否提前替她把羞于说的话说完。",
+      "limit": "种子、两端锚定和指令一起变，更早的笑容不能单归因于一个关键词。新镜头声音略晚于嘴，单独对拍，不能把本例的剪法套到另外一句。",
+      "refs": {
+        "第一遍模型输入": "artifacts/runs/take05/motion/thanks01/config.json",
+        "再试模型输入": "artifacts/runs/take05/motion/thanks03/config.json",
+        "对照帧": "artifacts/runs/take05/qa/thanks-pair.json",
+        "原速回看": "artifacts/qa/five-look05/review.json"
+      }
+    }
+  ],
+  "uses": {
+    "ny6-phone-silent-expression": {
+      "outcome": "调整",
+      "note": "用正确声轨只能减少错口风险。表演仍可能直接照念“笑”这个字，要把她的此时和彼时分开。",
+      "proof": "artifacts/runs/take05/qa/thanks-pair.jpg"
+    },
+    "judge-the-whole-performance": {
+      "outcome": "沿用",
+      "note": "完整保留失业当天从默数到自责的整句，先听后看。11 秒里的表情变化更容易暴露失误。",
+      "proof": "artifacts/qa/five-look05/review.json"
+    }
+  },
+  "batch": "20261229-douyin-newyear-06",
+  "sha256": "7c583c83660aef912e841463a8739f1cd53ae21cc8e4165c507ff195084f12b7",
+  "poster": "artifacts/runs/take05/qa/thanks-pair.jpg"
+}
