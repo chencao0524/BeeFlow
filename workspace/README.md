@@ -138,6 +138,8 @@
 
 ## 项目决策
 
+[当前版本快照与 GitHub 推送说明](docs/versioning/20270101-github-snapshot.md)
+
 [BeeFlow 独立性与 GPU 运行分析（2026-12-30）](docs/BeeFlow独立性分析-20261230.md)
 
 [iCloud 归档 worker](docs/icloud-archive-worker.md)
