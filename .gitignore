@@ -12,3 +12,13 @@ workspace/.tmp/
 artifacts/
 upload03.mp4
 BeeFlow-source.bundle
+
+# Local runtime outputs and external tool checkouts.
+.DS_Store
+:memory:.ses
+/.tmp/
+/output/
+BeeFlow-current-*.bundle
+test_upload.txt
+upload_bridge.html
+workspace/tools/facefusion/
