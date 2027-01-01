@@ -2,17 +2,30 @@
 
 ## 目的
 
-为当前 BeeFlow 工作区建立可回滚的 Git 快照。当前沙箱无法写入项目根目录的 `.git`，GitHub 连接对 `chencao0524/BeeFlow` 仅有读取权限，因此本次先生成本地 Git 提交和 bundle，不宣称已经推送到远端。
+为当前 BeeFlow 工作区建立可回滚的 Git 版本，并推送到 `https://github.com/chencao0524/BeeFlow`。本次保留原始历史和本机批次制品，源码、脚本、测试、方法包和工作区文档进入 Git。
 
-## 基线与快照
+## 当前远端状态
 
-- 原始历史快照：项目根目录 `BeeFlow-source.bundle`
-- 原始历史基线：`857684e`（`chore: ignore local source bundle`）
-- 当前快照仓库：`/private/tmp/beeflow-versioned`
-- 当前快照 bundle：`/private/tmp/BeeFlow-current-20270101.bundle`
-- bundle SHA-256：在生成后的终端输出中核对，避免文档与新快照产生漂移
-- 快照分支：`main`
-- 快照提交：在生成后的终端输出中以 `git rev-parse HEAD` 为准
+- 远端分支：`main`
+- 当前远端提交：`614484ca2e2950e9c859a018ac0064b58593bc39`
+- 当前快照提交：`dacd7a5ec38731824f0477766a24b52c88121453`
+- 当前快照标签：`snapshot-20270101-current`
+- 原先的快照标签：`snapshot-20270101`，保留不覆盖
+- 本地工作区已绑定 `origin` 并跟踪 `main`
+
+## 本地 bundle
+
+- 文件：`BeeFlow-current-20270101.bundle`
+- SHA-256：`92647b0d3f1941449ceac0319a8be22e2790dc2e0ea56e4e013864234392a4ad`
+- bundle 包含 `main` 和 `snapshot-20270101`，可用于离线恢复
+
+恢复方式：
+
+```bash
+git clone "$HOME/Developer/BeeFlow/BeeFlow-current-20270101.bundle" "$HOME/Developer/BeeFlow-rollback"
+cd "$HOME/Developer/BeeFlow-rollback"
+git log --oneline --decorate -5
+```
 
 ## 纳入范围
 
@@ -20,24 +33,11 @@
 
 ## 排除范围
 
-批次制品、视频音频、模型运行时、缓存、外部工具仓库和临时上传文件不进入源代码版本库，包括 `workspace/batches/`、`workspace/assets/`、`workspace/.runtime/`、`workspace/third_party/`、`workspace/tools/facefusion/`、`output/`、根目录 `artifacts/`、`upload03.mp4`、`BeeFlow-source.bundle` 及缓存文件。它们继续留在本机，按批次 handoff 和制品归档管理。
+批次制品、视频音频、模型运行时、缓存、外部工具仓库和临时上传文件不进入源代码版本库，包括 `workspace/batches/`、`workspace/assets/`、`workspace/.runtime/`、`workspace/third_party/`、`workspace/tools/facefusion/`、`output/`、根目录 `artifacts/`、上传文件和本地 bundle。它们继续留在本机，按批次 handoff 和制品归档管理。
 
-## 推送条件
+## 验证
 
-GitHub API 已返回 403 `Resource not accessible by integration`，仓库元数据显示当前连接 `push=false`。获得仓库写权限或在宿主机登录 GitHub 后，可执行：
-
-```bash
-git clone /private/tmp/BeeFlow-current-20270101.bundle "$HOME/Developer/BeeFlow-versioned"
-cd "$HOME/Developer/BeeFlow-versioned"
-git remote remove origin
-git remote add origin https://github.com/chencao0524/BeeFlow.git
-git push -u origin main
-```
-
-推送后再核对：
-
-```bash
-git ls-remote origin refs/heads/main
-```
-
-这一步会保留当前快照历史，不覆盖原始批次和现有工作区。
+- `git ls-remote origin refs/heads/main` 已回读到 `614484ca2e2950e9c859a018ac0064b58593bc39`
+- `git ls-remote origin refs/tags/snapshot-20270101-current` 已回读到当前快照标签
+- 从 bundle 克隆后能读取 `snapshot-20270101`
+- 本地工作区 `git status` 已清洁
