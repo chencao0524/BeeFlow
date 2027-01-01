@@ -10,32 +10,8 @@ from pathlib import Path
 root=Path(__file__).resolve().parent
 if sys.argv[1:2]==['film']:
     os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/film.py'),*sys.argv[2:]])
-if sys.argv[1:2]==['hot-batch']:
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/hot_batch.py'),*sys.argv[2:]])
-if sys.argv[1:2]==['pipeline']:
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/production_pipeline.py'),*sys.argv[2:]])
-if sys.argv[1:2] in (['agent-run'], ['agent']):
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/agent_run.py'),*sys.argv[2:]])
-if sys.argv[1:2]==['render-hot-batch']:
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/render_hot_batch.py'),*sys.argv[2:]])
-if sys.argv[1:2] in (['render-dispatch'], ['render']):
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/render_dispatcher.py'),*sys.argv[2:]])
-if sys.argv[1:2] in (['execution-log'], ['exec-log']):
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/execution_log.py'),*sys.argv[2:]])
-if sys.argv[1:2]==['topic-run']:
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/topic_run.py'),*sys.argv[2:]])
-if sys.argv[1:2] in (['topic'], ['topic-intent']):
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/topic_intent.py'),*sys.argv[2:]])
-if sys.argv[1:2] in (['request'], ['flow']):
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/request_router.py'),*sys.argv[2:]])
-if sys.argv[1:2] in (['visual-study'], ['visual-reference-study']):
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/visual_study_cli.py'),*sys.argv[2:]])
-if sys.argv[1:2] in (['method'], ['methods']):
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/method_registry.py'),*sys.argv[2:]])
 if sys.argv[1:2] in (['qinghe'], ['qinghe-legacy']):
     os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/qinghe_legacy/native_render.py'),*sys.argv[2:]])
-if sys.argv[1:2] in (['dashboard'], ['monitor']):
-    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/execution_dashboard.py'),*sys.argv[2:]])
 if sys.argv[1:2]==['douyin']:
     if sys.argv[2:3]==['slots']:
         os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/douyin_slots.py'),*sys.argv[3:]])

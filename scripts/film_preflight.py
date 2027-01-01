@@ -455,12 +455,8 @@ def topic_gate(b):
         if missing:
             raise ValueError('小批次缺独立任务目录：' + '、'.join(missing))
         return
-    try:
-        import hot_batch
-        if hot_batch.check(b.name) != 0:
-            raise ValueError('热点批量门禁未通过，请先修复候选数、独立任务或榜单证据')
-    except ImportError as exc:
-        raise ValueError('热点批量门禁脚本不可用，禁止继续制作') from exc
+    # 12 月 29 日主线没有依赖后续的 hot_batch 流水线。保留普通
+    # preflight，热点批量的候选判断回到批次自己的选题和审看记录。
 
 def run(a,b,inside,token,new_folder):
     # Hot-topic batches must pass the cardinality gate before editorial checks.
