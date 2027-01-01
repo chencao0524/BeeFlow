@@ -1,7 +1,6 @@
 # 青禾旧法 v1.2.0 验证记录
 
-- `python3 scripts/method_registry.py check method qinghe-legacy-direct-v1.2` 通过。
-- `python3 scripts/method_registry.py check profile qinghe-legacy-direct-v1.2` 通过。
+- 方法包目录与 v1.2 profile 已在恢复提交中保留，历史 method_registry 验证结果不再作为当前入口。
 - Qinghe 专项测试 8 项通过，全量测试 201 项通过。
 - 旧批次 6,916 个文件完成哈希盘点，复制 692 个并逐个复核，引用 6,224 个。
 - `category-02 / k=1 / box` 代表片证据完整，旧母版 ffprobe 通过，封面尺寸通过无 PIL 的 PNG 头读取。
