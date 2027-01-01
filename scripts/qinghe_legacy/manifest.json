@@ -1,0 +1,117 @@
+{
+  "schema": "beeflow.qinghe-legacy-engine.v1.2",
+  "method_family": "qinghe-legacy-direct",
+  "version": "1.2.0",
+  "engine_dir": "scripts/qinghe_legacy/engine",
+  "entrypoint": "scripts/qinghe_legacy/native_render.py",
+  "core_modules": [
+    "paths.py",
+    "studio.py",
+    "live.py",
+    "theater.py",
+    "eva.py",
+    "spectrum.py",
+    "house.py",
+    "screen.py",
+    "tools9.py",
+    "before.py",
+    "continuity.py",
+    "master.py",
+    "mix_new.py"
+  ],
+  "runtime_modules": [
+    "<topic>look.py"
+  ],
+  "historical_source": "workspace/batches/20261227-qinghe-shorts-09",
+  "historical_source_is_runtime_only": false,
+  "external_project_dependencies": [],
+  "native_dependencies": [
+    "Pillow",
+    "numpy",
+    "scipy",
+    "soundfile",
+    "opencv-python",
+    "ffmpeg",
+    "ffprobe"
+  ],
+  "legacy_flow_mapping": {
+    "story_and_shots": {
+      "old": "runtime source/plan.json + scripts.json",
+      "new": "source/shot_plan.json + source/agent_decision.json",
+      "status": "contracted"
+    },
+    "tts": {
+      "old": "external-tts-mlx + work/live/segments_v2.json",
+      "new": "external worker + scripts/qinghe_legacy/voice_receipt.py",
+      "status": "contracted"
+    },
+    "timeline": {
+      "old": "work/live/timeline<k>.json",
+      "new": "contract_check.py validates fps/n/groups/cues/sampleRate",
+      "status": "contracted"
+    },
+    "frame_render": {
+      "old": "theater.py -> studio.py/live.py/<topic>look.py",
+      "new": "native_render.py -> engine/theater.py/studio.py/live.py + runtime topic module",
+      "status": "copied_core"
+    },
+    "host_layout": {
+      "old": "positions.json + host-board.json + approved.json",
+      "new": "host_scene_plan.json + performance_receipt.json",
+      "status": "contracted"
+    },
+    "mix": {
+      "old": "mix_new.py + topic mix adapter",
+      "new": "engine/mix_new.py + source/mix_plan.json",
+      "status": "copied_and_plan_driven"
+    },
+    "master": {
+      "old": "master.py + ffprobe/loudnorm/xerror",
+      "new": "engine/master.py + project QA receipts",
+      "status": "copied_core"
+    },
+    "cover": {
+      "old": "jacket.py/jacket02.py",
+      "new": "Agent compositor + qinghe_cover_manifest.py",
+      "status": "runtime_adapter_by_design"
+    },
+    "pilot": {
+      "old": "first_take.py",
+      "new": "qinghe_pilot_manifest.py + first_frame_cover.py",
+      "status": "contracted"
+    },
+    "release": {
+      "old": "release_bell.py/release.py",
+      "new": "qinghe_release_manifest.py + batch release docs",
+      "status": "contracted"
+    }
+  },
+  "contract": {
+    "required_env": [
+      "BEEFLOW_ROOT",
+      "QINGHE_RUNTIME",
+      "QINGHE_SOURCE",
+      "QINGHE_STORY_FILE",
+      "K"
+    ],
+    "required_runtime_files": [
+      "source/<topic>look.py",
+      "source/plan.json",
+      "source/en<k>.json",
+      "source/agent_decision.json",
+      "source/shot_plan.json",
+      "source/host_scene_plan.json",
+      "source/voice_receipt.json",
+      "source/mix_plan.json",
+      "work/live/timeline<k>.json",
+      "work/live/s<k>.wav"
+    ]
+  },
+  "baseline_replica": "workspace/batches/20270101-qinghe-legacy-replica-01",
+  "baseline_inventory": "workspace/batches/20270101-qinghe-legacy-replica-01/file-inventory.json",
+  "baseline_replay": "workspace/batches/20270101-qinghe-legacy-replica-01/baseline-replay-category-02-k1.json",
+  "project_tools": [
+    "scripts/qinghe_legacy/baseline_replica.py",
+    "scripts/qinghe_legacy/baseline_replay.py"
+  ]
+}

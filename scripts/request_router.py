@@ -83,6 +83,7 @@ def build_plan(text: str, *, batch: str | None = None, source: str | None = None
         "intent": intent,
         "capabilities": capabilities,
         "execution_policy": {
+            "deterministic_cli_first": True,
             "agent_is_orchestrator": True,
             "model_makes_editorial_decisions": True,
             "agent_reads_every_receipt": True,

@@ -1,0 +1,218 @@
+{
+  "schema": "beeflow.qinghe.legacy-flow-simulation.v2",
+  "runtime": "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01",
+  "story_file": "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/docs/category02/scripts.json",
+  "k": 1,
+  "story_key": "bell",
+  "contract": {
+    "ok": false,
+    "strict": true,
+    "runtime": "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01",
+    "source": "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source",
+    "story_key": "bell",
+    "topic_module": "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/belllook.py",
+    "decision": false,
+    "shot_plan": false,
+    "voice_receipt": false,
+    "timeline": true,
+    "host_scene_plan": false,
+    "mix_plan": false,
+    "errors": [
+      "缺少 Agent 决策: /Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/agent_decision.json",
+      "缺少逐镜 shot_plan.json: /Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/shot_plan.json",
+      "缺少 TTS 回执 voice_receipt.json: /Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/voice_receipt.json",
+      "缺少数字人出镜计划 host_scene_plan.json: /Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/host_scene_plan.json",
+      "缺少混音方案 mix_plan.json: /Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/mix_plan.json"
+    ],
+    "warnings": []
+  },
+  "stages": [
+    {
+      "name": "选题与 Agent 决策",
+      "status": "blocked",
+      "old_evidence": [
+        "docs/选题与热点证据.md",
+        "docs/category02/scripts.json"
+      ],
+      "current_entry": [
+        "source/agent_decision.json",
+        "source/shot_plan.json"
+      ],
+      "missing": [
+        "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/agent_decision.json",
+        "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/shot_plan.json"
+      ],
+      "note": "必须以 approved、runtime_bound=true 的 Agent 决定绑定当前运行目录"
+    },
+    {
+      "name": "完整旁白与 TTS",
+      "status": "blocked",
+      "old_evidence": [
+        "external-tts-mlx",
+        "work/live/segments_v2.json",
+        "work/live/s1.wav"
+      ],
+      "current_entry": [
+        "external TTS worker",
+        "scripts/qinghe_legacy/voice_receipt.py",
+        "source/voice_receipt.json"
+      ],
+      "missing": [
+        "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/voice_receipt.json"
+      ],
+      "note": "模型在外部执行，voice_receipt 把模型、音色、音频哈希和分段结果绑定回批次"
+    },
+    {
+      "name": "逐句时间线",
+      "status": "pass",
+      "old_evidence": [
+        "work/live/timeline1.json"
+      ],
+      "current_entry": [
+        "source/plan.json",
+        "work/live/timeline1.json",
+        "source/en1.json"
+      ],
+      "missing": [],
+      "note": "时间线必须是 24fps、逐句 cues、groups 和 24kHz 旁白的同一份事实源"
+    },
+    {
+      "name": "数字人出镜计划",
+      "status": "blocked",
+      "old_evidence": [
+        "source/positions.json",
+        "source/approved.json",
+        "host-board.json"
+      ],
+      "current_entry": [
+        "source/host_scene_plan.json",
+        "source/performance_receipt.json"
+      ],
+      "missing": [
+        "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/host_scene_plan.json"
+      ],
+      "note": "不出镜也要写 enabled=false 和 reason，出镜必须有帧区间、目的、下一镜和避让几何"
+    },
+    {
+      "name": "逐帧信息图渲染",
+      "status": "pass",
+      "old_evidence": [
+        "source/theater.py",
+        "source/studio.py",
+        "source/live.py",
+        "source/belllook.py"
+      ],
+      "current_entry": [
+        "scripts/qinghe_legacy/native_render.py",
+        "scripts/qinghe_legacy/engine/",
+        "runtime/source/<topic>look.py"
+      ],
+      "missing": [],
+      "note": "沙箱只做合同模拟，cv2 等原生依赖仍需宿主机探测后才能 review/render"
+    },
+    {
+      "name": "配乐、拟音与混音",
+      "status": "blocked",
+      "old_evidence": [
+        "work/sound1/1/voice.wav",
+        "work/sound1/1/music.wav",
+        "work/sound1/1/foley.wav",
+        "source/mix_bell.py"
+      ],
+      "current_entry": [
+        "source/mix_plan.json",
+        "scripts/qinghe_legacy/engine/mix_new.py",
+        "scripts/qinghe_mix_report.py"
+      ],
+      "missing": [
+        "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/mix_plan.json"
+      ],
+      "note": "新入口拒绝按 k 号偷偷套旧拟音表，必须把 cue、拟音事件和选择理由写入 mix_plan"
+    },
+    {
+      "name": "母版封装与解码",
+      "status": "pass",
+      "old_evidence": [
+        "source/master.py",
+        "qa/final.ffprobe.json",
+        "qa/final.loudnorm.txt"
+      ],
+      "current_entry": [
+        "scripts/qinghe_legacy/engine/master.py",
+        "ffprobe",
+        "ffmpeg -xerror"
+      ],
+      "missing": [],
+      "note": "成片存在不等于门禁通过，还要把 ffprobe、响度和 xerror 结果写入回执"
+    },
+    {
+      "name": "独立封面",
+      "status": "blocked",
+      "old_evidence": [
+        "source/jacket.py",
+        "source/jacket02.py",
+        "work/art02/c1-*.jpg"
+      ],
+      "current_entry": [
+        "scripts/qinghe_cover_manifest.py",
+        "source/cover_plan.json"
+      ],
+      "missing": [
+        "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/cover_plan.json"
+      ],
+      "note": "排版器仍由 Agent 选择并生成，BeeFlow 负责三比例、hero_rect 和哈希回执"
+    },
+    {
+      "name": "pilot、首帧与封面关系",
+      "status": "blocked",
+      "old_evidence": [
+        "source/first_take.py",
+        "qa/pilot",
+        "qa/final-contact.jpg"
+      ],
+      "current_entry": [
+        "scripts/qinghe_pilot_manifest.py",
+        "source/pilot.json",
+        "source/first_frame_vs_cover.json"
+      ],
+      "missing": [
+        "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/pilot.json",
+        "/Users/chencao/Developer/BeeFlow/workspace/batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/source/first_frame_vs_cover.json"
+      ],
+      "note": "pilot 必须来自最终正片，独立封面另行留证，不能把封面文件冒充首帧"
+    },
+    {
+      "name": "交付包与发布材料",
+      "status": "blocked",
+      "old_evidence": [
+        "source/release_bell.py",
+        "source/release.py",
+        "SRT",
+        "发布稿",
+        "SHA256SUMS.txt"
+      ],
+      "current_entry": [
+        "scripts/qinghe_release_manifest.py",
+        "source/release_manifest.json",
+        "来源与署名清单",
+        "封面与发布表"
+      ],
+      "missing": [
+        "release_manifest.json",
+        "来源与署名.md",
+        "封面与发布.md"
+      ],
+      "note": "manifest 还要能回读正片、三种封面、字幕、发布稿、来源与 AI 声明状态"
+    }
+  ],
+  "blocked_stages": [
+    "选题与 Agent 决策",
+    "完整旁白与 TTS",
+    "数字人出镜计划",
+    "配乐、拟音与混音",
+    "独立封面",
+    "pilot、首帧与封面关系",
+    "交付包与发布材料"
+  ],
+  "ok": false
+}

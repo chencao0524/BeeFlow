@@ -1,0 +1,13 @@
+{
+  "schema": "beeflow.qinghe.mix-report.v1",
+  "tracks": [
+    {"kind": "voice", "path": "", "sha256": ""},
+    {"kind": "music", "path": "", "sha256": ""},
+    {"kind": "foley", "path": "", "sha256": ""}
+  ],
+  "voice_sha256": "",
+  "music_sha256": "",
+  "foley_sha256": "",
+  "level_diff_db": null,
+  "final_mix_sha256": ""
+}

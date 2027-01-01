@@ -1,0 +1,35 @@
+{
+  "schema": "beeflow.qinghe.host-scene-plan.v2",
+  "canvas": [1080, 1920],
+  "fps": 24,
+  "safe_margin": 24,
+  "segments": [
+    {
+      "id": "opening-question",
+      "shot": 1,
+      "start_frame": 0,
+      "end_frame": 96,
+      "job": "host-opening-v01",
+      "spoken": "完整句原话",
+      "audio_start": 0.0,
+      "audio_end": 4.0,
+      "purpose": "提出问题并把观众带入主题",
+      "placement": {
+        "anchor": "lower_right",
+        "center": [850, 1160],
+        "width": 360,
+        "height": 480,
+        "radius": 72,
+        "crop_anchor": "face_and_hands"
+      },
+      "avoid_regions": [
+        {"name": "subject", "rect": [70, 430, 770, 1120]},
+        {"name": "caption", "rect": [40, 1410, 1040, 1645]},
+        {"name": "brand", "rect": [0, 0, 1080, 190]}
+      ],
+      "layout_variant": "question-left-host-right",
+      "next_shot": "数字人退场，主题证据全屏完成解释",
+      "adjustment": "如果主体向右扩展，先把主画面主体左移，再缩小数字人"
+    }
+  ]
+}

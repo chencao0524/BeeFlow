@@ -98,6 +98,29 @@ def check_method(method_id: str) -> list[str]:
         ref = path.parent / str(data.get(key, ""))
         if not ref.is_file():
             errors.append(f"{path}: 引用文件不存在 {ref}")
+    implementation = data.get("implementation")
+    if implementation:
+        ref = path.parent / str(implementation)
+        if not ref.is_file():
+            errors.append(f"{path}: implementation 不存在 {ref}")
+    entrypoint = data.get("entrypoint")
+    if entrypoint:
+        ref = ROOT / str(entrypoint)
+        if not ref.is_file():
+            errors.append(f"{path}: entrypoint 不存在 {ref}")
+    engine_dir = data.get("engine_dir")
+    if engine_dir:
+        ref = ROOT / str(engine_dir)
+        if not ref.is_dir():
+            errors.append(f"{path}: engine_dir 不存在 {ref}")
+    for source in data.get("source_method", []):
+        ref = ROOT / str(source)
+        if not ref.is_file():
+            errors.append(f"{path}: source_method 不存在 {ref}")
+    for tool in data.get("project_tools", []):
+        ref = ROOT / str(tool)
+        if not ref.is_file():
+            errors.append(f"{path}: project_tools 不存在 {ref}")
     row = next((x for x in method_rows() if x.get("method_id") == method_id), {})
     if row.get("version") != data.get("version"):
         errors.append(f"{path}: catalog 版本 {row.get('version')} != method 版本 {data.get('version')}")

@@ -1,0 +1,14 @@
+{
+  "schema": "beeflow.qinghe.release-manifest.v1",
+  "outputs": [
+    {"kind": "video", "path": "", "sha256": ""},
+    {"kind": "cover-9x16", "path": "", "sha256": ""},
+    {"kind": "cover-3x4", "path": "", "sha256": ""},
+    {"kind": "cover-4x3", "path": "", "sha256": ""},
+    {"kind": "srt", "path": "", "sha256": ""},
+    {"kind": "douyin-copy", "path": "", "sha256": ""},
+    {"kind": "wechat-copy", "path": "", "sha256": ""}
+  ],
+  "source_and_attribution": [],
+  "ai_declaration": "pending_platform_review"
+}

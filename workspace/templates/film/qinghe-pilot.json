@@ -1,0 +1,18 @@
+{
+  "schema": "beeflow.qinghe.pilot.v1",
+  "by": "Agent 静音看、独听和原速合看",
+  "rows": [
+    {
+      "video": "video-01",
+      "result": "pending",
+      "first_clue_s": null,
+      "first": {"file": "", "sha256": ""},
+      "one": {"file": "", "sha256": ""},
+      "two": {"file": "", "sha256": ""},
+      "fifth": {"file": "", "sha256": ""},
+      "audio": {"file": "", "sha256": ""},
+      "seen": "",
+      "heard": ""
+    }
+  ]
+}

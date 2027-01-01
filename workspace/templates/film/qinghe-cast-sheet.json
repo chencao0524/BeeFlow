@@ -1,0 +1,14 @@
+{
+  "schema": "beeflow.qinghe.cast-sheet.v1",
+  "rows": [
+    {
+      "video": "video-01",
+      "outfit": "",
+      "hair": "",
+      "accessories": "",
+      "gaze": "",
+      "props": [],
+      "forbidden": ["耳塞", "耳罩", "头戴麦", "错误水印"]
+    }
+  ]
+}

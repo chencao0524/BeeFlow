@@ -83,11 +83,14 @@
 
 [短片制作经验库](docs/film-library/index.html) · [怎样复用和归档](docs/film-library/README.md) · [三个 Agent 共用的 Skill](docs/film-library/beeflow-film-reuse/SKILL.md) · [蜂羽映境透明水印](assets/brand/beemedia/v2/预览与用法.html) · [下载水印包](assets/brand/beemedia/蜂羽映境-透明水印-v2.zip)
 
-[本地看片](docs/screening.html) · [短视频文案与分镜](docs/短视频文案与分镜.md) · [青禾电台 I 款单色水印](assets/brand/qinghe-radio/v2/README.md) · [水印包](assets/brand/qinghe-radio/青禾电台-标志与双水印-v2.zip) · [逐项验收](templates/短视频检查.md) · [配音与水印](templates/film/配音与水印.md) · [封面与发布](templates/film/封面与发布.md) · [信息图选型](docs/信息图选型/README.md) · [配乐来源与试配](docs/配乐来源与试配.md) · [短片创作与复用](docs/短片创作与复用.md) · [故事卡](templates/film/starter.json) · [协作规则](../AGENTS.md) · [批次流程](docs/workflow.md) · [交接模板](templates/handoff.md) · [视频清单模板](templates/manifest.csv)
+[本地看片](docs/screening.html) · [短视频文案与分镜](docs/短视频文案与分镜.md) · [青禾出镜与动态信息图](docs/青禾出镜与动态信息图.md) · [旧版青禾制作复盘](docs/旧版青禾制作复盘-20270101.md) · [青禾旧法方法包 v1.1](docs/methods/qinghe-legacy-direct-v1.1/) · [历史 v1.0.0](docs/methods/qinghe-legacy-direct-v1/) · [青禾旧法工程核对](docs/methods/qinghe-legacy-direct-v1/engineering-audit-20270101.md) · [青禾电台 I 款单色水印](assets/brand/qinghe-radio/v2/README.md) · [水印包](assets/brand/qinghe-radio/青禾电台-标志与双水印-v2.zip) · [逐项验收](templates/短视频检查.md) · [配音与水印](templates/film/配音与水印.md) · [封面与发布](templates/film/封面与发布.md) · [信息图选型](docs/信息图选型/README.md) · [配乐来源与试配](docs/配乐来源与试配.md) · [短片创作与复用](docs/短片创作与复用.md) · [故事卡](templates/film/starter.json) · [协作规则](../AGENTS.md) · [批次流程](docs/workflow.md) · [交接模板](templates/handoff.md) · [视频清单模板](templates/manifest.csv)
 
 通用文档放在 docs/。所有渠道和 Agent 共用 batches/，同一批次的文档和制品放在一起。下表每批一行，批次 ID 链接至对应的 handoff.md。
 
 | 批次 ID | 渠道与主题 | 当前阶段 | 最近更新 | 下一步 |
+| [20261231-douyin-qinghe-legacy-08-01](batches/20261231-douyin-qinghe-legacy-08-01/handoff.md) | 抖音热点 5 条 + 2027 新年祝福 3 条 · 青禾旧法复盘 | 8/8 曾提交后已按用户要求删除，删除后内容管理回读为 35；复盘确认后六条走通用绘制，不能认定为完整旧版 | 2027-01-01 | [问题复盘](batches/20261231-douyin-qinghe-legacy-08-01/docs/删除与质量问题复盘.md) · [交付目录](batches/20261231-douyin-qinghe-legacy-08-01/artifacts/delivery/) · [交接](batches/20261231-douyin-qinghe-legacy-08-01/handoff.md) |
+| [20261231-douyin-yongle-bell-01](batches/20261231-douyin-yongle-bell-01/handoff.md)
+| 其中青禾出镜版： [v2成片](batches/20261231-douyin-yongle-bell-01/artifacts/delivery/qinghe-legacy-bell-avatar-v2-01/青禾电台-永乐大钟108响-青禾出镜版-v2.mp4) · [v2复核](batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-avatar-01/qa/青禾出镜版v2复核.md) · [v1成片](batches/20261231-douyin-yongle-bell-01/artifacts/delivery/qinghe-legacy-bell-avatar-01/青禾电台-永乐大钟108响-青禾出镜版.mp4) | 抖音热点 · 永乐大钟108响迎新年 · 完全旧版青禾脚本链与场景自适应出镜 | v2 重新按安全区合成并生成独立海报封面，机器检查通过，未发布 | 2026-12-31 | [原生旧版成片](batches/20261231-douyin-yongle-bell-01/artifacts/delivery/qinghe-legacy-bell-01/青禾电台-永乐大钟108响.mp4) · [旧版复核](batches/20261231-douyin-yongle-bell-01/artifacts/runs/qinghe-legacy-bell-01/qa/旧版成片复核.md) · 未发布。 |
 | [20261231-douyin-hot-topic-03](batches/20261231-douyin-hot-topic-03/handoff.md) | 抖音热点选题 · 2条青禾声线全量重跑 | qinghe-rerun-01 两条均完成 14/14 门禁并生成交付成片 | 2026-12-31 | 新旁白、GPU数字人、模板运行时绑定、技术审片和创意回归均已留证，未发布。 |
 | [20261231-weibo-hot-topic-01](batches/20261231-weibo-hot-topic-01/handoff.md) | 微博热点选题 · 2条青禾数字人视频 | v2模板/脚本/画幅硬门禁已验证，数字人待接入 | 2026-12-31 | `hf-wall`、`hf-trains` 已真实选用并复制到批次，7镜绑定和1080x1920回归通过。video-01 技术审查因缺数字人分段回执停住，未交付。 |
 | [20261231-douyin-self-topic-01](batches/20261231-douyin-self-topic-01/handoff.md) | 抖音候选选题 · 为什么 AI 数字人口型会对不上 | GPU旁白与 v4 试制成片已生成，最终声画验收待完成 | 2026-12-30 | 已核对 10 个抖音候选，定位为平台选题线索而非已验证热榜。宿主机 GPU TTS 回执成功，v4 MP4 已全量解码，未发布。 |
@@ -107,6 +110,8 @@
 | [20261228-douyin-collections-01](batches/20261228-douyin-collections-01/handoff.md) | 青禾电台 · 抖音作品合集 | [合集与作品](batches/20261228-douyin-collections-01/artifacts/delivery/抖音合集与作品.html) | 2026-12-28 | 8 集逐一回读，27/27 已唯一归集，健康空集待发布。 |
 | [20261228-multi-cpu-01](batches/20261228-multi-cpu-01/handoff.md) | 青禾电台 · 无需现场拍摄的 CPU 试片 | [看片与定位](batches/20261228-multi-cpu-01/artifacts/delivery/青禾电台-猫打哈欠-CPU实拍小样/看实拍小样.html) · [框架使用记录](docs/信息图选型/实拍与框架使用记录.md) | 2026-12-28 | 实拍 13.5 秒、三张封面和本地镜头检索已核。仅内部对照，不提交平台。 |
 | [20261227-multi-sync-01](batches/20261227-multi-sync-01/handoff.md) | 青禾电台 · 抖音与视频号同步 | [12 月 28 日待同步](batches/20261227-multi-sync-01/artifacts/delivery/青禾电台-12月28日视频号待同步/打开视频号待同步.html) · [清单](batches/20261227-multi-sync-01/artifacts/delivery/青禾电台-12月28日视频号待同步/同步清单.csv) | 2026-12-28 | 20:04 重新核对抖音 27 条。25 份本地备稿，视频号未提交。[压缩包](batches/20261227-multi-sync-01/artifacts/delivery/青禾电台-12月28日视频号待同步-final.zip) |
+| [20270101-qinghe-legacy-replica-01](batches/20270101-qinghe-legacy-replica-01/handoff.md) | 青禾旧版完整基线复刻审计 | [文件清单](batches/20270101-qinghe-legacy-replica-01/file-inventory.json) · [代表片复核](batches/20270101-qinghe-legacy-replica-01/baseline-replay-category-02-k1.json) | 2027-01-01 | 只读复刻，未制作新片，旧批次未改动。 |
+| [20270101-douyin-hot-topic-02](batches/20270101-douyin-hot-topic-02/handoff.md) | 抖音热榜 · 炒货保存、元旦高速出行 · 青禾数字人 | [两个独立交付目录](batches/20270101-douyin-hot-topic-02/artifacts/delivery/) · [热点证据](batches/20270101-douyin-hot-topic-02/docs/热点证据.md) | 2027-01-01 | 两条均按 qinghe-legacy-direct-v1.2 完成，未发布。 |
 | [20261227-qinghe-shorts-09](batches/20261227-qinghe-shorts-09/handoff.md) | 青禾电台 · 宠物运动美妆各三条 | [9/9 已交付至本机](batches/20261227-qinghe-shorts-09/docs/release09/manifest.csv) | 2026-12-28 | [分榜取材](batches/20261227-qinghe-shorts-09/docs/release09/分榜与选题.md) · [12 月 28 日发布记录](batches/20261227-qinghe-shorts-09/artifacts/delivery/12月28日-青禾电台发布记录.html) · [抖音 9/9 已回读](batches/20261227-qinghe-shorts-09/docs/release09/发布核验.md)。20:02 已发 9/9 条，其中 1 条流量减少。[乒乓球审核通知](batches/20261227-qinghe-shorts-09/docs/release09/douyin/4-review-1634.jpeg)。视频号未投。 |
 | [20261227-qinghe-tech-01](batches/20261227-qinghe-tech-01/handoff.md) | 青禾电台 · 五条前沿科技口播 | [科技 A 版成片](batches/20261227-qinghe-tech-01/artifacts/delivery/青禾电台-五条科技科普-A版/打开看片与发布.html) · [开场](batches/20261227-qinghe-tech-01/artifacts/delivery/青禾电台-五条科技科普-A版/只看开头.html) · [口型](batches/20261227-qinghe-tech-01/artifacts/delivery/青禾电台-五条科技科普-A版/逐镜看口型.html) | 2026-12-28 | 本机已验 5 条、19 段出镜。[12 月 28 日核验](batches/20261227-qinghe-shorts-09/artifacts/delivery/12月28日-青禾电台发布记录.html)，抖音[已有 5/5 回读](batches/20261227-qinghe-tech-01/docs/submit-A/发布核验.md)。20:02 已发 5/5 条。视频号未投。 |
 | [20261227-douyin-science-02](batches/20261227-douyin-science-02/handoff.md) | 青禾电台 · 第二批五条热点科普 | [无耳机正式版](batches/20261227-douyin-science-02/artifacts/delivery/青禾电台-第二批热点科普-新造型/打开看片与发布.html) · [投稿核验](batches/20261227-douyin-science-02/docs/发布核验.md) | 2026-12-27 | 五条均已定时，12 月 28 日 15:06。已复开原作品逐条检查，勿重复投稿。公开后数据待授权复盘。 |
@@ -122,6 +127,8 @@
 | [20261222-douyin-night-01](batches/20261222-douyin-night-01/handoff.md) | 夜景三则 | 声音草稿暂停 | 2026-12-22 | 保留草稿，未排队 |
 | [20261222-douyin-infographic-01](batches/20261222-douyin-infographic-01/handoff.md) | CPU 信息图三则 | 3 条纯音乐成片本地交付 | 2026-12-22 | 6 个文件已核对，未发布 |
 | [20261222-douyin-solstice-01](batches/20261222-douyin-solstice-01/handoff.md) | 冬至大如年 | [醒狮 18 秒男声已发布](https://www.douyin.com/video/7722064684056071467) | 2026-12-22 | [发布核验](batches/20261222-douyin-solstice-01/docs/发布记录.md)已完成，其他版本仅本地交付 |
+
+| [20270101-qinghe-red-look-01](batches/20270101-qinghe-red-look-01/handoff.md) | 青禾红色礼服与参考女士形象融合试拍 | 已生成4张高清探索图，未发布 | 2027-01-01 | 等待用户挑选方向 |
 
 ## 渠道调研
 
@@ -160,3 +167,10 @@
 - [制作方法包登记与复用](docs/methods/README.md)
 
   `./beeflow method list` · `./beeflow method show method <method-id>` · `./beeflow method check profile <profile-id>` · `./beeflow method lock --profile <profile-id> --batch <批次ID>`
+
+
+| [20270101-reference-woman-outfits-01](batches/20270101-reference-woman-outfits-01/handoff.md) | 参考女士五套换装肖像 | 已生成5张1024×1536高清探索图，未发布 | 2027-01-01 | 等待用户挑选造型 |
+
+| [20270101-reference-woman-angles-01](batches/20270101-reference-woman-angles-01/handoff.md) | 参考女士脸型与角度对照 | 已生成5张1024×1536角度图，未发布 | 2027-01-01 | 等待用户挑选角度 |
+
+| [20270101-horse-qinghe-swap-01](batches/20270101-horse-qinghe-swap-01/handoff.md) | 雪地骑马视频加蜂羽与青禾水印，青禾真实换脸 | FaceFusion 全片本地版已生成，双水印位置已复核，连续帧技术审看完成，原速播放与听感待验，云端副本未保留 | 2027-01-01 | [本地成片](batches/20270101-horse-qinghe-swap-01/artifacts/delivery/redock-qinghe-face-swap-facefusion-v01.mp4) · [FaceFusion 全片命令](batches/20270101-horse-qinghe-swap-01/artifacts/runs/facefusion-v01/run_full_facefusion.command) · [交接](batches/20270101-horse-qinghe-swap-01/handoff.md) |

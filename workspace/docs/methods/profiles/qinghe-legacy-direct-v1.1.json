@@ -1,0 +1,24 @@
+{
+  "schema": "beeflow.method-profile.v1",
+  "profile_id": "qinghe-legacy-direct-v1.1",
+  "version": "1.1.0",
+  "status": "ready",
+  "family_id": "qinghe-legacy-direct",
+  "purpose": "青禾旧版直出链的项目级实现，按每个运行目录绑定主题脚本、旁白时间线、出镜计划、独立海报和旧版母版。",
+  "method_ids": ["qinghe-legacy-direct-v1.1"],
+  "visual_route": "qinghe-legacy-native-engine",
+  "host": {"enabled": false, "mode": "script-selected-only", "voice_id": "qinghe-K"},
+  "timeline": "narration-first",
+  "layout": "scene-aware-host-v2",
+  "cover": "independent-poster-natural-avatar",
+  "qa_profile": "short-film-legacy-direct-v1",
+  "entrypoint": "scripts/qinghe_legacy/native_render.py",
+  "runtime_binding": {
+    "required": true,
+    "decision_artifact": "docs/videos/<video>/agent_decision.json",
+    "required_status": "approved",
+    "required_runtime_bound": true,
+    "historical_batch_fallback": false,
+    "manifest_fields": ["agent_decision_sha256", "method_runtime_bound"]
+  }
+}

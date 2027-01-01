@@ -1,0 +1,36 @@
+{
+  "schema": "beeflow.method-profile.v1",
+  "profile_id": "qinghe-legacy-direct-v1.2",
+  "version": "1.2.0",
+  "status": "ready",
+  "family_id": "qinghe-legacy-direct",
+  "purpose": "以 20261227-qinghe-shorts-09 为唯一只读基线的青禾旧版直出复刻链。",
+  "method_ids": [
+    "qinghe-legacy-direct-v1.2"
+  ],
+  "visual_route": "qinghe-legacy-native-engine",
+  "host": {
+    "enabled": false,
+    "mode": "script-selected-only",
+    "voice_id": "qinghe-K"
+  },
+  "timeline": "narration-first",
+  "layout": "scene-aware-host-v2",
+  "cover": "independent-poster-natural-avatar",
+  "qa_profile": "short-film-legacy-direct-v1",
+  "entrypoint": "scripts/qinghe_legacy/native_render.py",
+  "runtime_binding": {
+    "required": true,
+    "decision_artifact": "docs/videos/<video>/agent_decision.json",
+    "required_status": "approved",
+    "required_runtime_bound": true,
+    "historical_batch_fallback": false,
+    "manifest_fields": [
+      "agent_decision_sha256",
+      "method_runtime_bound"
+    ],
+    "baseline_replica_required": true
+  },
+  "baseline_replica": "workspace/batches/20270101-qinghe-legacy-replica-01",
+  "baseline_batch": "workspace/batches/20261227-qinghe-shorts-09"
+}

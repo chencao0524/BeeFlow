@@ -1,9 +1,36 @@
 {
+  "schema": "beeflow.method.v1",
+  "method_id": "qinghe-legacy-direct-v1",
   "id": "qinghe-legacy-direct-v1",
+  "title": "青禾旧法独立直出",
   "name": "青禾旧法独立直出",
   "version": "1.0.0",
+  "status": "ready",
   "purpose": "在不调用当前通用流水线渲染器的情况下，复用历史青禾的叙事优先、逐句画面、品牌层、数字人节点和母版规范。",
   "entrypoint": "scripts/render_qinghe_legacy_direct.py",
+  "workflow": "production.md",
+  "hard_gates": "qa.md",
+  "hard_gate_entrypoint": "scripts/qinghe_legacy_gate.py",
+  "agent_decision": {
+    "required": true,
+    "status": "approved",
+    "runtime_bound": true,
+    "hash_binding": "render_manifest.agent_decision_sha256",
+    "shot_binding_fields": [
+      "shot",
+      "spoken",
+      "onscreen",
+      "visual",
+      "layout",
+      "animation",
+      "transition",
+      "host",
+      "music",
+      "sfx",
+      "start",
+      "end"
+    ]
+  },
   "source_method": [
     "workspace/batches/20261227-qinghe-shorts-09/artifacts/runs/category-02/source/studio.py",
     "workspace/batches/20261227-qinghe-shorts-09/artifacts/runs/category-02/source/live.py",
@@ -12,6 +39,92 @@
   "runtime_boundary": {
     "agent": ["逐句画面设计", "模板与配色判断", "数字人出镜理由", "实际声画审片"],
     "beeflow": ["确定性逐帧绘制", "品牌层合成", "音视频封装", "哈希与复核证据"]
+  },
+  "host_layout": {
+    "script_decides_segments": true,
+    "middle_segments_supported": true,
+    "avoid_regions_required": true,
+    "recompose_scene_before_host": true,
+    "fixed_corner_overlay_forbidden": true,
+    "scene_plan_required": true,
+    "scene_plan_fields": [
+      "shot",
+      "start_frame",
+      "end_frame",
+      "job",
+      "position",
+      "size",
+      "radius",
+      "crop_anchor",
+      "layout_variant",
+      "adjustment"
+    ],
+    "compatibility_fallback_must_be_marked": true
+  },
+  "cover": {
+    "independent_poster": true,
+    "not_from_video_frame": true,
+    "first_frame_is_separate_qa_artifact": true,
+    "first_frame_vs_cover_receipt": "first_frame_vs_cover.json",
+    "same_file_default": false,
+    "ratios": ["9x16", "3x4", "4x3"],
+    "avatar_window_forbidden": true,
+    "poster_hero_card_allowed": true,
+    "cover_plan_required": true,
+    "cover_plan_fields": [
+      "source_path",
+      "source_sha256",
+      "hero_rect",
+      "title",
+      "palette",
+      "brand_layers",
+      "output_sha256",
+      "crop_evidence"
+    ]
+  },
+  "performance_receipt": {
+    "required": true,
+    "fields": [
+      "spoken",
+      "audio_sha256",
+      "portrait_sha256",
+      "raw_sha256",
+      "trim_sha256",
+      "frame_shift",
+      "clause_offsets",
+      "selected_moments",
+      "jaw_lip",
+      "confidence",
+      "visual_note"
+    ]
+  },
+  "required_receipts": [
+    "editorial.json",
+    "cast_sheet.json",
+    "shot_plan.json",
+    "host_scene_plan.json",
+    "pilot.json",
+    "cover_plan.json",
+    "performance_receipt.json",
+    "mix_report.json",
+    "release_manifest.json"
+  ],
+  "a2v_reproducibility": {
+    "required_fields": [
+      "seed",
+      "size",
+      "head",
+      "tail",
+      "latent_dims",
+      "source_model",
+      "transformer_sha256",
+      "portrait_sha256",
+      "voice_sha256",
+      "excerpt_sha256",
+      "decoded_sha256",
+      "frame_count"
+    ],
+    "closure_review": "ear + full-face + original-speed review"
   },
   "acceptance": {
     "video": "1080x1920, 24fps, H.264, yuv420p",

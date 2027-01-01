@@ -14,6 +14,8 @@
     "voice_id": "qinghe-a"
   },
   "timeline": "narration-first",
+  "layout": "scene-aware-host-v2",
+  "cover": "independent-poster-natural-avatar",
   "qa_profile": "short-film-with-digital-human-v1",
   "runtime_binding": {
     "required": true,

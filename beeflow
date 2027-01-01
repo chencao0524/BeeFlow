@@ -32,6 +32,8 @@ if sys.argv[1:2] in (['visual-study'], ['visual-reference-study']):
     os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/visual_study_cli.py'),*sys.argv[2:]])
 if sys.argv[1:2] in (['method'], ['methods']):
     os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/method_registry.py'),*sys.argv[2:]])
+if sys.argv[1:2] in (['qinghe'], ['qinghe-legacy']):
+    os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/qinghe_legacy/native_render.py'),*sys.argv[2:]])
 if sys.argv[1:2] in (['dashboard'], ['monitor']):
     os.execv('/usr/bin/python3',['python3','-I','-B',str(root/'scripts/execution_dashboard.py'),*sys.argv[2:]])
 if sys.argv[1:2]==['douyin']:

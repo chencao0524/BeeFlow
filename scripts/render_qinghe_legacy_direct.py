@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import glob
+import hashlib
 import json
 import math
 import os
@@ -124,10 +125,17 @@ def fit_text_left(im: Image.Image, xy: tuple[float, float], text: str, size: int
 
 def background(theme: str, t: float) -> Image.Image:
     w, h = 1080, 1920
-    if theme == "violet":
-        top, bottom, glow = "#120d2b", "#25133c", "#8c4ff0"
-    else:
-        top, bottom, glow = "#062328", "#103d3c", "#35d8c5"
+    palettes = {
+        "violet": ("#120d2b", "#25133c", "#8c4ff0"),
+        "teal": ("#062328", "#103d3c", "#35d8c5"),
+        "rose": ("#2a101d", "#4a1c32", "#ff5f93"),
+        "amber": ("#281a0b", "#4d2c0e", "#ffb347"),
+        "blue": ("#07182d", "#123d67", "#3e9cff"),
+        "gold": ("#231a08", "#52340d", "#ffd16a"),
+        "coral": ("#321617", "#642a31", "#ff8166"),
+        "indigo": ("#101638", "#202c61", "#9ca8ff"),
+    }
+    top, bottom, glow = palettes.get(theme, palettes["teal"])
     im = Image.new("RGB", (w, h), hexrgb(top))
     d = ImageDraw.Draw(im)
     a, b = hexrgb(top), hexrgb(bottom)
@@ -189,18 +197,18 @@ def draw_icon(im: Image.Image, kind: str, xy: tuple[float, float], size: int, co
         d.line((x - size * .2, y, x - size * .02, y + size * .2, x + size * .27, y - size * .22), fill=c, width=9, joint="curve")
 
 
-def draw_host(im: Image.Image, host_frame: Image.Image | None, xy=(760, 460), size=(292, 389), border="#d8ff4e"):
+def draw_host(im: Image.Image, host_frame: Image.Image | None, xy=(760, 460), size=(292, 389), border="#d8ff4e", radius=24):
     if host_frame is None:
         return
-    x, y = xy
-    w, h = size
+    x, y = (int(round(xy[0])), int(round(xy[1])))
+    w, h = (int(round(size[0])), int(round(size[1])))
     host = host_frame.convert("RGB").resize((w, h), Image.Resampling.LANCZOS).convert("RGBA")
     mask = Image.new("L", (w, h), 0)
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, w - 1, h - 1), radius=24, fill=255)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, w - 1, h - 1), radius=radius, fill=255)
     host.putalpha(mask)
     im.alpha_composite(host, (x - w // 2, y - h // 2))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle((x - w // 2, y - h // 2, x + w // 2, y + h // 2), radius=24, outline=alpha_color(border, 240), width=5)
+    d.rounded_rectangle((x - w // 2, y - h // 2, x + w // 2, y + h // 2), radius=radius, outline=alpha_color(border, 240), width=5)
 
 
 def visual(im: Image.Image, vid: str, shot: int, p: float, title_lines: list[str], accent: str):
@@ -326,7 +334,17 @@ def visual(im: Image.Image, vid: str, shot: int, p: float, title_lines: list[str
 
 
 def segment_manifest(batch: Path, vid: str) -> tuple[Path, dict]:
-    paths = sorted((batch / "artifacts/runs/qinghe-rerun-01" / vid).glob("tts-output-pipeline-*/manifest.json"), key=lambda p: p.stat().st_mtime, reverse=True)
+    candidates = [
+        batch / "artifacts/runs" / vid,
+        batch / "artifacts/runs/qinghe-rerun-01" / vid,
+        batch / "artifacts/runs/qinghe-legacy-direct-01" / vid,
+    ]
+    paths = []
+    for root in candidates:
+        paths.extend(root.glob("tts-output-pipeline-*/manifest.json"))
+        paths.extend(root.glob("tts-output-*/manifest.json"))
+        paths.extend(root.glob("tts/manifest.json"))
+    paths = sorted(paths, key=lambda p: p.stat().st_mtime, reverse=True)
     if not paths:
         raise FileNotFoundError(f"missing TTS manifest {vid}")
     p = paths[0]
@@ -338,14 +356,138 @@ def host_frames(path: Path) -> list[Image.Image]:
     # the legacy renderer independent of OpenCV and preserves the source clip.
     tmp = path.parent / (path.stem + "-frames")
     tmp.mkdir(exist_ok=True)
-    run(["ffmpeg", "-v", "error", "-y", "-i", str(path), "-vf", "scale=384:512", str(tmp / "%05d.png")])
+    # LTX may hallucinate a small subtitle strip at the bottom of an otherwise
+    # clean host clip. The Qinghe scene plan carries the spoken text separately,
+    # so crop that strip before compositing the host into the main frame.
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(path), "-vf", "crop=iw:ceil(ih*0.68):0:0,scale=384:512", str(tmp / "%05d.png")])
     files = sorted(tmp.glob("*.png"))
     return [Image.open(f).convert("RGBA") for f in files]
 
 
-def render(video_id: str, batch_name: str, run_id: str) -> Path:
+def load_host_plan(batch: Path, video_id: str, path: str | None) -> tuple[list[dict], str | None]:
+    """Load the old per-segment host board when one was supplied.
+
+    The historical renderer treated a host appearance as a scene decision. A
+    missing plan keeps the old two-shot fallback for archived reruns, but the
+    manifest records that fallback so it cannot be mistaken for the full
+    scene-aware route.
+    """
+    candidates = []
+    if path:
+        candidates.append(Path(path) if Path(path).is_absolute() else ROOT / path)
+    candidates.extend([
+        batch / "docs" / video_id / "host_scene_plan.json",
+        batch / "docs" / f"{video_id}-host_scene_plan.json",
+        batch / "artifacts" / "source" / video_id / "host_scene_plan.json",
+    ])
+    for candidate in candidates:
+        if not candidate.is_file():
+            continue
+        data = json.loads(candidate.read_text(encoding="utf-8"))
+        segments = data.get("segments", data) if isinstance(data, dict) else data
+        if not isinstance(segments, list):
+            raise RuntimeError(f"host plan must contain a segments list: {candidate}")
+        for item in segments:
+            required = {"shot", "start_frame", "end_frame", "job", "placement"}
+            missing = required - set(item)
+            if missing:
+                raise RuntimeError(f"host plan missing {sorted(missing)}: {candidate}")
+            if int(item["end_frame"]) <= int(item["start_frame"]):
+                raise RuntimeError(f"host plan has empty frame range: {item}")
+            placement = item["placement"]
+            if not isinstance(placement, dict) or "center" not in placement:
+                raise RuntimeError(f"host plan placement needs center: {item}")
+        return segments, str(candidate.relative_to(ROOT)) if candidate.is_relative_to(ROOT) else str(candidate)
+    return [], None
+
+
+def load_agent_decision(batch: Path, video_id: str, path: str | None) -> tuple[dict | None, str | None]:
+    candidates = []
+    if path:
+        candidates.append(Path(path) if Path(path).is_absolute() else ROOT / path)
+    candidates.extend([
+        batch / "docs" / "videos" / video_id / "agent_decision.json",
+        batch / "docs" / video_id / "agent_decision.json",
+    ])
+    for candidate in candidates:
+        if candidate.is_file():
+            data = json.loads(candidate.read_text(encoding="utf-8"))
+            if data.get("status") != "approved" or data.get("runtime_bound") is not True:
+                raise RuntimeError(f"agent_decision 未批准或未绑定运行时: {candidate}")
+            if not data.get("shot_bindings") and data.get("shots"):
+                data["shot_bindings"] = data["shots"]
+            if not data.get("shot_bindings"):
+                raise RuntimeError(f"agent_decision 缺少 shot_bindings/shots: {candidate}")
+            required = ("shot", "spoken", "onscreen", "visual", "layout", "animation", "transition", "host", "music", "sfx", "start", "end")
+            for i, binding in enumerate(data["shot_bindings"], 1):
+                missing = [field for field in required if field not in binding]
+                if missing:
+                    raise RuntimeError(f"agent_decision shot_bindings[{i}] 缺少 {missing}")
+            return data, str(candidate.relative_to(ROOT)) if candidate.is_relative_to(ROOT) else str(candidate)
+    return None, None
+
+
+def current_batch_spec(batch: Path, video_id: str, decision: dict | None) -> dict:
+    """Adapt the current Qinghe plan to the archived direct-entry renderer."""
+    plan_path = batch / "docs" / "production-plan.json"
+    if not plan_path.is_file() or video_id not in json.loads(plan_path.read_text(encoding="utf-8")).get("videos", {}):
+        raise KeyError(f"旧入口没有登记 {video_id}，且当前批次没有 production-plan.json")
+    plan = json.loads(plan_path.read_text(encoding="utf-8"))
+    row = plan["videos"][video_id]
+    bindings = (decision or {}).get("shot_bindings", [])
+    shots = []
+    for i in range(len(row.get("shot_titles", []))):
+        b = bindings[i] if i < len(bindings) else {}
+        shots.append({
+            "layout": b.get("layout", row.get("kind", "generic")),
+            "accent": row.get("accent", "#7df1dc"),
+            "lines": [str(b.get("onscreen") or row.get("shot_titles", [""])[i]), str(b.get("visual") or row.get("shot_sub", [""])[i])],
+        })
+    return {
+        "theme": row.get("theme", "teal"),
+        "accent": row.get("accent", "#7df1dc"),
+        "headline": row.get("headline", [row.get("title", "青禾电台"), ""]),
+        "shot_titles": row.get("shot_titles", [x.get("onscreen", "") for x in bindings]),
+        "shot_sub": row.get("shot_sub", [x.get("visual", "") for x in bindings]),
+        "music": "",
+        "music_path": ROOT / "workspace/third_party/hyperframes-templates/20261230/full-repos/hyperframes/skills/media-use/audio/assets/sfx/sparkle.mp3",
+        "host_shots": {},
+        "shots": shots,
+        "video_id": video_id,
+        "kind": row.get("kind", "generic"),
+    }
+
+
+def host_placement(item: dict) -> tuple[tuple[float, float], tuple[int, int], int]:
+    placement = item["placement"]
+    center = tuple(float(v) for v in placement["center"])
+    width = int(placement.get("width", placement.get("size", [292, 389])[0]))
+    height = int(placement.get("height", placement.get("size", [292, 389])[1]))
+    radius = int(placement.get("radius", 24))
+    return center, (width, height), radius
+
+
+def render(video_id: str, batch_name: str, run_id: str, host_plan: str | None = None, decision_path: str | None = None) -> Path:
     batch = ROOT / "workspace/batches" / batch_name
-    spec = LEGACY_PLANS[video_id]
+    decision, decision_file = load_agent_decision(batch, video_id, decision_path)
+    current_plan = batch / "docs" / "production-plan.json"
+    use_current_plan = current_plan.is_file() and video_id in json.loads(current_plan.read_text(encoding="utf-8")).get("videos", {})
+    if use_current_plan:
+        spec = current_batch_spec(batch, video_id, decision)
+    else:
+        spec = LEGACY_PLANS[video_id]
+    decision_sha256 = None
+    if decision_file:
+        decision_sha256 = hashlib.sha256(Path(decision_file if Path(decision_file).is_absolute() else ROOT / decision_file).read_bytes()).hexdigest()
+    if decision:
+        bindings = {int(x["shot"]): x for x in decision["shot_bindings"] if "shot" in x}
+        if len(bindings) != len(spec["shots"]):
+            raise RuntimeError(f"{video_id} agent_decision shot_bindings 数量不匹配")
+        for n, item in enumerate(spec["shots"], 1):
+            binding = bindings[n]
+            onscreen = binding.get("onscreen")
+            if isinstance(onscreen, list) and onscreen:
+                item["lines"] = [str(x) for x in onscreen[:2]]
     manifest_path, manifest = segment_manifest(batch, video_id)
     audio = manifest_path.parent / "course.wav"
     out_root = batch / "artifacts/runs" / run_id / video_id
@@ -357,16 +499,22 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
     segments = manifest["segments"]
     if len(segments) != len(spec["shots"]):
         raise RuntimeError(f"{video_id} segment count mismatch")
-    hosts: dict[int, list[Image.Image]] = {}
-    for shot, label in spec["host_shots"].items():
+    hosts: dict[str, list[Image.Image]] = {}
+    scene_hosts, scene_plan_path = load_host_plan(batch, video_id, host_plan)
+    jobs_to_load = {item["job"] for item in scene_hosts}
+    if not jobs_to_load:
+        jobs_to_load = set(spec["host_shots"].values())
+    labels_to_shot = {label: shot for shot, label in spec["host_shots"].items()}
+    for label in jobs_to_load:
         p = out_root.parent.parent / "qinghe-rerun-01" / video_id / "digital-human" / label / "result.mp4"
         if not p.is_file():
             p = batch / "artifacts/runs/qinghe-rerun-01" / video_id / "digital-human" / label / "result.mp4"
         if p.is_file():
-            hosts[shot] = host_frames(p)
+            hosts[label] = host_frames(p)
     durations = [float(s["seconds"]) + float(s.get("pause_after", 0)) for s in segments]
     frame_counts = [max(1, round(duration * 24)) for duration in durations]
     shot_files = []
+    placement_records: list[dict] = []
     global_t = 0.0
     for index, (seg, shot_spec, duration, n) in enumerate(zip(segments, spec["shots"], durations, frame_counts), 1):
         folder = frames_root / f"shot-{index:02d}"
@@ -375,7 +523,14 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
             local_t = frame_i / 24.0
             p = min(1.0, local_t / max(0.01, float(seg["seconds"])))
             im = background(spec["theme"], global_t + local_t)
-            visual(im, video_id, index, p, shot_spec["lines"], shot_spec["accent"])
+            if not use_current_plan and video_id in LEGACY_PLANS:
+                visual(im, video_id, index, p, shot_spec["lines"], shot_spec["accent"])
+            else:
+                # Keep the archived direct entry as the orchestrator, while
+                # allowing current eight-video plans to provide their own
+                # scene drawing data.
+                from render_qinghe_8_direct import draw_generic
+                draw_generic(im, spec, index, p, global_t + local_t)
             # The legacy method carries one complete cue as a lower caption.
             caption = seg["text"]
             cap = Image.new("RGBA", (940, 112), (0, 0, 0, 0))
@@ -384,11 +539,40 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
             # The archived renderer always fits the complete cue to the caption lane.
             fit_text_center(cap, (470, 56), caption, 34, 890, "#fffdf6", min_size=18)
             im.alpha_composite(cap, (70, 1540))
-            if index in hosts and frame_i < len(hosts[index]):
-                # Keep the host in a high corner on later beats so the central
-                # diagram and its labels remain readable.
-                pos = (840, 380) if index == 1 else (850, 330)
-                draw_host(im, hosts[index][frame_i], pos, border=shot_spec["accent"])
+            global_frame = sum(frame_counts[: index - 1]) + frame_i
+            active = next((item for item in scene_hosts
+                           if int(item["shot"]) == index
+                           and int(item["start_frame"]) <= global_frame < int(item["end_frame"])), None)
+            if active is not None and active["job"] in hosts:
+                source = hosts[active["job"]]
+                rel = global_frame - int(active["start_frame"])
+                span = max(1, int(active["end_frame"]) - int(active["start_frame"]) - 1)
+                host_i = min(len(source) - 1, round(rel * (len(source) - 1) / span))
+                pos, size, radius = host_placement(active)
+                draw_host(im, source[host_i], pos, size=size, radius=radius, border=shot_spec["accent"])
+                if frame_i in (0, n // 2, n - 1):
+                    placement_records.append({
+                        "segment": active.get("id", active["job"]),
+                        "shot": index,
+                        "frame": global_frame,
+                        "job": active["job"],
+                        "rect": [
+                            round(pos[0] - size[0] / 2),
+                            round(pos[1] - size[1] / 2),
+                            round(pos[0] + size[0] / 2),
+                            round(pos[1] + size[1] / 2),
+                        ],
+                        "radius": radius,
+                        "host_frame": host_i,
+                    })
+            elif not scene_hosts:
+                # Compatibility path for old reruns without a host board.
+                label = spec["host_shots"].get(index)
+                source = hosts.get(label, [])
+                if source:
+                    host_i = min(len(source) - 1, frame_i)
+                    pos = (840, 380) if index == 1 else (850, 330)
+                    draw_host(im, source[host_i], pos, border=shot_spec["accent"])
             im.alpha_composite(brand)
             im.convert("RGB").save(folder / f"frame-{frame_i:06d}.png", quality=95)
         shot_file = shots_root / f"shot-{index:02d}.mp4"
@@ -399,8 +583,8 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
     concat.write_text("".join(f"file {shlex_quote(str(p))}\n" for p in shot_files), encoding="utf-8")
     silent = out_root / "picture.mp4"
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(concat), "-c", "copy", str(silent)])
-    music = batch / "artifacts/runs/qinghe-rerun-01" / spec["music"]
-    if not music.is_file():
+    music = Path(spec.get("music_path", "")) if spec.get("music_path") else batch / "artifacts/runs/qinghe-rerun-01" / spec["music"]
+    if not music.is_file() and spec.get("music"):
         music = batch / "artifacts/runs/qinghe-rerun-01" / ("templates/" + spec["music"].split("templates/", 1)[-1])
     output = out_root / "正式成片-青禾旧法直出.mp4"
     # Use the actual rendered frame count as the master duration, matching the
@@ -411,6 +595,11 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
         run(["ffmpeg", "-v", "error", "-y", "-i", str(audio), "-i", str(music), "-i", str(silent), "-filter_complex", graph, "-map", "2:v:0", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "copy", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "256k", "-movflags", "+faststart", str(output)])
     else:
         run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(audio), "-map", "0:v:0", "-map", "1:a:0", "-t", f"{total:.3f}", "-c:v", "copy", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "256k", "-movflags", "+faststart", str(output)])
+    (out_root / "placements.json").write_text(json.dumps({
+        "schema": "beeflow.qinghe.host-placements.v1",
+        "plan": scene_plan_path,
+        "placements": placement_records,
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (out_root / "legacy_render_manifest.json").write_text(json.dumps({
         "schema": "qinghe.legacy-direct-render/1",
         "status": "rendered_pending_review",
@@ -425,7 +614,11 @@ def render(video_id: str, batch_name: str, run_id: str) -> Path:
         "template": "qinghe legacy direct frame compositor",
         "voice": manifest.get("voice"),
         "audio": str(audio.relative_to(ROOT)),
-        "host_shots": sorted(hosts),
+        "host_shots": sorted(labels_to_shot.get(label, label) for label in hosts),
+        "host_plan": scene_plan_path,
+        "agent_decision": decision_file,
+        "agent_decision_sha256": decision_sha256,
+        "host_layout_mode": "scene-plan" if scene_hosts else "compatibility-fallback",
         "duration": total,
         "output": str(output.relative_to(ROOT)),
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -439,10 +632,12 @@ def shlex_quote(value: str) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("batch")
-    ap.add_argument("--video", choices=sorted(LEGACY_PLANS), required=True)
+    ap.add_argument("--video", required=True)
     ap.add_argument("--run-id", default="qinghe-legacy-direct-02")
+    ap.add_argument("--host-plan", help="逐段 host_scene_plan.json，优先于旧版兼容坐标")
+    ap.add_argument("--decision", help="已批准的 agent_decision.json")
     args = ap.parse_args()
-    print(render(args.video, args.batch, args.run_id))
+    print(render(args.video, args.batch, args.run_id, args.host_plan, args.decision))
     return 0
 
 

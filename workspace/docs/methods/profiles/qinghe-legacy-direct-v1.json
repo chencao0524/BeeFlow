@@ -1,0 +1,29 @@
+{
+  "schema": "beeflow.method-profile.v1",
+  "profile_id": "qinghe-legacy-direct-v1",
+  "status": "historical",
+  "purpose": "完全采用青禾旧版直出链的短视频制作配置，保留独立海报、逐句画面、品牌层、配乐和发布材料回执",
+  "method_ids": [
+    "qinghe-legacy-direct-v1"
+  ],
+  "visual_route": "legacy-direct-frame-render",
+  "host": {
+    "enabled": false,
+    "mode": "script-selected-only",
+    "voice_id": "qinghe-K"
+  },
+  "timeline": "narration-first",
+  "layout": "scene-aware-host-v2",
+  "cover": "independent-poster-natural-avatar",
+  "qa_profile": "short-film-legacy-direct-v1",
+  "runtime_binding": {
+    "required": true,
+    "decision_artifact": "docs/videos/<video>/agent_decision.json",
+    "required_status": "approved",
+    "required_runtime_bound": true,
+    "manifest_fields": [
+      "agent_decision_sha256",
+      "method_runtime_bound"
+    ]
+  }
+}

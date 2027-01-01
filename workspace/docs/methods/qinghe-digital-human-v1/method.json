@@ -9,6 +9,20 @@
   "when_not_to_use": ["用户未要求正片出镜", "只有静态讲解画面且人像没有内容作用"],
   "inputs": ["source_portrait", "sentence_audio", "shot_plan", "safe_area", "voice_id"],
   "outputs": ["per_segment_avatar_video", "avatar_timeline", "digital_human_review.json"],
+  "layout_policy": {
+    "script_decides_segments": true,
+    "middle_segments_supported": true,
+    "required_fields": ["purpose", "avoid_regions", "next_shot"],
+    "no_fixed_corner_overlay": true,
+    "cancel_when_no_safe_area": true
+  },
+  "cover_policy": {
+    "independent_from_video": true,
+    "poster_base_required": true,
+    "natural_person_integration": true,
+    "forbid_player_window": true,
+    "ratios": ["9x16", "3x4", "4x3"]
+  },
   "workflow": "production.md",
   "hard_gates": "qa.md",
   "agent_responsibilities": ["判断出镜是否服务内容", "决定出镜段落和表演意图", "检查人物连续性"],

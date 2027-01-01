@@ -1,0 +1,10 @@
+{
+  "schema": "beeflow.qinghe.legacy-baseline-replay.v1",
+  "baseline": "workspace/batches/20261227-qinghe-shorts-09",
+  "replica": "workspace/batches/20270101-qinghe-legacy-replica-01",
+  "representative": "category-02/k=1/box",
+  "report": "workspace/batches/20270101-qinghe-legacy-replica-01/baseline-replay-category-02-k1.json",
+  "status": "evidence_complete",
+  "render_status": "not_rendered_in_sandbox",
+  "note": "该文件只指向旧版代表片证据，不把新渲染器输出宣称为旧版复刻。"
+}

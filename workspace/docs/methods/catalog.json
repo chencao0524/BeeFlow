@@ -1,30 +1,104 @@
 {
   "schema": "beeflow.method-catalog.v1",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "methods": [
+    {
+      "method_id": "qinghe-legacy-direct-v1",
+      "version": "1.0.0",
+      "status": "historical",
+      "path": "qinghe-legacy-direct-v1/method.json",
+      "tags": [
+        "qinghe",
+        "legacy",
+        "direct-render",
+        "poster-cover",
+        "scene-aware-host",
+        "frozen-for-old-batches"
+      ]
+    },
+    {
+      "method_id": "qinghe-legacy-direct-v1.1",
+      "version": "1.1.0",
+      "status": "superseded",
+      "path": "qinghe-legacy-direct-v1.1/method.json",
+      "tags": [
+        "qinghe",
+        "legacy",
+        "native-engine",
+        "runtime-contract",
+        "poster-cover",
+        "scene-aware-host"
+      ],
+      "note": "初始项目抽取，未以 20261227 基线完成逐文件复刻；保留作审计记录"
+    },
+    {
+      "method_id": "qinghe-legacy-direct-v1.2",
+      "version": "1.2.0",
+      "status": "ready",
+      "path": "qinghe-legacy-direct-v1.2/method.json",
+      "tags": [
+        "qinghe",
+        "legacy",
+        "baseline-replica",
+        "native-engine",
+        "poster-cover",
+        "scene-aware-host"
+      ]
+    },
     {
       "method_id": "qinghe-digital-human-v1",
       "version": "1.0.0",
       "status": "ready",
       "path": "qinghe-digital-human-v1/method.json",
-      "tags": ["qinghe", "digital-human", "a2v", "lipsync"]
+      "tags": [
+        "qinghe",
+        "digital-human",
+        "a2v",
+        "lipsync"
+      ]
     },
     {
       "method_id": "gpu-video-v1",
       "version": "1.0.0",
       "status": "ready",
       "path": "gpu-video-v1/method.json",
-      "tags": ["gpu", "video-generation", "external-worker", "cloud-switchable"]
+      "tags": [
+        "gpu",
+        "video-generation",
+        "external-worker",
+        "cloud-switchable"
+      ]
     },
     {
       "method_id": "lecture-ppt-v1",
       "version": "1.0.0",
       "status": "ready",
       "path": "lecture-ppt-v1/method.json",
-      "tags": ["lecture", "ppt", "sentence-anchor", "course-video"]
+      "tags": [
+        "lecture",
+        "ppt",
+        "sentence-anchor",
+        "course-video"
+      ]
     }
   ],
   "profiles": [
+    {
+      "profile_id": "qinghe-legacy-direct-v1",
+      "path": "profiles/qinghe-legacy-direct-v1.json",
+      "status": "historical"
+    },
+    {
+      "profile_id": "qinghe-legacy-direct-v1.1",
+      "path": "profiles/qinghe-legacy-direct-v1.1.json",
+      "status": "ready"
+    },
+    {
+      "profile_id": "qinghe-legacy-direct-v1.2",
+      "path": "profiles/qinghe-legacy-direct-v1.2.json",
+      "status": "ready",
+      "note": "运行配置沿用 v1.1，方法证据升级为 v1.2 基线复刻"
+    },
     {
       "profile_id": "qinghe-hosted-infographic-v1",
       "path": "profiles/qinghe-hosted-infographic-v1.json",

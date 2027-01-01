@@ -1,0 +1,180 @@
+{
+  "schema": "beeflow.method.v1",
+  "method_id": "qinghe-legacy-direct-v1.2",
+  "id": "qinghe-legacy-direct-v1.2",
+  "family_id": "qinghe-legacy-direct",
+  "title": "青禾旧法完整基线复刻",
+  "name": "青禾旧法完整基线复刻",
+  "version": "1.2.0",
+  "status": "ready",
+  "purpose": "以 20261227-qinghe-shorts-09 为唯一旧版实证基线，复制可复现的源代码、配置、素材和质检证据，引用大体积生成制品并绑定 SHA-256，在 BeeFlow 内独立复用旧版逐镜、出镜、封面、混音、母版与发布检查流。",
+  "entrypoint": "scripts/qinghe_legacy/native_render.py",
+  "implementation": "implementation.md",
+  "workflow": "production.md",
+  "hard_gates": "qa.md",
+  "hard_gate_entrypoint": "scripts/qinghe_legacy_gate.py",
+  "engine_dir": "scripts/qinghe_legacy/engine",
+  "project_tools": [
+    "scripts/qinghe_legacy/contract_check.py",
+    "scripts/qinghe_legacy/simulate_flow.py",
+    "scripts/qinghe_legacy/voice_receipt.py",
+    "scripts/qinghe_legacy/mix_plan.py",
+    "scripts/qinghe_legacy/first_frame_cover.py",
+    "scripts/qinghe_legacy/baseline_replica.py",
+    "scripts/qinghe_legacy/baseline_replay.py",
+    "scripts/qinghe_legacy/flow_check.py"
+  ],
+  "agent_decision": {
+    "required": true,
+    "status": "approved",
+    "runtime_bound": true,
+    "hash_binding": "render_manifest.agent_decision_sha256",
+    "shot_binding_fields": [
+      "shot",
+      "spoken",
+      "onscreen",
+      "visual",
+      "layout",
+      "animation",
+      "transition",
+      "host",
+      "music",
+      "sfx",
+      "start",
+      "end"
+    ]
+  },
+  "source_method": [
+    "scripts/qinghe_legacy/engine/studio.py",
+    "scripts/qinghe_legacy/engine/live.py",
+    "scripts/qinghe_legacy/engine/theater.py",
+    "scripts/qinghe_legacy/engine/eva.py",
+    "scripts/qinghe_legacy/engine/house.py",
+    "scripts/qinghe_legacy/engine/screen.py",
+    "scripts/qinghe_legacy/engine/tools9.py",
+    "scripts/qinghe_legacy/engine/master.py",
+    "scripts/qinghe_legacy/engine/mix_new.py"
+  ],
+  "runtime_boundary": {
+    "agent": [
+      "逐句画面设计",
+      "模板与配色判断",
+      "数字人出镜理由",
+      "逐镜 shot_plan",
+      "独立封面方案",
+      "实际声画审片"
+    ],
+    "beeflow": [
+      "方法登记与版本锁定",
+      "运行合同校验",
+      "确定性逐帧绘制",
+      "品牌层合成",
+      "音视频封装",
+      "哈希与复核证据"
+    ],
+    "external_worker": [
+      "需要模型推理的旁白、数字人或生视频片段"
+    ]
+  },
+  "runtime_contract": {
+    "required_env": [
+      "QINGHE_RUNTIME",
+      "QINGHE_SOURCE",
+      "QINGHE_STORY_FILE",
+      "K"
+    ],
+    "optional_env": [
+      "QINGHE_PORTRAIT_DIR",
+      "QINGHE_AUDIO_LIBRARY"
+    ],
+    "required_files": [
+      "source/<topic>look.py",
+      "source/plan.json",
+      "source/en<k>.json",
+      "source/agent_decision.json",
+      "source/shot_plan.json",
+      "source/host_scene_plan.json",
+      "source/voice_receipt.json",
+      "source/mix_plan.json",
+      "work/live/timeline<k>.json",
+      "work/live/s<k>.wav"
+    ],
+    "historical_batch_fallback": false,
+    "baseline_replica_required": true
+  },
+  "host_layout": {
+    "script_decides_segments": true,
+    "middle_segments_supported": true,
+    "avoid_regions_required": true,
+    "recompose_scene_before_host": true,
+    "fixed_corner_overlay_forbidden": true,
+    "scene_plan_required": true,
+    "compatibility_fallback_must_be_marked": true
+  },
+  "cover": {
+    "independent_poster": true,
+    "not_from_video_frame": true,
+    "first_frame_is_separate_qa_artifact": true,
+    "same_file_default": false,
+    "ratios": [
+      "9x16",
+      "3x4",
+      "4x3"
+    ],
+    "avatar_window_forbidden": true,
+    "poster_hero_card_allowed": true,
+    "cover_plan_required": true
+  },
+  "performance_receipt": {
+    "required": true,
+    "fields": [
+      "spoken",
+      "audio_sha256",
+      "portrait_sha256",
+      "raw_sha256",
+      "trim_sha256",
+      "frame_shift",
+      "clause_offsets",
+      "selected_moments",
+      "jaw_lip",
+      "confidence",
+      "visual_note"
+    ]
+  },
+  "required_receipts": [
+    "editorial.json",
+    "cast_sheet.json",
+    "agent_decision.json",
+    "shot_plan.json",
+    "host_scene_plan.json",
+    "voice_receipt.json",
+    "pilot.json",
+    "cover_plan.json",
+    "first_frame_vs_cover.json",
+    "performance_receipt.json",
+    "mix_plan.json",
+    "mix_report.json",
+    "render_manifest.json",
+    "release_manifest.json"
+  ],
+  "acceptance": {
+    "video": "1080x1920, 24fps, H.264, yuv420p",
+    "audio": "AAC, 48000 Hz, stereo",
+    "review": [
+      "静音看构图",
+      "独听旁白",
+      "原速合看",
+      "逐段核数字人出镜"
+    ]
+  },
+  "baseline": {
+    "batch": "workspace/batches/20261227-qinghe-shorts-09",
+    "role": "唯一方法源头",
+    "read_only": true,
+    "replica_run": "workspace/batches/20270101-qinghe-legacy-replica-01",
+    "inventory": "workspace/batches/20270101-qinghe-legacy-replica-01/file-inventory.json",
+    "representative_replay": "workspace/batches/20270101-qinghe-legacy-replica-01/baseline-replay-category-02-k1.json"
+  },
+  "baseline_replica_tool": "scripts/qinghe_legacy/baseline_replica.py",
+  "baseline_replay_tool": "scripts/qinghe_legacy/baseline_replay.py"
+}
