@@ -41,8 +41,10 @@
 
 ## 青禾旧版的归档边界
 
-旧版原始脚本仍保留在 `workspace/batches/20261227-qinghe-shorts-09/` 的 category-02、category-03 运行目录中，作为逐镜、出镜、封面和口型复核的证据。新任务不直接依赖这些批次目录，也不依赖 BeeMedia 目录。基线完整复刻后的新任务主入口是 `qinghe-legacy-direct-v1.2`，v1.1 仅保留为初始抽取审计记录，项目级引擎位于 `scripts/qinghe_legacy/`。`qinghe-legacy-direct-v1` 仅供已锁定旧批次复现，其工程核对记录在 `qinghe-legacy-direct-v1/engineering-audit-20270101.md`。`qinghe-digital-human-v1` 只提供数字人能力，`qinghe-hosted-infographic-v1` 只提供 Agent 与 worker 的运行组合。
+旧版原始脚本仍保留在 `workspace/batches/20261227-qinghe-shorts-09/` 的 category-02、category-03 运行目录中，作为逐镜、出镜、封面和口型复核的证据。青禾短视频的新任务默认采用项目级规范中的**原始 29 入口**，先把旧工程复制到新的批次运行目录，再由 `studio.py`、`live.py`、`perform.py`、`master.py` 驱动实际制作。基线批次只读，不能直接在其中改片。
+
+`workspace/batches/20261229-douyin-wishes-01/artifacts/runs/wish01/source/reel.py` 只负责汇集已有作品、封面和发布材料，不能作为新主题的制作入口。`qinghe-legacy-direct-v1.2` 和 `scripts/qinghe_legacy/` 是项目级复刻、验证和兼容工具，不在用户未指定时替代原始 29 入口。`qinghe-legacy-direct-v1` 仅供已锁定旧批次复现，其工程核对记录在 `qinghe-legacy-direct-v1/engineering-audit-20270101.md`。`qinghe-digital-human-v1` 只提供数字人能力，`qinghe-hosted-infographic-v1` 只提供 Agent 与 worker 的运行组合。
 
 ## 青禾旧法版本迁移
 
-`qinghe-legacy-direct-v1` 作为 1.0.0 历史版本保留，不能回写。新任务使用 `qinghe-legacy-direct-v1.2` 的 1.2.0，入口是 `scripts/qinghe_legacy/native_render.py`，核心引擎在 `scripts/qinghe_legacy/engine/`。主题 `*look.py` 和当前视频的时间线仍放在批次运行目录，由 Agent 生成并绑定。
+`qinghe-legacy-direct-v1` 作为 1.0.0 历史版本保留，不能回写。`qinghe-legacy-direct-v1.2` 的 1.2.0 入口是 `scripts/qinghe_legacy/native_render.py`，核心引擎在 `scripts/qinghe_legacy/engine/`，用于项目级复刻验证、兼容运行和用户明确指定的路线。默认新片仍按原始 29 入口复制旧工程运行。主题 `*look.py` 和当前视频的时间线放在新的批次运行目录，由 Agent 生成并绑定。
